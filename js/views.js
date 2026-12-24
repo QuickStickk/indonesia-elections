@@ -103,12 +103,12 @@ export function district(record, names) {
 export function search(index, summary, names) {
   const districts = Object.fromEntries(summary.districts.map((d) => [d.id, d.name]));
   const results = el("ul", { id: "results" });
-  const status = el("p", { class: "muted", role: "status" }, `${count(index.length)} candidates.`);
+  const status = el("p", { class: "muted", role: "status" }, `${count(index.length)} candidates`);
   const input = el("input", { type: "search", id: "q", autocomplete: "off" });
   input.addEventListener("input", () => {
     const query = input.value.trim().toLowerCase();
     const found = query ? index.filter(([name]) => name.toLowerCase().includes(query)) : [];
-    status.textContent = query ? `${count(found.length)} matches${found.length > 100 ? ", first 100 shown" : ""}.` : `${count(index.length)} candidates.`;
+    status.textContent = query ? `${count(found.length)} matches${found.length > 100 ? ", first 100 shown" : ""}` : `${count(index.length)} candidates`;
     results.replaceChildren(...found.slice(0, 100).map(([name, where, party, elected]) =>
       el("li", null,
         el("a", { href: `#/district/${where}` }, name), " ",

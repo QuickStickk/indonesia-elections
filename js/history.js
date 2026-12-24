@@ -1,5 +1,5 @@
 import { el, svg, count, percent } from "./dom.js";
-import { historyColour } from "./parties.js";
+import { historyColour, colour } from "./parties.js";
 import { BINS, bin } from "./map.js";
 
 const table = (name, headings, rows) =>
@@ -42,8 +42,22 @@ const NEW_ORDER = () =>
     el("a", { href: "https://www.ndi.org/sites/default/files/1081_id_bckgrd_5.pdf" }, "the National Democratic Institute (1997)"),
     " and ", el("a", { href: "https://www.hrw.org/reports/1996/Indonesi1.htm" }, "Human Rights Watch (1996)"), ".");
 
+const dot = (fill) => {
+  const node = el("span", { class: "swatch", "aria-hidden": "true" });
+  node.style.background = fill;
+  return node;
+};
+// A leader's share of the vote, with a thin bar in its colour, out of the whole vote.
+const lead = (share, fill) => {
+  const bar = el("span", { class: "bar" });
+  bar.style.width = `${100 * (share ?? 0)}%`;
+  bar.style.background = fill;
+  return el("div", { class: "share" }, percent(share), el("div", { class: "track", "aria-hidden": "true" }, bar));
+};
+const headed = (headings, rows) => table("overview", headings, rows);
+
 export function overview(elections, latest) {
-  const lead = [...latest.parties].sort((a, b) => b.votes - a.votes)[0];
+  const front = [...latest.parties].sort((a, b) => b.votes - a.votes)[0];
   const legislative = elections.filter((e) => e.kind === "legislative");
   const presidential = elections.filter((e) => e.kind === "presidential");
   return [
@@ -53,24 +67,25 @@ export function overview(elections, latest) {
       el("a", { href: "#/dpr-2024" }, "results"), ", ", el("a", { href: "#/map" }, "district map"), " and ",
       el("a", { href: "#/search" }, "candidates"), ". Earlier elections are national figures from Wikipedia, compared with KPU documents where possible."),
     el("h2", null, "Legislature"),
-    table("overview", ["Election", "Largest by votes", "Share", "Seats", "Turnout", "KPU check"], [
+    headed(["Election", "Largest by votes", "Share", "Seats", "Turnout", "KPU check"], [
       ...legislative.map((e) => {
         const first = top(e, "votes");
         return el("tr", null,
           el("td", null, link(e), e.context && el("span", { class: "badge" }, "New Order")),
-          el("td", null, first.name), el("td", null, percent(first.share)),
+          el("td", null, dot(historyColour(first.name)), first.name), el("td", null, lead(first.share, historyColour(first.name))),
           el("td", null, `${count(first.seats)} of ${count(e.elected)}`), el("td", null, percent(e.turnout)), el("td", null, CHECKS[e.check?.status ?? "not checked"]));
       }),
-      el("tr", null, el("td", null, el("a", { href: "#/dpr-2024" }, "DPR 2024")), el("td", null, lead.shortName),
-        el("td", null, percent(lead.share)), el("td", null, `${count(lead.seats)} of ${count(latest.seats)}`),
+      el("tr", null, el("td", null, el("a", { href: "#/dpr-2024" }, "DPR 2024")), el("td", null, dot(colour(front.id)), front.shortName),
+        el("td", null, lead(front.share, colour(front.id))), el("td", null, `${count(front.seats)} of ${count(latest.seats)}`),
         el("td", null, percent(null)), el("td", null, "Official source")),
     ]),
     el("p", { class: "muted" }, "Turnout is not available where ballots cast or registered voters are not recorded here."),
     el("h2", null, "President, by popular vote"),
-    table("overview", ["Election", "Most votes", "Share", "Turnout", "KPU check"], presidential.map((e) => {
+    headed(["Election", "Most votes", "Share", "Turnout", "KPU check"], presidential.map((e) => {
       const first = top(e, "votes");
-      return el("tr", null, el("td", null, link(e)), el("td", null, pair(first)),
-        el("td", null, percent(first.share)), el("td", null, percent(e.turnout)),
+      const fill = historyColour(first.name);
+      return el("tr", null, el("td", null, link(e)), el("td", null, dot(fill), pair(first)),
+        el("td", null, lead(first.share, fill)), el("td", null, percent(e.turnout)),
         el("td", null, CHECKS[e.check?.status ?? "not checked"]));
     })),
     el("h2", null, "Not yet covered"),
@@ -151,7 +166,7 @@ function provinceCard(record, row, elections, close) {
 function provinceMap(record, shapes, elections) {
   const { rows, parties, candidates, measure } = record.provinces;
   const names = record.kind === "presidential" ? parties : candidates;
-  const prompt = "Click a province for its figures.";
+  const prompt = "Select a province for its figures";
   const card = el("aside", { class: "card", role: "dialog", "aria-label": "Province figures", hidden: "" });
   let opener = null;
   const close = () => {

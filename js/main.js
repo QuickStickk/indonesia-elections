@@ -37,6 +37,18 @@ async function content(route) {
   return views.national(summary);
 }
 
+function mark([page, id]) {
+  const section = page === "election" ? (id?.startsWith("pres") ? "president" : "")
+    : page === "district" ? "districts" : page ?? "";
+  for (const link of document.querySelectorAll("header nav a")) {
+    if (link.getAttribute("href") !== `#/${section}`) { link.removeAttribute("aria-current"); continue; }
+    link.setAttribute("aria-current", "page");
+    // Keep the current link in view where the row scrolls sideways.
+    const row = link.parentElement;
+    row.scrollLeft = link.offsetLeft - row.offsetLeft - 16;
+  }
+}
+
 let latest = 0;
 async function render(moved) {
   const request = ++latest;
@@ -50,6 +62,7 @@ async function render(moved) {
   }
   if (request !== latest) return;
   view.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
+  mark(route);
   document.title = `${view.querySelector("h1")?.textContent ?? "Results"} - Indonesia Election Atlas`;
   if (moved) { window.scrollTo(0, 0); view.focus({ preventScroll: true }); }
 }
