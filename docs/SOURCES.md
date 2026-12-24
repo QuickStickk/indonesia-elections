@@ -105,6 +105,7 @@ No source is yet marked suitable for redistribution of its files. Reuse position
 | S113 | 2024 results site, KPU | [site](https://pemilu2024.kpu.go.id/) | Sirekap display | P | D | No connection; preliminary images, not certified |
 | S114 | Perludem | [site](https://perludem.org/) | Research and data work | S | D | No connection |
 | S115 | KPU legal database (JDIH) | [site](https://jdih.kpu.go.id/) | Regulations and decisions | P | C | No reuse terms found |
+| S116 | Decision 360/2024, Annex III: DPR candidate votes | [PDF](https://jdih.kpu.go.id/data/data_kepkpu/2024kpt360_L3.pdf) | PDF with text layer; party-only, candidate and total votes by district | P | C | Original determination; full extraction not done |
 
 ## Boundaries and geography
 

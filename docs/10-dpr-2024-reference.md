@@ -84,7 +84,9 @@ Performed on 24 December 2026 with temporary scripts that are not part of the re
 4. Sainte-Lague allocation (divisors 1, 3, 5, ...) among the eight parties above the threshold, using the first-determination district votes and the magnitudes in Decision 1206/2024, gives the same seats per party as that decision **in all 84 districts**. No district had a tie at the last seat.
 5. The post-ruling party figures in S105 sum to 151,793,293, which is 3,338 fewer than the first determination.
 
-Limits: the text layer on pages 1 to 6 is itself derived from scans, so matching totals are strong evidence but not proof of every digit. The allocation uses pre-amendment votes; no check has been made with amended district votes. Candidate votes and party-only votes were not extracted.
+Limits: the text layer on pages 1 to 6 is itself derived from scans, so matching totals are strong evidence but not proof of every digit. The allocation uses pre-amendment votes; no check has been made with amended district votes. Candidate votes and party-only votes have not been extracted in full.
+
+6. Annex III (S116) has a text layer showing, for each party in a district, the party-only votes, each candidate's votes and the total. In a trial with a deliberately simple parser, party-only plus candidate votes equalled the printed total in 335 party blocks. The parser detected only 540 of 1,512 expected blocks and 205 of those did not add, apparently because it missed lines. This supports the composition rule but does not verify the annex.
 
 ## Source files examined
 
@@ -94,6 +96,7 @@ Downloaded from `https://jdih.kpu.go.id/data/data_kepkpu/<file>` on 24 December 
 |---|---|---|
 | `2024kpt360.pdf` | 541,057 | `ef75cc6840d9b172dccd7a02b646ff485d5305c2e6ef3700b9e410d0ecc2d0d1` |
 | `2024kpt360_L2.pdf` | 16,683,339 | `1925e374c8fd6cb279677253e42729d5b7b7a5e48172e811c47f156c299f2a64` |
+| `2024kpt360_L3.pdf` | 17,297,428 | `1c2d9680395ec378ee314441769ef91b526e5cad5d254e09f96da52750f84a8c` |
 | `2024kpt1050.pdf` | 1,396,486 | `66b3777860f4481bf3cc0a500b29a1dd7cd854418098c53b732404c8d3953b77` |
 | `2024kpt1060.pdf` | 1,074,452 | `bf17505f12c23d93dbe106c32acd2b2165ea8563f41584bc61bf235c7b61b9d6` |
 | `2024kpt1192.pdf` | 9,692,848 | `375c9f5dcceadb452c40857a329ecd0e858e6c05ea1a1d628eb6c95dacb615a8` |

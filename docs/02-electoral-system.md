@@ -18,7 +18,7 @@ Every legislative district returns several seats. Seats go to parties first, the
 
 ### Voting
 
-For 2024, a voter marks a party number or emblem, a candidate name, or both on the DPR and DPRD ballots (S011, Art 353(1)(b)). The statute does not state how each case is counted or what makes a ballot invalid; those rules are in KPU regulations not yet read. The working assumption that a party's total equals its party-only votes plus its candidates' votes is **unverified** (G042).
+For 2024, a voter marks a party number or emblem, a candidate name, or both on the DPR and DPRD ballots (S011, Art 353(1)(b)). The statute does not state how each case is counted or what makes a ballot invalid; those rules are in KPU regulations not yet read. The 2024 candidate annex presents a party's total as its party-only votes plus its candidates' votes, and this held in every block a trial parser read correctly (S116). The governing regulation has not been read and the full annex has not been reconciled (G042).
 
 ### Rules by election
 
