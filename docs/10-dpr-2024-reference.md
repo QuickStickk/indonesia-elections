@@ -18,7 +18,7 @@ Research cut-off: 24 December 2026. This is the reference case for the first pip
 | Registered voters (DPT) | 204,807,222 reported, including overseas | Secondary; Decision 857/2023 not read | S107 |
 | DPR turnout | 81.14% reported | Search excerpt only, and another excerpt gives 81.42% | S109 |
 | Invalid ballots, DPTb, DPK, ballots used | Not obtained | G012 | |
-| Overseas voting district | Expected DKI Jakarta II | Not verified (G014) | |
+| Overseas voting district | DKI Jakarta II (Jakarta Pusat, overseas and Jakarta Selatan; 7 seats) | Verified in the districting regulation; overseas vote figures not separated out (G014) | S140 |
 
 ## District magnitude
 
@@ -28,6 +28,8 @@ From the member determination (S103):
 |---|---|---|---|---|---|---|---|---|---|
 | Districts | 11 | 5 | 1 | 15 | 14 | 19 | 8 | 11 | 84 |
 | Seats | 33 | 20 | 5 | 90 | 98 | 152 | 72 | 110 | 580 |
+
+The district composition in Lampiran I of KPU Regulation 6/2023 (S140) was transcribed separately. Its 84 districts match Decision 1206/2024 by name and magnitude, and it lists 514 distinct regencies and cities with no duplicates. The transcription is a working draft outside the repository and has not been checked name by name (G020).
 
 ## Party votes and seats
 
@@ -67,6 +69,7 @@ The threshold on the first determination is 6,071,865.24 votes. PPP is below it 
 | KPU Decision 1060/2024 (S104) | Second amendment; replaces the DPR candidate annex | Inspected, not reconciled |
 | KPU Decision 1192/2024 (S104) | Third amendment, mainly regional legislatures | Inspected, not reconciled |
 | KPU Decision 1206/2024, 25 August 2024 (S103) | Elected DPR members | Read |
+| KPU Regulation 6/2023 (S140) | District composition and magnitude | Lampiran I read |
 | KPU Decision 857/2023 (S107) | Final voter list | Not read |
 
 The Court ordered recapitulation affecting DPR results in Banten II, Jawa Timur IV and Kalimantan Timur, according to S105. The rulings themselves have not been read (G015).
