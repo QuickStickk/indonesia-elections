@@ -22,9 +22,10 @@ async function content(route) {
   if (page === "president") return history.president(await load("history/elections.json"), await load("history/selections.json"));
   if (page === "regional") return history.regional(await load("history/regional.json"));
   if (page === "election") {
-    const record = (await load("history/elections.json")).find((e) => e.id === id);
+    const elections = await load("history/elections.json");
+    const record = elections.find((e) => e.id === id);
     if (!record) throw new Error(`unknown election ${id}`);
-    return history.election(record, record.provinces ? await load("dpr-2024/provinces.json") : null);
+    return history.election(record, record.provinces ? await load("dpr-2024/provinces.json") : null, elections);
   }
   const summary = await load("dpr-2024/summary.json");
   const names = Object.fromEntries(summary.parties.map((p) => [p.id, p]));

@@ -71,7 +71,8 @@ def _provinces(item, rows, config, shapes, result, findings):
     current = areas_to_current({ids[r["name"]] for r in table["rows"] if r["name"] in ids},
                                shapes, config["splitFrom"])
     for row in table["rows"]:
-        row["ids"] = current.get(ids.get(row["name"]), [])
+        row["id"] = ids.get(row["name"])
+        row["ids"] = current.get(row["id"], [])
         row["lead"] = leaders(row["votes"])
         total = sum(v or 0 for v in row["votes"])
         row["share"] = [v / total if total and v is not None else None for v in row["votes"]]
