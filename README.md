@@ -31,7 +31,7 @@ The build downloads three KPU files into `research-cache/`, which Git ignores, c
 
 ## Data source and reuse
 
-National results before DPR 2024, presidential results and 2024 regional heads come from Wikipedia and are licensed CC BY-SA 4.0 ([data/history](data/history/LICENSE.md)). The national and presidential figures have been compared with KPU documents (S172-S176): 11 of 19 elections match on every figure compared and 8 differ, with both values shown (G055, G058). Thirteen elections before DPR 2024 also have a province map (G059); DPR and Konstituante 1955 and DPR 1971 to 1987 have maps from rounded vote shares typed from pemilu.asia (S177), unverified and without a reuse licence (G060, G061).
+National results before DPR 2024, presidential results and 2024 regional heads come from Wikipedia and are licensed CC BY-SA 4.0 ([data/history](data/history/LICENSE.md)). The national and presidential figures have been compared with KPU documents (S172-S176): in 2 elections every compared item was found and matches, 9 are only partly checked and 8 differ, with both values shown (G055, G058). Thirteen elections before DPR 2024 also have a province map (G059); DPR and Konstituante 1955 and DPR 1971 to 1987 have maps from rounded vote shares typed from pemilu.asia (S177), unverified and without a reuse licence (G060, G061).
 
 Figures and candidate names are taken from General Elections Commission (KPU) decisions and rearranged by this atlas. The KPU has not approved this use, and the MIT licence does not cover them. The map outlines are derived from geoBoundaries (CC BY 3.0 IGO) and are not official. See [DATA_LICENSE.md](DATA_LICENSE.md).
 
