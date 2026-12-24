@@ -17,3 +17,24 @@ def derive(record):
 
 def province_of(district_id):
     return re.sub(r"-[ivx]+$", "", district_id)
+
+
+def areas_to_current(listed, shapes, parents):
+    """Current province shapes making up each province listed in an election.
+
+    A later province joins the nearest province it was split from that the election lists.
+    """
+    found = {}
+    for shape in sorted(shapes):
+        at = shape
+        while at is not None and at not in listed:
+            at = parents.get(at)
+        if at is not None:
+            found.setdefault(at, []).append(shape)
+    return found
+
+
+def leaders(values):
+    """Positions holding the highest figure. More than one is a tie."""
+    best = max((v for v in values if v), default=None)
+    return [i for i, v in enumerate(values) if best is not None and v == best]

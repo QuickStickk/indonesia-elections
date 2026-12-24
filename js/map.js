@@ -3,8 +3,8 @@ import { colour, swatch } from "./parties.js";
 
 const JAVA = /^(jawa-|banten|dki-|daerah-istimewa)/;
 const JAKARTA = /^dki-/;
-const BINS = [[0, "No seat"], [0.15, "Up to 15%"], [0.25, "Over 15% to 25%"], [0.35, "Over 25% to 35%"], [1, "Over 35%"]];
-const bin = (share) => (share === 0 ? 0 : BINS.findIndex(([limit], i) => i > 0 && share <= limit));
+export const BINS = [[0, "No seat"], [0.15, "Up to 15%"], [0.25, "Over 15% to 25%"], [0.35, "Over 25% to 35%"], [1, "Over 35%"]];
+export const bin = (share) => (share === 0 ? 0 : BINS.findIndex(([limit], i) => i > 0 && share <= limit));
 
 function union(boxes) {
   const left = Math.min(...boxes.map((b) => b[0]));

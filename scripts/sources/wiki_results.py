@@ -125,3 +125,15 @@ def governors(rows):
             entry["province"] = province
         out.append(entry)
     return out
+
+
+def province_seats(rows):
+    """Seats by province and party. Cells are read as printed; a blank one stays unknown."""
+    head = next(i for i, r in enumerate(rows[:3]) if len(r) > 2 and r[1] == "Total seats" and r[2] != "Seats won")
+    names = rows[head][2:]
+    out = []
+    for row in rows[head + 1:]:
+        if len(row) < len(rows[head]) or row[0].lower().startswith(("total", "source")) or not row[0]:
+            break
+        out.append({"name": row[0], "votes": [number(c) for c in row[2:]], "total": number(row[1])})
+    return {"candidates": names, "rows": out}

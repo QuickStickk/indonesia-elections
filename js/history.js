@@ -1,6 +1,7 @@
 import { el, svg, count, percent } from "./dom.js";
+import { historyColour } from "./parties.js";
+import { BINS, bin } from "./map.js";
 
-const FIRST = ["var(--series-1)", "var(--series-2)", "var(--series-3)"];
 const table = (name, headings, rows) =>
   el("div", { class: "table-wrap" }, el("table", { class: name },
     el("thead", null, el("tr", null, headings.map((h) => el("th", { scope: "col" }, h)))),
@@ -98,30 +99,99 @@ export function president(elections, selections) {
 }
 
 function provinceMap(record, shapes) {
-  const names = record.provinces.candidates;
-  const readout = el("p", { class: "readout", role: "status" }, "Point at or focus a province.");
-  const drawing = svg("svg", { class: "map", viewBox: shapes.viewBox.join(" "), role: "group", "aria-label": "Map of provinces by leading candidate" });
-  for (const row of record.provinces.rows) {
-    const shape = shapes.districts[row.id];
-    if (!shape) continue;
-    const best = row.votes.indexOf(Math.max(...row.votes));
-    const total = row.votes.reduce((a, b) => a + (b ?? 0), 0);
-    const text = `${row.name}: ${names[best]} ${percent(total ? row.votes[best] / total : null)}`;
-    const path = svg("path", { d: shape.path, "fill-rule": "evenodd", "vector-effect": "non-scaling-stroke" });
-    path.style.fill = FIRST[best];
-    const item = svg("a", { href: `#/election/${record.id}`, "aria-label": text }, svg("title", null, text), path);
-    for (const event of ["pointerenter", "focus"]) item.addEventListener(event, () => { readout.textContent = text; });
-    item.addEventListener("click", (e) => { e.preventDefault(); readout.textContent = text; });
-    drawing.append(item);
+  const { rows, parties, candidates, measure } = record.provinces;
+  const names = record.kind === "presidential" ? parties : candidates;
+  const prompt = "Point at or focus a province.";
+  const readout = el("p", { class: "readout", role: "status" }, prompt);
+  const drawing = svg("svg", { class: "map areas", viewBox: shapes.viewBox.join(" "), role: "group",
+    "aria-label": "Map of provinces by leading " + (record.kind === "presidential" ? "candidate" : "party") });
+  const defs = svg("defs", null);
+  drawing.append(defs);
+  const patterns = new Map();
+  const stripe = shapes.viewBox[2] / 180;
+  const fill = (lead) => {
+    if (lead.length === 1) return historyColour(parties[lead[0]]);
+    const colours = lead.map((i) => historyColour(parties[i]));
+    const key = colours.join();
+    if (!patterns.has(key)) {
+      const id = `tie-${record.id}-${patterns.size}`;
+      const pattern = svg("pattern", { id, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)",
+        width: stripe * colours.length, height: stripe });
+      colours.forEach((colour, i) => {
+        const band = svg("rect", { x: i * stripe, y: 0, width: stripe, height: stripe });
+        band.style.fill = colour;
+        pattern.append(band);
+      });
+      defs.append(pattern);
+      patterns.set(key, `url(#${id})`);
+    }
+    return patterns.get(key);
+  };
+  const describe = (row) => {
+    const order = row.votes.map((v, i) => i).filter((i) => row.votes[i]).sort((a, b) => row.votes[b] - row.votes[a]);
+    const shown = order.slice(0, Math.max(3, row.lead.length))
+      .map((i) => `${names[i]} ${measure === "seats" ? count(row.votes[i]) : percent(row.share[i])}`);
+    return `${row.name}: ${row.lead.length > 1 ? "tied, " : ""}${shown.join(", ")}`;
+  };
+  const items = [];
+  for (const row of rows) {
+    const outlines = row.ids.map((id) => shapes.districts[id]).filter(Boolean);
+    if (!outlines.length || !row.lead.length) continue;
+    const layer = (name) => outlines.map((shape) =>
+      svg("path", { class: name, d: shape.path, "fill-rule": "evenodd", "vector-effect": "non-scaling-stroke" }));
+    const fills = layer("fill");
+    const title = svg("title", null);
+    const link = svg("a", { href: `#/election/${record.id}` }, title, layer("edge"), fills);
+    const show = () => { readout.textContent = link.getAttribute("aria-label"); };
+    for (const event of ["pointerenter", "focus"]) link.addEventListener(event, show);
+    link.addEventListener("click", (e) => { e.preventDefault(); show(); });
+    drawing.append(link);
+    items.push({ row, fills, link, title });
   }
-  return el("div", { class: "panel" }, drawing, readout,
-    el("ul", { class: "legend" }, names.map((name, i) => {
-      const mark = el("span", { class: "swatch", "aria-hidden": "true" });
-      mark.style.background = FIRST[i];
-      return el("li", null, mark, name);
-    })),
-    el("p", { class: "muted" }, "Province outlines are derived from geoBoundaries (CC BY 3.0 IGO) and are not official."));
+  const drawn = rows.filter((r) => r.ids.length);
+  const leading = [...new Set(drawn.flatMap((r) => r.lead))];
+  const legend = el("ul", { class: "legend" });
+  const entry = (label, colour) => {
+    const mark = el("span", { class: colour ? "swatch" : "swatch tied", "aria-hidden": "true" });
+    if (colour) mark.style.background = colour;
+    return el("li", null, mark, label);
+  };
+  // Seat maps can also shade one party, since shared leads are common.
+  const winners = names.map((name, i) => i).filter((i) => drawn.some((r) => r.votes[i]));
+  const select = measure === "seats" && el("select", { id: "shade" },
+    el("option", { value: "" }, "Party with most seats"),
+    winners.map((i) => el("option", { value: String(i) }, `${names[i]}: share of seats`)));
+  function paint() {
+    const party = select && select.value !== "" ? Number(select.value) : null;
+    for (const { row, fills, link, title } of items) {
+      const colour = party === null ? fill(row.lead) : `var(--step-${bin(row.share[party] ?? 0)})`;
+      const text = party === null ? describe(row)
+        : `${row.name}: ${names[party]} ${count(row.votes[party] ?? 0)}, ${percent(row.share[party] ?? 0)} of seats`;
+      for (const path of fills) path.style.fill = colour;
+      link.setAttribute("aria-label", text);
+      title.textContent = text;
+    }
+    legend.replaceChildren(...(party === null
+      ? [...leading.map((i) => entry(names[i], historyColour(parties[i]))),
+        drawn.some((r) => r.lead.length > 1) && entry("Tied: striped in the colours of the tied", null)].filter(Boolean)
+      : BINS.map(([, label], i) => entry(label, `var(--step-${i})`))));
+    readout.textContent = prompt;
+  }
+  if (select) select.addEventListener("change", paint);
+  paint();
+  const missing = rows.filter((r) => !r.ids.length).map((r) => r.name);
+  return el("div", { class: "panel" },
+    el("h2", null, measure === "seats" ? "DPR seats by province" : "Most votes by province"),
+    select && el("div", { class: "controls" }, el("label", { for: "shade" }, "Colour by"), select),
+    drawing, readout, legend,
+    missing.length > 0 && el("p", { class: "muted" }, `Not drawn: ${missing.join(", ")}. The figures are in the table below.`),
+    el("p", { class: "muted" },
+      "Outlines are today's provinces (geoBoundaries, CC BY 3.0 IGO), joined where one has since been split. ",
+      "They are not the official boundaries of the time. Colours are chosen for this atlas."));
 }
+
+const noMap = (record) => el("p", { class: "panel" },
+  "No map: the Wikipedia articles used here give no figures by province for this election.");
 
 export function election(record, shapes) {
   const presidential = record.kind === "presidential";
@@ -150,6 +220,7 @@ export function election(record, shapes) {
       stat("registered voters", count(record.registered)),
       stat("invalid ballots", count(record.invalid)),
       stat("turnout", percent(record.turnout))),
+    provinces ? shapes && provinceMap(record, shapes) : noMap(record),
     table("result", headings, rows.map((r) => (presidential
       ? el("tr", null, el("td", null, pair(r)), el("td", null, r.party), el("td", null, count(r.votes)),
         el("td", null, percent(r.share)), el("td", { class: "hide-narrow" }, bar(r)))
@@ -158,20 +229,15 @@ export function election(record, shapes) {
     record.findings.length > 0 && el("div", { class: "panel warning" },
       el("strong", null, "Figures in the source that do not agree (shown as published):"),
       el("ul", null, record.findings.map((f) => el("li", null, f)))),
-    provinces && shapes && provinceMap(record, shapes),
     provinces && [
-      el("h2", null, "By province"),
+      el("h2", null, provinces.measure === "seats" ? "Seat figures" : "Vote figures"),
       el("p", { class: "muted" }, "Provinces as they were at the time of the election."),
-      table("provinces", ["Province", ...provinces.candidates], provinces.rows.map((r) => cells([r.name, ...r.votes.map(count)]))),
+      table("provinces", ["Province", ...(presidential ? provinces.parties : provinces.candidates)],
+        provinces.rows.map((r) => cells([r.name, ...r.votes.map(count)]))),
     ],
-    ["provinceSeats", "councilSeats"].filter((k) => record[k]).map((k) => {
-      const grid = record[k];
-      const head = k === "provinceSeats" ? grid[1] : grid[0];
-      const body = grid.slice(k === "provinceSeats" ? 2 : 1);
-      return el("details", null,
-        el("summary", null, k === "provinceSeats" ? "DPR seats by province and party" : "Provincial council (DPRD Provinsi) seats by party"),
-        table(k, ["Province", ...head.slice(1)], body.map(cells)));
-    }),
+    record.councilSeats && el("details", null,
+      el("summary", null, "Provincial council (DPRD Provinsi) seats by party"),
+      table("councilSeats", ["Province", ...record.councilSeats[0].slice(1)], record.councilSeats.slice(1).map(cells))),
     sourceLine(record.source),
   ];
 }

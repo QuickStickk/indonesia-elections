@@ -9,7 +9,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from scripts.history_view import derive
+from scripts.history_view import areas_to_current, derive, leaders
 from scripts.sources import wiki_results
 from scripts.sources.html_tables import tables
 from scripts.verify import compare
@@ -37,17 +37,46 @@ def fetch(key, revision):
     return tables(path.read_text(encoding="utf-8"))
 
 
-def _province_findings(result, table):
+def _province_findings(result, table, aliases, measure):
     findings = []
-    for i, name in enumerate(table["candidates"]):
-        values = [row["votes"][i] for row in table["rows"]]
-        row = next((r for r in result["rows"] if set(r["name"].split()) & set(name.split())), None)
-        if row is None or None in values:
-            findings.append(f"Province figures for {name or 'an unnamed column'} could not be checked.")
-        elif sum(values) != row["votes"]:
-            findings.append(f"Province votes for {row['name']} add to {sum(values):,}, "
-                            f"the national figure is {row['votes']:,}.")
+    for i, label in enumerate(table["candidates"]):
+        row = next((r for r in result["rows"] if r["name"] == aliases.get(label)), None)
+        values = [r["votes"][i] for r in table["rows"]]
+        if row is None:
+            findings.append(f"Province figures for {label or 'an unnamed column'} could not be checked.")
+        elif sum(v or 0 for v in values) != row[measure]:
+            findings.append(f"Province {measure} for {row['name']} add to {sum(v or 0 for v in values):,}, "
+                            f"the national figure is {row[measure]:,}.")
+    for r in table["rows"]:
+        if r.get("total") is not None and sum(v or 0 for v in r["votes"]) != r["total"]:
+            findings.append(f"Party seats in {r['name']} add to {sum(v or 0 for v in r['votes'])}, "
+                            f"the stated total is {r['total']}.")
     return findings
+
+
+def _provinces(item, rows, config, shapes, result, findings):
+    """Figures by province, with the shapes to draw each one and who leads it."""
+    measure = item.get("measure", "votes")
+    grid = rows(item["page"], item["provinces"])
+    table = wiki_results.province_seats(grid) if measure == "seats" else wiki_results.provinces(grid)
+    if "overseas" in item:
+        extra = rows(item["page"], item["overseas"])[-1]
+        table["rows"].append({"name": "Overseas", "votes": [wiki_results.number(extra[i]) for i in (2, 4)]})
+    names = {**config["columnNames"], **item.get("columnNames", {})}
+    findings += _province_findings(result, table, names, measure)
+    ids = config["provinceIds"]
+    unknown = [r["name"] for r in table["rows"] if r["name"] not in ids and r["name"] not in config["notDrawn"]]
+    if unknown:
+        raise ValueError(f"{item['id']}: unmapped provinces {unknown}")
+    current = areas_to_current({ids[r["name"]] for r in table["rows"] if r["name"] in ids},
+                               shapes, config["splitFrom"])
+    for row in table["rows"]:
+        row["ids"] = current.get(ids.get(row["name"]), [])
+        row["lead"] = leaders(row["votes"])
+        total = sum(v or 0 for v in row["votes"])
+        row["share"] = [v / total if total and v is not None else None for v in row["votes"]]
+    return {**table, "measure": measure,
+            "parties": [names.get(n, n) for n in table["candidates"]]}
 
 
 def main():
@@ -64,26 +93,18 @@ def main():
         return {"title": entry["title"], "url": f"{lock['site']}/w/index.php?{query}"}
 
     official = _load("official/figures.json")
+    shapes = _load("dpr-2024/provinces.json")["districts"]
     elections = []
     for item in config["legislative"] + config["presidential"]:
         result = wiki_results.national(rows(item["page"], item["table"]), item.get("column"))
         if "column" in item:  # candidates who did not reach this round have no figure
             result["rows"] = [r for r in result["rows"] if r["votes"] is not None]
         findings = wiki_results.check(result)
-        record = {k: item[k] for k in ("id", "year", "date", "body", "context", "label", "map") if k in item}
+        record = {k: item[k] for k in ("id", "year", "date", "body", "context", "label") if k in item}
         record.update(kind=item.get("kind", "presidential"), source=source(item["page"]), **result)
-        if isinstance(item.get("provinces"), int):
-            table = wiki_results.provinces(rows(item["page"], item["provinces"]))
-            if "overseas" in item:
-                extra = rows(item["page"], item["overseas"])[-1]
-                votes = [wiki_results.number(extra[i]) for i in (2, 4)]
-                table["rows"].append({"name": "Overseas", "votes": votes})
-            findings += _province_findings(result, table)
-            if item.get("map"):
-                for row in table["rows"]:
-                    row["id"] = config["provinceIds2024"].get(row["name"])
-            record["provinces"] = table
-        for field in ("provinceSeats", "councilSeats"):
+        if "provinces" in item:
+            record["provinces"] = _provinces(item, rows, config, shapes, result, findings)
+        for field in ("councilSeats",):
             if field in item:
                 grid = rows(item["page"], item[field])
                 record[field] = [r for r in grid if not r[0].startswith("Source") and any(r)]
