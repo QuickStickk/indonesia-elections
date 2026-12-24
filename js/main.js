@@ -1,5 +1,6 @@
 import { el } from "./dom.js";
 import * as views from "./views.js";
+import { map } from "./map.js";
 
 const view = document.getElementById("view");
 const cache = new Map();
@@ -18,6 +19,7 @@ async function content(route) {
   const summary = await load("summary.json");
   const names = Object.fromEntries(summary.parties.map((p) => [p.id, p]));
   const [page, id] = route;
+  if (page === "map") return map(await load("map.json"), summary, names);
   if (page === "districts") return views.districtList(summary, names);
   if (page === "district" && /^[a-z0-9-]+$/.test(id ?? "")) return views.district(await load(`district/${id}.json`), names);
   if (page === "search") return views.search(await load("search.json"), summary, names);

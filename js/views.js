@@ -139,7 +139,14 @@ export function about(summary) {
       ? "The build reported no discrepancies between these documents and its recalculation."
       : `The build reported ${count(summary.findings)} findings; some figures may be incomplete.`),
     el("h2", null, "Not included"),
-    el("p", null, "Registered voters, turnout and invalid ballots by district, district maps, and interim replacements of members after they took office."),
+    el("p", null, "Registered voters, turnout and invalid ballots by district, and interim replacements of members after they took office."),
+    el("h2", null, "Map boundaries"),
+    el("p", null,
+      "District outlines are derived, not official: regency and city boundaries (2020) from ",
+      link("https://www.geoboundaries.org/", "geoBoundaries"),
+      " (Badan Pusat Statistik, World Food Programme and OCHA), licensed ",
+      link("https://creativecommons.org/licenses/by/3.0/igo/", "CC BY 3.0 IGO"),
+      ", merged into districts using KPU Regulation 6/2023 and simplified by this atlas. Small islets are omitted."),
     el("p", null, "Party colours are chosen for this atlas and are not official. Votes are the total of party-only and candidate votes."),
   ];
 }

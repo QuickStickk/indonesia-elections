@@ -2,6 +2,14 @@
 from scripts.rules.allocation import eligible_parties, sainte_lague
 
 
+def _most_votes(record):
+    """Party ids with the highest total; more than one on a tie, none if a total is missing."""
+    totals = {r["party"]: r["partyTotalVotes"] for r in record["parties"]}
+    if None in totals.values():
+        return []
+    return [party for party, votes in totals.items() if votes == max(totals.values())]
+
+
 def summary(records, parties, config, report):
     eligible = eligible_parties(config["nationalVotes"], config["thresholdBasisPoints"])
     rows = [r for record in records for r in record["parties"]]
@@ -27,6 +35,7 @@ def summary(records, parties, config, report):
         ],
         "districts": [
             {"id": record["id"], "name": record["name"], "magnitude": record["magnitude"],
+             "mostVotes": _most_votes(record),
              "seats": {r["party"]: r["seatsOfficial"] for r in record["parties"] if r["seatsOfficial"]}}
             for record in records
         ],

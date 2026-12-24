@@ -33,6 +33,8 @@ def fixture(folder):
     write(folder / "search.json", search_index(records))
     for record in records:
         write(folder / "district" / f"{record['id']}.json", with_allocation(record, {"satu", "dua"}))
+    write(folder / "map.json", {"derivation": "C", "viewBox": [0, 0, 10, 10], "districts": {
+        "contoh-i": {"path": "M1 1l8 0 0 8z", "box": [1, 1, 8, 8]}}})
 
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
@@ -57,6 +59,17 @@ def check(page, base):
     expect(page.locator(".candidate.elected")).to_have_count(2)
     expect(page.locator("table.allocation tbody tr")).to_have_count(2)
 
+    page.get_by_role("link", name="Map").click()
+    shape = page.locator("svg.map a")
+    expect(shape).to_have_count(1)
+    expect(shape).to_have_attribute("aria-label", "CONTOH I: most votes Partai Satu")
+    page.get_by_label("Colour by").select_option("satu")
+    expect(shape).to_have_attribute("aria-label", "CONTOH I: Partai Satu 2 of 2 seats")
+    shape.focus()
+    expect(page.locator("#readout")).to_contain_text("2 of 2")
+    shape.press("Enter")
+    expect(page.locator("h1")).to_contain_text("CONTOH I")
+
     page.get_by_role("link", name="Search").click()
     page.get_by_label("Candidate name").fill("c")
     expect(page.locator("#results li")).to_have_count(1)
@@ -70,7 +83,7 @@ def check(page, base):
     assert page.evaluate("document.documentElement.dataset.theme") != before
 
     page.set_viewport_size({"width": 360, "height": 740})
-    for route in ("", "#/districts", "#/district/contoh-i"):
+    for route in ("", "#/map", "#/districts", "#/district/contoh-i"):
         page.goto(base + route)
         expect(page.locator("h1")).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth") <= 360, route
