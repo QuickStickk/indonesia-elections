@@ -1,0 +1,492 @@
+{
+ "allocation": [
+  {
+   "divisor": 1,
+   "party": "nasdem",
+   "quotient": 482364.0
+  },
+  {
+   "divisor": 1,
+   "party": "pdip",
+   "quotient": 202726.0
+  },
+  {
+   "divisor": 1,
+   "party": "pan",
+   "quotient": 189105.0
+  }
+ ],
+ "id": "papua-pegunungan",
+ "magnitude": 3,
+ "name": "PAPUA PEGUNUNGAN",
+ "parties": [
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "ASIS LANI",
+     "personalVotes": 16861
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "AMIR MAHMUD MADUBUN, S.H., M.H.",
+     "personalVotes": 30072
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "ANIKE KOGOYA",
+     "personalVotes": 1028
+    }
+   ],
+   "party": "pkb",
+   "partyOnlyVotes": 20,
+   "partyTotalVotes": 47981,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "PAUL WETIPO",
+     "personalVotes": 932
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "KARNO JUSMIWATI",
+     "personalVotes": 55
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "CHRISTINE LAURINCE BAWARE",
+     "personalVotes": 12
+    }
+   ],
+   "party": "gerindra",
+   "partyOnlyVotes": 65,
+   "partyTotalVotes": 1064,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": true,
+     "listPosition": 1,
+     "name": "WEMPI WETIPO, S.H., M.H.",
+     "personalVotes": 163775
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "ARIF RIYANTO UOPDANA, S.T.",
+     "personalVotes": 34235
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "INCE WEYA, S.Pd., M.Si.",
+     "personalVotes": 4113
+    }
+   ],
+   "party": "pdip",
+   "partyOnlyVotes": 603,
+   "partyTotalVotes": 202726,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "SYAHMUD BASRI NGABALIN",
+     "personalVotes": 9538
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "MARTINUS ANTHON WERIMON, S.Sos.",
+     "personalVotes": 213
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "Louis Vinta",
+     "personalVotes": 36
+    }
+   ],
+   "party": "golkar",
+   "partyOnlyVotes": 79,
+   "partyTotalVotes": 9866,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": true,
+     "listPosition": 1,
+     "name": "ROBERTH ROUW",
+     "personalVotes": 259063
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "INA ELISABETH KOBAK, S.T., M.M.",
+     "personalVotes": 164079
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "ALBERTIES PAUL YIGIBALOM",
+     "personalVotes": 59049
+    }
+   ],
+   "party": "nasdem",
+   "partyOnlyVotes": 173,
+   "partyTotalVotes": 482364,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "Josefat Kuway, S.Sos.",
+     "personalVotes": 65
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "IRINA ELOPERE, S.Pd.",
+     "personalVotes": 10
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "KISAP SOOL",
+     "personalVotes": 2
+    }
+   ],
+   "party": "buruh",
+   "partyOnlyVotes": 20,
+   "partyTotalVotes": 97,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "JONNI HERMANTO, S.Sos.",
+     "personalVotes": 83
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "ESTER CHERLI WASTU PURBA, S.Pd.",
+     "personalVotes": 12
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "SILAS HELUKA, M.M.",
+     "personalVotes": 1148
+    }
+   ],
+   "party": "gelora",
+   "partyOnlyVotes": 13,
+   "partyTotalVotes": 1256,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "NIOLUEN KOTOUKI, S.I.P.",
+     "personalVotes": 29933
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "DOMILES WANIMBO, S.I.P.",
+     "personalVotes": 115007
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "LEA WISABLA, A.M.Kp.",
+     "personalVotes": 17
+    }
+   ],
+   "party": "pks",
+   "partyOnlyVotes": 396,
+   "partyTotalVotes": 145353,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "COSTAN OKTEMKA, S.I.P.",
+     "personalVotes": 21425
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "GERRY HABEL HUKUBUN",
+     "personalVotes": 32
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "DINCE KOGOYA, S.E.",
+     "personalVotes": 8
+    }
+   ],
+   "party": "pkn",
+   "partyOnlyVotes": 40,
+   "partyTotalVotes": 21505,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "EDISON LAMBE",
+     "personalVotes": 176
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "DWI NURBISUSEPTI",
+     "personalVotes": 13
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "SARIAN MOSIP",
+     "personalVotes": 1428
+    }
+   ],
+   "party": "hanura",
+   "partyOnlyVotes": 23,
+   "partyTotalVotes": 1640,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "BENNY MABEL",
+     "personalVotes": 6830
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "YAMINA YIGIBALOM",
+     "personalVotes": 263
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "RIZQI AHMAD BAYHAQI",
+     "personalVotes": 7
+    }
+   ],
+   "party": "garuda",
+   "partyOnlyVotes": 18,
+   "partyTotalVotes": 7118,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "MESAKH MIRIN",
+     "personalVotes": 93587
+    },
+    {
+     "electedOfficial": true,
+     "listPosition": 2,
+     "name": "PAULUS UBRUANGGE",
+     "personalVotes": 94823
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "SUMIRAH ALOM",
+     "personalVotes": 670
+    }
+   ],
+   "party": "pan",
+   "partyOnlyVotes": 25,
+   "partyTotalVotes": 189105,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "R.M. SAYUK WINARNO DHANU DHIHARDJO",
+     "personalVotes": 22
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "MIRAWATI KOGOYA",
+     "personalVotes": 23
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "SONIHE ASSO",
+     "personalVotes": 10
+    }
+   ],
+   "party": "pbb",
+   "partyOnlyVotes": 5,
+   "partyTotalVotes": 60,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "WILLEM WANDIK, S.Sos.",
+     "personalVotes": 65738
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "HOERLINA PAHABOL",
+     "personalVotes": 24425
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "AGUS YELEMAKEN",
+     "personalVotes": 36
+    }
+   ],
+   "party": "demokrat",
+   "partyOnlyVotes": 28,
+   "partyTotalVotes": 90227,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "Monalisa Irto Apriela Sembor, S.Kom.",
+     "personalVotes": 25183
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "NAAM MABEL",
+     "personalVotes": 33968
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "Davidson Ricardo Gwijangge",
+     "personalVotes": 2118
+    }
+   ],
+   "party": "psi",
+   "partyOnlyVotes": 35243,
+   "partyTotalVotes": 96512,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "FREDRIK HUBY",
+     "personalVotes": 2716
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "TRISYE P. OJABA, S.E.",
+     "personalVotes": 16
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "DAVID SILAK, S.Sos.",
+     "personalVotes": 11
+    }
+   ],
+   "party": "perindo",
+   "partyOnlyVotes": 3,
+   "partyTotalVotes": 2746,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "MUSALEK WETIPO, S.Ag.",
+     "personalVotes": 299
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "Dr. MUHAMMAD YUSUF, S.H., M.H.",
+     "personalVotes": 19
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "PUTRI RATU RASYID, S.Pd.",
+     "personalVotes": 7
+    }
+   ],
+   "party": "ppp",
+   "partyOnlyVotes": 6425,
+   "partyTotalVotes": 6750,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "PITRIMAWATI",
+     "personalVotes": 28
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "JADMIKA",
+     "personalVotes": 14
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "ERVINA HUSEIN",
+     "personalVotes": 18
+    }
+   ],
+   "party": "ummat",
+   "partyOnlyVotes": 6,
+   "partyTotalVotes": 66,
+   "seatsOfficial": 0
+  }
+ ]
+}

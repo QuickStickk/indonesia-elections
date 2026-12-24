@@ -128,6 +128,12 @@ export function about(summary) {
       el("li", null, link("https://jdih.kpu.go.id/data/data_kepkpu/2024kpt360_L3.pdf", "KPU Decision 360/2024, Annex III"), ": votes by party and candidate."),
       el("li", null, link("https://jdih.kpu.go.id/data/data_kepkpu/2024kpt1060.pdf", "KPU Decision 1060/2024"), ": replacement tables for Banten II, Jawa Timur IV and Kalimantan Timur."),
       el("li", null, link("https://jdih.kpu.go.id/data/data_kepkpu/2024kpt1206.pdf", "KPU Decision 1206/2024"), ": elected members and seats per district.")),
+    el("h2", null, "Reuse and corrections"),
+    el("p", null,
+      "The figures and candidate names come from the KPU decisions above, rearranged and checked by this atlas. ",
+      "The KPU has not approved or endorsed this use, and the site's MIT licence does not cover these figures. ",
+      "If in doubt, the KPU documents are authoritative. Report errors or ask for removal through ",
+      link("https://github.com/QuickStickk/indonesia-elections/issues", "the project's issue tracker"), "."),
     el("h2", null, "Checks"),
     el("p", null, summary.findings === 0
       ? "The build reported no discrepancies between these documents and its recalculation."

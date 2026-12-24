@@ -1,4 +1,4 @@
-"""Stage the site: committed code plus locally built data, into an ignored folder.
+"""Stage the site: committed code and data, into an ignored folder.
 
 Run: python -m scripts.assemble_site   then   python -m http.server -d _site
 """
@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CODE = ("index.html", "css", "js")
 
 
-def assemble_site(data_dir=ROOT / "research-cache" / "build" / "dpr-2024", out_dir=ROOT / "_site"):
+def assemble_site(data_dir=ROOT / "data" / "dpr-2024", out_dir=ROOT / "_site"):
     data_dir, out_dir = Path(data_dir), Path(out_dir)
     if not (data_dir / "summary.json").exists():
         raise FileNotFoundError("No built data. Run: python -m scripts.build_dpr_2024")

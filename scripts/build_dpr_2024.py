@@ -1,7 +1,7 @@
 """Build and check the DPR 2024 dataset (first determination).
 
 Run: python -m scripts.build_dpr_2024
-Output goes to research-cache/, which is ignored, while reuse of KPU figures is unresolved.
+Output goes to data/dpr-2024/, which is committed (see DATA_LICENSE.md).
 """
 import json
 import re
@@ -12,7 +12,7 @@ from scripts.site_data import search_index, summary, with_allocation
 from scripts.sources import candidate_annex, determination, kpu_2024, pdf_text, transcription
 
 ROOT = kpu_2024.ROOT
-OUTPUT = ROOT / "research-cache" / "build" / "dpr-2024"
+OUTPUT = ROOT / "data" / "dpr-2024"
 
 
 def _key(district):
@@ -145,7 +145,7 @@ def main():
     config = json.loads((ROOT / "data/mappings/dpr-2024-checks.json").read_text(encoding="utf-8"))
     lock = json.loads(kpu_2024.LOCK.read_text(encoding="utf-8"))
     files = kpu_2024.fetch()
-    typed = transcription.load(kpu_2024.CACHE / "transcribed.json",
+    typed = transcription.load(ROOT / "data" / "transcriptions" / "kpu-2024.json",
                                {f["name"]: f["sha256"] for f in lock["files"]})
 
     original, unresolved, _ = read_tables(files["2024kpt360_L3.pdf"],

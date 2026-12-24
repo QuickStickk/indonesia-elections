@@ -63,6 +63,7 @@ def check(page, base):
 
     page.get_by_role("link", name="About").click()
     expect(page.locator("#view")).to_contain_text("not affiliated")
+    expect(page.locator("#view")).to_contain_text("has not approved")
 
     before = page.evaluate("document.documentElement.dataset.theme || ''")
     page.get_by_role("button", name="Switch colour theme").click()

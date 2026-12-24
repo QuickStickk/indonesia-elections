@@ -1,0 +1,902 @@
+{
+ "allocation": [
+  {
+   "divisor": 1,
+   "party": "pdip",
+   "quotient": 288655.0
+  },
+  {
+   "divisor": 1,
+   "party": "gerindra",
+   "quotient": 283073.0
+  },
+  {
+   "divisor": 1,
+   "party": "golkar",
+   "quotient": 226303.0
+  },
+  {
+   "divisor": 1,
+   "party": "pkb",
+   "quotient": 204226.0
+  },
+  {
+   "divisor": 1,
+   "party": "pks",
+   "quotient": 181578.0
+  },
+  {
+   "divisor": 1,
+   "party": "pan",
+   "quotient": 119489.0
+  },
+  {
+   "divisor": 1,
+   "party": "nasdem",
+   "quotient": 119358.0
+  }
+ ],
+ "id": "jawa-barat-x",
+ "magnitude": 7,
+ "name": "JAWA BARAT X",
+ "parties": [
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "H. YANUAR PRIHATIN, M.Si.",
+     "personalVotes": 37956
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "IDHAM ARSYAD, M.Si.",
+     "personalVotes": 9985
+    },
+    {
+     "electedOfficial": true,
+     "listPosition": 3,
+     "name": "RINA SA'ADAH, Lc., M.Si.",
+     "personalVotes": 59992
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "H. YAYA HUDAYA, S.E.",
+     "personalVotes": 15813
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "FAIKAR ROMDLON",
+     "personalVotes": 28756
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "DWI SETYO WAHYUNI, S.A.B.",
+     "personalVotes": 953
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "IMAM SUBALI",
+     "personalVotes": 3016
+    }
+   ],
+   "party": "pkb",
+   "partyOnlyVotes": 47755,
+   "partyTotalVotes": 204226,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "MOCHAMAD IRIAWAN alias IWAN BULE",
+     "personalVotes": 71179
+    },
+    {
+     "electedOfficial": true,
+     "listPosition": 2,
+     "name": "H. ROKHMAT ARDIYAN, M.M.",
+     "personalVotes": 104307
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "SITI NURHALIMAH, S.H.",
+     "personalVotes": 10670
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "FUJI ABDUL ROHMAN, S.H.",
+     "personalVotes": 21666
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "ARSY SYAIKHAN",
+     "personalVotes": 2551
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "SHOFI DWI SYIFA FAUJIAH, S.Pd.I.",
+     "personalVotes": 1936
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "AHMAD BAHTIAR SEBAYANG, S.E.",
+     "personalVotes": 5338
+    }
+   ],
+   "party": "gerindra",
+   "partyOnlyVotes": 65426,
+   "partyTotalVotes": 283073,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "Drs. M. NURDIN, M.M.",
+     "personalVotes": 45615
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "LUTHFI FAUZI, S.H.I., M.M.",
+     "personalVotes": 38784
+    },
+    {
+     "electedOfficial": true,
+     "listPosition": 3,
+     "name": "Hj. IDA NURLAELA WIRADINATA",
+     "personalVotes": 64040
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "ILHAM FATUROHMAN",
+     "personalVotes": 27394
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "MUHAMAD NARENDRA K.K",
+     "personalVotes": 39906
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "AVIOLLA HERLIS DYAH PITALOKA",
+     "personalVotes": 2528
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "OKTAFIANDI, S.Si., M.I.Kom.",
+     "personalVotes": 3981
+    }
+   ],
+   "party": "pdip",
+   "partyOnlyVotes": 66407,
+   "partyTotalVotes": 288655,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": true,
+     "listPosition": 1,
+     "name": "Dr.Tr. AGUN GUNANDJAR S, Bc.I.P., M.Si.",
+     "personalVotes": 61935
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "KHOLIS MALIK",
+     "personalVotes": 54490
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "Hj. RENNY SOEDIRO, B.Sc.",
+     "personalVotes": 10204
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "Irjen. Pol. (Purn.) Drs. YOVIANES MAHAR",
+     "personalVotes": 10136
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "SANDI RAHMAT MANDELA, S.H., M.H.",
+     "personalVotes": 36563
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "AYUNINGTYAS WIDARI RAMDHANIAR, S.I.A., M.Kesos.",
+     "personalVotes": 2243
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "H. FERY RADIANSYAH, S.T.",
+     "personalVotes": 4338
+    }
+   ],
+   "party": "golkar",
+   "partyOnlyVotes": 46394,
+   "partyTotalVotes": 226303,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "FARAHDIBHA TENRILEMBA",
+     "personalVotes": 12038
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "H. PEPI TOMY SUDRAJAT, S.I.P., M.Si.",
+     "personalVotes": 16422
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "H. AMSORI THOHIR, S.E., M.Si.",
+     "personalVotes": 3576
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "EDI SETIONO, S.Pd.",
+     "personalVotes": 5455
+    },
+    {
+     "electedOfficial": true,
+     "listPosition": 5,
+     "name": "Dr. SHOHIBUL IMAM, CA., CPA.",
+     "personalVotes": 56776
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "KOMSAH, A.Md.Keb., SST.",
+     "personalVotes": 491
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "DONY ENDRASSANTO, S.H., M.H.",
+     "personalVotes": 869
+    }
+   ],
+   "party": "nasdem",
+   "partyOnlyVotes": 23731,
+   "partyTotalVotes": 119358,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "SLAMET ABADI",
+     "personalVotes": 1421
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "ASEP KOMARUDIN",
+     "personalVotes": 1059
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "FAJAR MURDANINGSIH",
+     "personalVotes": 419
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "EDI RAYADI, S.H.",
+     "personalVotes": 555
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "RAHAYU KURNIATI",
+     "personalVotes": 241
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "AMAN SULAIMAN",
+     "personalVotes": 242
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "M. TITO SUTALAKSANA",
+     "personalVotes": 125
+    }
+   ],
+   "party": "buruh",
+   "partyOnlyVotes": 3774,
+   "partyTotalVotes": 7836,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "HUDZAIFAH MUHIBULLAH",
+     "personalVotes": 2965
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "NENA HERLINA",
+     "personalVotes": 1114
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "KUSNANDAR PRIJADIKUSUMA",
+     "personalVotes": 565
+    }
+   ],
+   "party": "gelora",
+   "partyOnlyVotes": 6136,
+   "partyTotalVotes": 10780,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": true,
+     "listPosition": 1,
+     "name": "Dr. K.H. SURAHMAN HIDAYAT, Lc., M.A.",
+     "personalVotes": 71497
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "MIRANTI MAYANGSARI, S.I.Kom.",
+     "personalVotes": 20137
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "Dr. H. INDRA KUSUMAH, S.Psi., M.Si.",
+     "personalVotes": 16519
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "TSABITAH TAQIYYAH",
+     "personalVotes": 12584
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "HILWA SYAHIDAH BANAN, S.Ag.",
+     "personalVotes": 4183
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "DEDE SUDRAJAT",
+     "personalVotes": 6977
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "Ir. H. ENCOK KURYASA, M.M.",
+     "personalVotes": 1219
+    }
+   ],
+   "party": "pks",
+   "partyOnlyVotes": 48462,
+   "partyTotalVotes": 181578,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "AMRON ASYHARI",
+     "personalVotes": 209
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "AZIZAH",
+     "personalVotes": 216
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "RACHMAT FAUZI",
+     "personalVotes": 121
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "AAN NURJANAH",
+     "personalVotes": 119
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "DADE SUPRIADI",
+     "personalVotes": 132
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "MAMAN SUPRIATMAN",
+     "personalVotes": 71
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "DIDI WIRATA DIRJA",
+     "personalVotes": 341
+    }
+   ],
+   "party": "pkn",
+   "partyOnlyVotes": 1096,
+   "partyTotalVotes": 2305,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "Drs. SUDRAJAT",
+     "personalVotes": 1476
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "TIMTIM MULYANI, A.Md.",
+     "personalVotes": 324
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "UDIN HASANUDIN, S.H.",
+     "personalVotes": 327
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "HANURA IRAWATI",
+     "personalVotes": 330
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "ENDI ROHENDIANA",
+     "personalVotes": 180
+    }
+   ],
+   "party": "hanura",
+   "partyOnlyVotes": 1766,
+   "partyTotalVotes": 4403,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "CHOIRUL UMAM",
+     "personalVotes": 692
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "RAFI MUHAMAD AMAR",
+     "personalVotes": 476
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "WAZNA ESA KILWO, S.PdI.",
+     "personalVotes": 211
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "ENJANG SUHARDI",
+     "personalVotes": 263
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "M. RAIHAN",
+     "personalVotes": 131
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "DEA ANANDA LESTARI",
+     "personalVotes": 92
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "HARRY RISTANTO",
+     "personalVotes": 125
+    }
+   ],
+   "party": "garuda",
+   "partyOnlyVotes": 1377,
+   "partyTotalVotes": 3367,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "DIPO NURHADI ILHAM, S.E., M.M., M.B.A.",
+     "personalVotes": 35613
+    },
+    {
+     "electedOfficial": true,
+     "listPosition": 2,
+     "name": "Ir. H. HERRY DERMAWAN",
+     "personalVotes": 47460
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "SUCIATI NUR RAHMAWINATA",
+     "personalVotes": 4262
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "AAN HANAFI, S.Ag.",
+     "personalVotes": 3477
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "MOHAMMAD ALWAN PRAMEDISCA, S.Ked.",
+     "personalVotes": 2153
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "Hj. ELA R., A.Md.Kep.",
+     "personalVotes": 1318
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "ANNA DIANA SARI",
+     "personalVotes": 1005
+    }
+   ],
+   "party": "pan",
+   "partyOnlyVotes": 24201,
+   "partyTotalVotes": 119489,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "MAHDI PANA",
+     "personalVotes": 1037
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "SITI AKBARIAH",
+     "personalVotes": 616
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "ARIEF MULYADI",
+     "personalVotes": 541
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "MUCHSIN HAVEL KOMARUDDIN, S.Sos.",
+     "personalVotes": 218
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "NOORDINA FAHRIZA, S.E.",
+     "personalVotes": 217
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "NOFIAN SYAHPUTRA",
+     "personalVotes": 123
+    }
+   ],
+   "party": "pbb",
+   "partyOnlyVotes": 2823,
+   "partyTotalVotes": 5575,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "H. Didi Irawadi Syamsuddin, S.H.",
+     "personalVotes": 43584
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "YOSA OCTORA SANTONO, S.Si., M.M.",
+     "personalVotes": 24871
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "Ika Kartika",
+     "personalVotes": 3826
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "Dr. Nurul Iman Mustopa, M.A.",
+     "personalVotes": 2258
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "TURINO YULIANTO",
+     "personalVotes": 2773
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "Nazila Aisy Zahra",
+     "personalVotes": 447
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "Drs. Miftah Alghauts",
+     "personalVotes": 2436
+    }
+   ],
+   "party": "demokrat",
+   "partyOnlyVotes": 18059,
+   "partyTotalVotes": 98254,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "FREDI DARMAWAN, S.E.",
+     "personalVotes": 5401
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "AZIZ HAMDAN RAMDANI, S.H.",
+     "personalVotes": 3109
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "Dr. NUNUNG RUSMIATI, S.Si., M.Si.",
+     "personalVotes": 1226
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "PAULINA TAMARA ELLIA LUMBAN RAJA",
+     "personalVotes": 760
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "RICHIE CHRISTIANDO",
+     "personalVotes": 368
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "ANDIKA TRIPUTRA",
+     "personalVotes": 207
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "Romlah",
+     "personalVotes": 219
+    }
+   ],
+   "party": "psi",
+   "partyOnlyVotes": 9133,
+   "partyTotalVotes": 20423,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "ROFIK HIKMAYANA",
+     "personalVotes": 2189
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "YOYO SUTARYO S",
+     "personalVotes": 939
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "NIRWANA, S.Sos., M.Pd.",
+     "personalVotes": 404
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "KHOSTER SAMUEL, S.H.",
+     "personalVotes": 197
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "SUHENI",
+     "personalVotes": 149
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "LISA CAROLINA",
+     "personalVotes": 235
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "ILHAM FUADDY",
+     "personalVotes": 277
+    }
+   ],
+   "party": "perindo",
+   "partyOnlyVotes": 2815,
+   "partyTotalVotes": 7205,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "ARYA PERMANA GRAHA",
+     "personalVotes": 42344
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "K.H. ASEP A. MAOSHUL AFFANDY",
+     "personalVotes": 46179
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "ENTIN SUMARTINI",
+     "personalVotes": 1661
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "ASEP HERDIS",
+     "personalVotes": 2328
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "PATRIA MUTIARA NUSA",
+     "personalVotes": 555
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "HISBULLAH A. MUKMININ",
+     "personalVotes": 1057
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "YUYUN YUNANI",
+     "personalVotes": 1011
+    }
+   ],
+   "party": "ppp",
+   "partyOnlyVotes": 17057,
+   "partyTotalVotes": 112192,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "Dr. Ir. H. M. YANI SYAFEI, M.T.",
+     "personalVotes": 916
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "Dra. Hj. NINA MARDIANA, M.Ed.",
+     "personalVotes": 1725
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "SYAMSUDIN H. M.",
+     "personalVotes": 223
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 4,
+     "name": "UMI NGAISATUL LATIFAH",
+     "personalVotes": 173
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 5,
+     "name": "WIWIN SUWASRI",
+     "personalVotes": 220
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 6,
+     "name": "SUPIYADI",
+     "personalVotes": 279
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 7,
+     "name": "DAMAR SUNARNO",
+     "personalVotes": 112
+    }
+   ],
+   "party": "ummat",
+   "partyOnlyVotes": 1643,
+   "partyTotalVotes": 5291,
+   "seatsOfficial": 0
+  }
+ ]
+}
