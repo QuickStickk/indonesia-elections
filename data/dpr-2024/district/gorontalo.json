@@ -1,0 +1,492 @@
+{
+ "allocation": [
+  {
+   "divisor": 1,
+   "party": "nasdem",
+   "quotient": 227533.0
+  },
+  {
+   "divisor": 1,
+   "party": "golkar",
+   "quotient": 163074.0
+  },
+  {
+   "divisor": 1,
+   "party": "gerindra",
+   "quotient": 145152.0
+  }
+ ],
+ "id": "gorontalo",
+ "magnitude": 3,
+ "name": "GORONTALO",
+ "parties": [
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "ISMAIL DATAU",
+     "personalVotes": 6220
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "NOORMAN CAMARU",
+     "personalVotes": 2154
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "IDA AYU DWI UTAMI PUTRI",
+     "personalVotes": 665
+    }
+   ],
+   "party": "pkb",
+   "partyOnlyVotes": 5858,
+   "partyTotalVotes": 14897,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": true,
+     "listPosition": 1,
+     "name": "ELNINO M. HUSEIN MOHI, S.T., M.Si.",
+     "personalVotes": 126129
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "NURUL SYAMSU PANNA",
+     "personalVotes": 5236
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "IVANA OKTAVIANI NAJOAN",
+     "personalVotes": 1392
+    }
+   ],
+   "party": "gerindra",
+   "partyOnlyVotes": 12395,
+   "partyTotalVotes": 145152,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "RONNIE SIANTURI",
+     "personalVotes": 28639
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "Dr. SJAFRUDIN MOSII, S.E., M.M., CSFA.",
+     "personalVotes": 6079
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "MEISKE LAMADLAUW",
+     "personalVotes": 3137
+    }
+   ],
+   "party": "pdip",
+   "partyOnlyVotes": 8370,
+   "partyTotalVotes": 46225,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": true,
+     "listPosition": 1,
+     "name": "RUSLI HABIBIE",
+     "personalVotes": 95379
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "ROEM KONO",
+     "personalVotes": 25602
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "IDAH SYAHIDAH RUSLI HABIBIE",
+     "personalVotes": 27527
+    }
+   ],
+   "party": "golkar",
+   "partyOnlyVotes": 14566,
+   "partyTotalVotes": 163074,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": true,
+     "listPosition": 1,
+     "name": "RACHMAT GOBEL",
+     "personalVotes": 195322
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "Dr. RUSTAM HS AKILI, S.E., S.H., M.H.",
+     "personalVotes": 11327
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "Prof. Dr. Ir. WINARNI D. MONOARFA, M.S.",
+     "personalVotes": 7943
+    }
+   ],
+   "party": "nasdem",
+   "partyOnlyVotes": 12941,
+   "partyTotalVotes": 227533,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "Saipul Anwar",
+     "personalVotes": 1000
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "Aldo Alfredo Kaeng",
+     "personalVotes": 356
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "Wiwik Aswanti, S.H.",
+     "personalVotes": 127
+    }
+   ],
+   "party": "buruh",
+   "partyOnlyVotes": 964,
+   "partyTotalVotes": 2447,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "WAHYUDIN LIHAWA, M.K.K.K.",
+     "personalVotes": 2564
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "GALANG PRATAMA BOTUTIHE",
+     "personalVotes": 905
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "RANI RAMLY HARUN",
+     "personalVotes": 293
+    }
+   ],
+   "party": "gelora",
+   "partyOnlyVotes": 1586,
+   "partyTotalVotes": 5348,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "AGUS SUGENG WIDODO, S.Si.T., M.M.",
+     "personalVotes": 11133
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "MOH. NASHRULLAH ABAS, S.T.",
+     "personalVotes": 2252
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "LUTFIAH MAZIDAH HABIBIE",
+     "personalVotes": 747
+    }
+   ],
+   "party": "pks",
+   "partyOnlyVotes": 3458,
+   "partyTotalVotes": 17590,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "HARTATI SAFEI BALLANTYNE",
+     "personalVotes": 548
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "SINTHIA AKSAR",
+     "personalVotes": 156
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "BENY IRAWAN",
+     "personalVotes": 62
+    }
+   ],
+   "party": "pkn",
+   "partyOnlyVotes": 204,
+   "partyTotalVotes": 970,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "HAMID ACHMAD",
+     "personalVotes": 2809
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "SRY IVONNY MONOARFA, S.T.",
+     "personalVotes": 1414
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "ROSTIAWATI",
+     "personalVotes": 275
+    }
+   ],
+   "party": "hanura",
+   "partyOnlyVotes": 1486,
+   "partyTotalVotes": 5984,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "NANANG BAIHAKKI",
+     "personalVotes": 623
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "NURLAILA",
+     "personalVotes": 328
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "WAHYUDI YUSUF, S.E.",
+     "personalVotes": 161
+    }
+   ],
+   "party": "garuda",
+   "partyOnlyVotes": 551,
+   "partyTotalVotes": 1663,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "CONNY GOBEL",
+     "personalVotes": 9613
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "IZHAR RASMIN WAKIDEN, S.T.",
+     "personalVotes": 1455
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "INDRA GOBEL",
+     "personalVotes": 1343
+    }
+   ],
+   "party": "pan",
+   "partyOnlyVotes": 2738,
+   "partyTotalVotes": 15149,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "ILHAM BADERAN",
+     "personalVotes": 571
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "FITRIATY SUPARMAN",
+     "personalVotes": 497
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "MUHAMAD DANDI BAGULU",
+     "personalVotes": 141
+    }
+   ],
+   "party": "pbb",
+   "partyOnlyVotes": 343,
+   "partyTotalVotes": 1552,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "M. HARPIN ONDEH, S.H.",
+     "personalVotes": 8840
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "USMAN MODJO",
+     "personalVotes": 1594
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "FITRI OINTU",
+     "personalVotes": 675
+    }
+   ],
+   "party": "demokrat",
+   "partyOnlyVotes": 2981,
+   "partyTotalVotes": 14090,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "Wempy W. Pangakuang, S.E.",
+     "personalVotes": 1201
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "Mersi Nantaria Telaumbanua",
+     "personalVotes": 212
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "Tony Nugroho",
+     "personalVotes": 350
+    }
+   ],
+   "party": "psi",
+   "partyOnlyVotes": 706,
+   "partyTotalVotes": 2469,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "CLEMENS EFRAIM MUSA",
+     "personalVotes": 4871
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "EDY SUNARYA",
+     "personalVotes": 270
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "FARAH NASYA ADANI",
+     "personalVotes": 165
+    }
+   ],
+   "party": "perindo",
+   "partyOnlyVotes": 537,
+   "partyTotalVotes": 5843,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "Prof. Dr. Hj. FORY ARMIN NAWAY, M.Pd.",
+     "personalVotes": 38217
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "Dr. Drs. H. IDRIS RAHIM, M.M.",
+     "personalVotes": 4865
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "SAWALUDIN",
+     "personalVotes": 23235
+    }
+   ],
+   "party": "ppp",
+   "partyOnlyVotes": 4403,
+   "partyTotalVotes": 70720,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "RAMLI KASIM, S.E., M.Si.",
+     "personalVotes": 480
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "ALVON USMAN, S.H.",
+     "personalVotes": 214
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "SARJIATI",
+     "personalVotes": 155
+    }
+   ],
+   "party": "ummat",
+   "partyOnlyVotes": 228,
+   "partyTotalVotes": 1077,
+   "seatsOfficial": 0
+  }
+ ]
+}

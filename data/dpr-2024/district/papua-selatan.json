@@ -1,0 +1,468 @@
+{
+ "allocation": [
+  {
+   "divisor": 1,
+   "party": "pdip",
+   "quotient": 54416.0
+  },
+  {
+   "divisor": 1,
+   "party": "nasdem",
+   "quotient": 50241.0
+  },
+  {
+   "divisor": 1,
+   "party": "pkb",
+   "quotient": 42490.0
+  }
+ ],
+ "id": "papua-selatan",
+ "magnitude": 3,
+ "name": "PAPUA SELATAN",
+ "parties": [
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "INDRAJAYA, S.E.",
+     "personalVotes": 18169
+    },
+    {
+     "electedOfficial": true,
+     "listPosition": 2,
+     "name": "KRISTOSIMUS YOHANES AGAWEMU",
+     "personalVotes": 19267
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "FERA SJOSILAWATI",
+     "personalVotes": 507
+    }
+   ],
+   "party": "pkb",
+   "partyOnlyVotes": 4547,
+   "partyTotalVotes": 42490,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "IRENE",
+     "personalVotes": 14724
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "JOSSEFINE IRIANI KEWAMIJAI",
+     "personalVotes": 3237
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "TONY F. WAKUM",
+     "personalVotes": 3036
+    }
+   ],
+   "party": "gerindra",
+   "partyOnlyVotes": 6457,
+   "partyTotalVotes": 27454,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": true,
+     "listPosition": 1,
+     "name": "EDOARDUS KAIZE",
+     "personalVotes": 42822
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "Z. LEANDER OHOIWUTUN",
+     "personalVotes": 2563
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "BERTHA",
+     "personalVotes": 3229
+    }
+   ],
+   "party": "pdip",
+   "partyOnlyVotes": 5802,
+   "partyTotalVotes": 54416,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "AGUSTINUS MANIBUY, S.Pi., M.Si.",
+     "personalVotes": 7197
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "MUHAMMAD TOPAN SYAH, S.H., M.H.",
+     "personalVotes": 17926
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "MARIA YOSEPHIN LETSOIN, S.E.",
+     "personalVotes": 1332
+    }
+   ],
+   "party": "golkar",
+   "partyOnlyVotes": 3994,
+   "partyTotalVotes": 30449,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": true,
+     "listPosition": 1,
+     "name": "H. SULAEMAN L. HAMZAH",
+     "personalVotes": 26255
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "STEVEN ABRAHAM, A.Md.",
+     "personalVotes": 18501
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "PASCHALINA CH. M. RAHAWARIN, M.Si.",
+     "personalVotes": 1864
+    }
+   ],
+   "party": "nasdem",
+   "partyOnlyVotes": 3621,
+   "partyTotalVotes": 50241,
+   "seatsOfficial": 1
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "FRANSISKUS DAHE BULIN, S.E.",
+     "personalVotes": 950
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "ADE SIPA FAUJIAH",
+     "personalVotes": 223
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "RAHMAN HADI WIJAYA",
+     "personalVotes": 123
+    }
+   ],
+   "party": "buruh",
+   "partyOnlyVotes": 636,
+   "partyTotalVotes": 1932,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "Pdt. ZADRAK ELWUAR, S.Th., M.H.",
+     "personalVotes": 3517
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "ADELIA DITA GALUHI",
+     "personalVotes": 326
+    }
+   ],
+   "party": "gelora",
+   "partyOnlyVotes": 987,
+   "partyTotalVotes": 4830,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "KUSMANTO, S.H., M.H.",
+     "personalVotes": 21311
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "THEODORUS ERO, S.Sos.",
+     "personalVotes": 2969
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "MARDIA, S.Pd.",
+     "personalVotes": 656
+    }
+   ],
+   "party": "pks",
+   "partyOnlyVotes": 2349,
+   "partyTotalVotes": 27285,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "BERTY RANDEBUA",
+     "personalVotes": 614
+    }
+   ],
+   "party": "pkn",
+   "partyOnlyVotes": 405,
+   "partyTotalVotes": 1019,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "JOHANNIS CHRISTIANUS GEBZE",
+     "personalVotes": 2673
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "JETER WILLIAM M. TITIHERU, S.Sos.",
+     "personalVotes": 403
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "TETSI EMILIANA SAWI, S.Th.",
+     "personalVotes": 1232
+    }
+   ],
+   "party": "hanura",
+   "partyOnlyVotes": 1032,
+   "partyTotalVotes": 5340,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "YAKOMINA MAGHINGGO",
+     "personalVotes": 977
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "DANDI",
+     "personalVotes": 256
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "NUNUNG SUDRAJAT",
+     "personalVotes": 157
+    }
+   ],
+   "party": "garuda",
+   "partyOnlyVotes": 436,
+   "partyTotalVotes": 1826,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "ABDUL GANING, S.E.",
+     "personalVotes": 28012
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "IRYANTO HEYMOYE ONDIKELEU",
+     "personalVotes": 1124
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "KURNIA SARI",
+     "personalVotes": 555
+    }
+   ],
+   "party": "pan",
+   "partyOnlyVotes": 1885,
+   "partyTotalVotes": 31576,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "KEMAL IDRUS MAY",
+     "personalVotes": 685
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "ARITA ADELHEID M. ORINBAO",
+     "personalVotes": 197
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "ISAK RUMBOY",
+     "personalVotes": 327
+    }
+   ],
+   "party": "pbb",
+   "partyOnlyVotes": 378,
+   "partyTotalVotes": 1587,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "JOHAN FRANSISKUS WENEHEN",
+     "personalVotes": 2493
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "HERMAN ADE, S.IP.",
+     "personalVotes": 725
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "SINTA JOHAN KARTIKA, S.I.Kom.",
+     "personalVotes": 315
+    }
+   ],
+   "party": "demokrat",
+   "partyOnlyVotes": 1778,
+   "partyTotalVotes": 5311,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "GABRIEL NDAWI, S.H., M.H.",
+     "personalVotes": 1688
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "Maria M.S. Nahinde",
+     "personalVotes": 1108
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "DANIEL HATTA, S.Sos., M.H.",
+     "personalVotes": 611
+    }
+   ],
+   "party": "psi",
+   "partyOnlyVotes": 1980,
+   "partyTotalVotes": 5387,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "MOH. RACHMAN",
+     "personalVotes": 1326
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "MAXMILLIAN A.X APITULEY",
+     "personalVotes": 628
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "NAOMI JESICA",
+     "personalVotes": 304
+    }
+   ],
+   "party": "perindo",
+   "partyOnlyVotes": 1999,
+   "partyTotalVotes": 4257,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "H. CHAERUL ANWAR NATSIR, S.T., M.M.",
+     "personalVotes": 3556
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "ANDI AMAR, S.E.",
+     "personalVotes": 2535
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 3,
+     "name": "EVANIS ELMUNIR SOUISAY",
+     "personalVotes": 148
+    }
+   ],
+   "party": "ppp",
+   "partyOnlyVotes": 1104,
+   "partyTotalVotes": 7343,
+   "seatsOfficial": 0
+  },
+  {
+   "candidates": [
+    {
+     "electedOfficial": false,
+     "listPosition": 1,
+     "name": "AHMAD JALIL SYA'BANI",
+     "personalVotes": 281
+    },
+    {
+     "electedOfficial": false,
+     "listPosition": 2,
+     "name": "DEWI AYU ROBUNI",
+     "personalVotes": 108
+    }
+   ],
+   "party": "ummat",
+   "partyOnlyVotes": 253,
+   "partyTotalVotes": 642,
+   "seatsOfficial": 0
+  }
+ ]
+}

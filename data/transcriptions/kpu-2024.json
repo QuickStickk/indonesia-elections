@@ -1,0 +1,172 @@
+{
+ "2024kpt360_L3.pdf": {
+  "sha256": "1c2d9680395ec378ee314441769ef91b526e5cad5d254e09f96da52750f84a8c",
+  "blocks": [
+   {
+    "district": "PAPUA BARAT DAYA",
+    "party": 16,
+    "page": 660,
+    "partyOnly": 491,
+    "candidates": [
+     [
+      1,
+      "TAMAR BAFADAL",
+      1253
+     ],
+     [
+      2,
+      "ALNES HENFIE RIRUMA",
+      1220
+     ],
+     [
+      3,
+      "MELIANUS ULIMPA",
+      1637
+     ]
+    ],
+    "total": 4601
+   },
+   {
+    "district": "PAPUA BARAT DAYA",
+    "party": 17,
+    "page": 660,
+    "partyOnly": 345,
+    "candidates": [
+     [
+      1,
+      "ABDUL AZIZ LA ODE",
+      2672
+     ],
+     [
+      2,
+      "M. SYAHRIL WASAHUA",
+      227
+     ],
+     [
+      3,
+      "SYAHRAENI",
+      129
+     ]
+    ],
+    "total": 3373
+   },
+   {
+    "district": "PAPUA BARAT DAYA",
+    "party": 24,
+    "page": 660,
+    "partyOnly": 62,
+    "candidates": [
+     [
+      1,
+      "AMIR MUSA",
+      257
+     ],
+     [
+      2,
+      "SUGENG WIYANTO",
+      41
+     ],
+     [
+      3,
+      "KHOIRI YATUSHOLIKHAH",
+      58
+     ]
+    ],
+    "total": 418
+   }
+  ]
+ },
+ "2024kpt1060.pdf": {
+  "sha256": "bf17505f12c23d93dbe106c32acd2b2165ea8563f41584bc61bf235c7b61b9d6",
+  "blocks": [
+   {
+    "district": "KALIMANTAN TIMUR",
+    "party": 17,
+    "page": 28,
+    "partyOnly": 8141,
+    "candidates": [
+     [
+      1,
+      "H. MUHAMMAD SURDI",
+      12785
+     ],
+     [
+      2,
+      "AHMAD ROSYIDI, Em.S., S.Pd.I.",
+      5932
+     ],
+     [
+      3,
+      "BALIYAH MUNADJAT",
+      853
+     ],
+     [
+      4,
+      "MUHAMMAD HIFNIE SYARKAWIE",
+      3355
+     ],
+     [
+      5,
+      "H. SUNAMIN",
+      1098
+     ],
+     [
+      6,
+      "MUTHMAINAH",
+      1089
+     ],
+     [
+      7,
+      "Dr. H. TAJUDDIN, M.H.",
+      4474
+     ],
+     [
+      8,
+      "NORJANNA, S.E.",
+      866
+     ]
+    ],
+    "total": 38593
+   },
+   {
+    "district": "KALIMANTAN TIMUR",
+    "party": 24,
+    "page": 28,
+    "partyOnly": 1482,
+    "candidates": [
+     [
+      1,
+      "DELVINA TRI AGUSTIN, S.I.Kom., S.H., M.Kom.",
+      1228
+     ],
+     [
+      2,
+      "Dr. SUDIRMAN, M.Si.",
+      704
+     ],
+     [
+      3,
+      "H. M. DJAFAR HAMMA, S.E.",
+      396
+     ],
+     [
+      4,
+      "ISMAIL NURDIN SAID, M.M.",
+      581
+     ],
+     [
+      5,
+      "SARIYAH",
+      376
+     ],
+     [
+      6,
+      "H. SYAMSUAR RUBIYANTO",
+      378
+     ]
+    ],
+    "total": 5145
+   }
+  ]
+ }
+}
