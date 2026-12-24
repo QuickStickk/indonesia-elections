@@ -4,7 +4,7 @@ The [MIT licence](LICENSE) covers the code and original documentation in this re
 
 Position at 24 December 2026. This is a working assessment, not legal advice. Source IDs refer to [docs/SOURCES.md](docs/SOURCES.md).
 
-**No third-party data file is currently committed.** `data/` holds a party register, national totals already quoted in the documentation, and file addresses with hashes. Extracted KPU votes and candidate names are kept in an ignored folder until reuse is confirmed.
+**Committed KPU-derived data.** `data/dpr-2024/` and `data/transcriptions/` hold votes, seats and candidate names extracted from KPU decisions. The KPU files themselves are not committed.
 
 ## Rule for adding data
 
@@ -29,7 +29,7 @@ Texts were read as transcriptions or landing pages. Election decisions of the KP
 | Source | Stated terms | Position |
 |---|---|---|
 | Texts of laws and court decisions | Art 42 | Quotation and linking appear permitted |
-| KPU decisions and annexes (S101-S104, S115) | No reuse licence found; copyright notice on site | **Unresolved.** Figures are facts, but do not commit the files. Publishing transcribed figures needs the owner's decision or KPU confirmation (G040) |
+| KPU decisions and annexes (S101-S104, S115, S116) | No reuse licence found; copyright notice on site | **Unconfirmed; published by owner decision.** See below |
 | KPU open data portal (S110) | Free use without altering content, citing the source | **Unresolved for derived datasets**: "without altering" conflicts with transformation |
 | data.go.id (S111) | Per dataset | Check each before use |
 | ANTARA (S105, S107) | Publisher restricts reuse and automated indexing | Cite by link; do not copy |
@@ -46,6 +46,15 @@ Texts were read as transcriptions or landing pages. Election decisions of the KP
 Terms for BPS, the Constitutional Court, ANRI, the National Library and the Ministry of Home Affairs could not be read (G047).
 
 Do not combine ODbL and CC BY-SA material in one output without review.
+
+## Publication of DPR 2024 figures
+
+On 24 December 2026 the repository owner decided to publish the DPR 2024 figures and candidate names from KPU decisions with attribution, without written permission from the KPU.
+
+- Basis relied on: the figures are official election results; Law 28/2014 excludes data as such (Art 41) and permits use of government publications unless protection is declared (Art 43(b)).
+- Risk accepted: KPU pages carry a copyright notice, which may engage the exception in Art 43(b). Attribution is not itself a licence. This is not legal advice.
+- Attribution: Komisi Pemilihan Umum, Decisions 360/2024 (Annex III), 1060/2024 and 1206/2024, from jdih.kpu.go.id, accessed 24 December 2026, transformed by this atlas. No endorsement is implied.
+- Objections: raise an issue in the repository; disputed data can be removed.
 
 ## Personal data
 

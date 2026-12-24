@@ -1,6 +1,6 @@
 # Draft request to KPU on reuse of election results
 
-Status: draft, not sent. The repository owner fills in the bracketed fields and sends it through KPU's public information channel. It relates to gap G040.
+Status: draft, not sent. The repository owner fills in the bracketed fields and sends it through KPU's public information channel. It relates to gap G040. The owner has since published the DPR 2024 data without waiting; sending this is still advisable.
 
 ---
 

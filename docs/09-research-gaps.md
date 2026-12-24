@@ -56,6 +56,6 @@ Position at 24 December 2026. IDs are permanent; numbering has gaps by subject. 
 | G023 | Law creating Papua Barat Daya | Lineage | Likely Law 29/2022 | Text | Citation | 3 | Read the law | open |
 | G024 | Row-count assumptions for data volume | Architecture | One synthetic size measurement | Real counts | Wrong splitting | 3 | Count after extraction | open |
 | G025 | TopoJSON size untested | Performance | None | Trial build | Slow map | 2 | Phase 3 trial | open |
-| G040 | Reuse position for KPU documents and figures | All results data | Copyright law text (S035); site notices; portal terms (S110). Figures kept local meanwhile; request drafted in [11](11-kpu-reuse-request.md) | Clear licence or confirmation | May block publication | 1 | Owner decision; ask KPU | open |
+| G040 | Reuse position for KPU documents and figures | All results data | Copyright law text (S035); site notices; portal terms (S110). Owner decided on 24 December 2026 to publish DPR 2024 with attribution; request drafted in [11](11-kpu-reuse-request.md), not sent | Clear licence or confirmation | KPU could ask for removal | 1 | Ask KPU | open (risk accepted) |
 | G047 | Terms of BPS, MK, ANRI, National Library, Kemendagri and BIG | Sources, maps | Pages unreadable or not read | Terms text | Cannot redistribute | 2 | Read by browser; request permission | open |
 | G048 | Personal data law provisions beyond Arts 1 and 4 | Candidate records | Two articles (S037) | Exemptions and public-figure provisions | Privacy risk | 2 | Read the full law | open |

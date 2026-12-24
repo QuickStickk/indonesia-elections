@@ -6,7 +6,7 @@ Canonical instructions for coding agents. `AGENTS.md` points here.
 
 An independent, politically neutral, static atlas of Indonesia's electoral history. MIT code; data licensed source by source. Intended host: GitHub Pages under `/indonesia-elections/`.
 
-Current stage: DPR 2024 data pipeline and a local website exist; **nothing is deployed and no dataset is published**. Do not describe anything as working until it is, and do not list commands here before they exist.
+Current stage: DPR 2024 data and website. The site is deployed to GitHub Pages from `main` by `.github/workflows/pages.yml`. Do not describe anything as working until it is, and do not list commands here before they exist.
 
 ## Before working
 
@@ -77,13 +77,13 @@ British English; keep official Indonesian terms with a short gloss at first use.
 ```
 pip install -r requirements-dev.txt     # in a virtual environment
 python -m unittest discover -s test     # unit tests, synthetic inputs, no network
-python -m scripts.build_dpr_2024        # downloads locked KPU files, builds into research-cache/
+python -m scripts.build_dpr_2024        # downloads locked KPU files, builds into data/dpr-2024/
 python test/smoke.py                    # browser test, synthetic data; needs Edge (SMOKE_CHANNEL=chrome for Chrome)
-python -m scripts.assemble_site         # stages site and local data into _site/
+python -m scripts.assemble_site         # stages site and committed data into _site/
 python -m http.server -d _site          # preview at http://localhost:8000/
 ```
 
-Scanned pages are typed into `research-cache/kpu-2024/transcribed.json`; without it the build reports the missing blocks. Keep extracted KPU figures and candidate names out of Git until G040 is closed. Add tests with new code. There are no JavaScript unit tests: keep calculations in Python and the browser code to presentation. `_site/` contains KPU figures; do not commit or publish it. Do not claim a check passed unless it was run. Do not add empty suites, placeholder workflows or badges.
+Scanned pages are typed into `data/transcriptions/kpu-2024.json`. The owner decided on 24 December 2026 to publish DPR 2024 figures and candidate names without written KPU permission (G040, [DATA_LICENSE.md](DATA_LICENSE.md)); that decision covers no other source or dataset. KPU files themselves are not committed. Add tests with new code. There are no JavaScript unit tests: keep calculations in Python and the browser code to presentation. `_site/` is build output; do not commit it. Do not claim a check passed unless it was run. Do not add empty suites, placeholder workflows or badges.
 
 ## Git
 

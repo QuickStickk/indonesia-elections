@@ -77,7 +77,7 @@ test/  docs/
 
 ## Data ingestion
 
-1. **Acquire**: a script downloads each official file to an ignored cache and records URL, date, size and SHA-256. Raw files are not committed while their reuse position is unresolved.
+1. **Acquire**: a script downloads each official file to an ignored cache and records URL, date, size and SHA-256. Raw files are not committed; the extracted DPR 2024 data is (see DATA_LICENSE.md).
 2. **Extract**: text layers with a positional PDF reader; scans need OCR or manual transcription. The output is a reviewed table with page locators.
 3. **Reconcile**: rows, columns and carried totals must add (check `V09`) before a table is accepted.
 4. **Normalise**: map labels to party, region and district IDs through reviewed tables.

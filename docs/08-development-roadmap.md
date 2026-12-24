@@ -50,7 +50,7 @@ The requested order is kept with one change: **presidential and DPD 2024 move di
 
 ### Phase 2: DPR 2024 data
 
-Status: started 24 December 2026. Party, candidate and seat data reconcile for the amended results. Voter and ballot statistics, the region register and published output remain. Figures stay local pending G040.
+Status: started 24 December 2026. Party, candidate and seat data reconcile for the amended results. Voter and ballot statistics, the region register and machine-readable exports remain. Results are published by owner decision (G040).
 
 - **Objective**: a reproducible, validated DPR 2024 dataset.
 - **Dependencies**: owner decision on publishing figures from KPU documents (G040).
@@ -74,7 +74,7 @@ Status: started 24 December 2026. Party, candidate and seat data reconcile for t
 
 ### Phase 4: DPR 2024 site
 
-Status: built for local use on 24 December 2026, ahead of Phase 3 at the owner's request: district list instead of a map. Not done: continuous integration, deployment, a keyboard and screen-reader review by a person. Deployment also waits on G040.
+Status: built for local use on 24 December 2026, ahead of Phase 3 at the owner's request: district list instead of a map. Continuous integration and GitHub Pages deployment added the same day. Not done: a keyboard and screen-reader review by a person.
 
 - **Objective**: a usable, accessible public site for one election.
 - **Dependencies**: Phases 2 and 3 (the grid view needs only Phase 2).

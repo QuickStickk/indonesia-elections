@@ -118,4 +118,4 @@ Downloaded from `https://jdih.kpu.go.id/data/data_kepkpu/<file>` on 24 December 
 ## Required before publishing DPR 2024
 
 - Obtain voter and ballot statistics (G012).
-- Resolve the reuse position for KPU documents (G040).
+- Obtain KPU confirmation of reuse; publication rests on the owner's decision (G040).
