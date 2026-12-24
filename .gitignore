@@ -221,3 +221,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Indonesia Election Atlas ---
+
+# The Python template above ignores build/ and lib/ anywhere in the tree.
+# Compiled data and browser modules must stay trackable.
+!data/build/
+!js/lib/
+
+# Local research downloads and caches (never committed)
+/research-cache/
+/tmp/
+*.part
+
+# Node and browser test artefacts
+node_modules/
+/test-results/
+/playwright-report/
+
+# Staged site for GitHub Pages
+/_site/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Local agent settings and secrets
+.claude/settings.local.json
+.env.*
+!.env.example
+*.pem
+*.key
