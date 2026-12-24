@@ -1,2 +1,3 @@
 # Data build only; the browser code has no dependencies. See docs/07-technical-architecture.md.
 pypdfium2==5.16.0
+shapely==2.2.0

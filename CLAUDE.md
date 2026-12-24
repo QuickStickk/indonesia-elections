@@ -79,6 +79,7 @@ pip install -r requirements-dev.txt     # in a virtual environment
 python -m unittest discover -s test     # unit tests, synthetic inputs, no network
 python -m scripts.build_dpr_2024        # downloads locked KPU files, builds into data/dpr-2024/
 python test/smoke.py                    # browser test, synthetic data; needs Edge (SMOKE_CHANNEL=chrome for Chrome)
+python -m scripts.build_map             # downloads the locked boundary file, writes data/dpr-2024/map.json
 python -m scripts.assemble_site         # stages site and committed data into _site/
 python -m http.server -d _site          # preview at http://localhost:8000/
 ```

@@ -34,7 +34,7 @@ Texts were read as transcriptions or landing pages. Election decisions of the KP
 | data.go.id (S111) | Per dataset | Check each before use |
 | ANTARA (S105, S107) | Publisher restricts reuse and automated indexing | Cite by link; do not copy |
 | Other news sources | All rights reserved unless stated | Cite by link |
-| geoBoundaries gbOpen (S143) | Per boundary record: ADM1 is ODbL; ADM2 is CC BY 3.0 IGO | Usable with attribution; ODbL adds share-alike |
+| geoBoundaries gbOpen (S143) | Per boundary record: ADM1 is ODbL; ADM2 is CC BY 3.0 IGO | ADM2 used. `data/dpr-2024/map.json` is derived from it and stays under CC BY 3.0 IGO: BPS, WFP and OCHA ROAP via geoBoundaries, dissolved and simplified by this atlas. ADM1 (share-alike) is not used |
 | OCHA COD-AB (S144) | CC BY-IGO | Usable with attribution |
 | OpenStreetMap (S147) | ODbL | Usable with attribution and share-alike |
 | BIG (S145) | Terms not read | **Unresolved** |

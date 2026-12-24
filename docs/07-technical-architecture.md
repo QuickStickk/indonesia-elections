@@ -105,6 +105,7 @@ Dissolve and topology-preserving simplification are needed. The standard library
 |---|---|
 | Browser | none |
 | Data build | Python 3.12 standard library, plus the PDF reader below |
+| Map geometry | `shapely` 2.2.0 (BSD-3-Clause), build time only, to merge regency polygons. The output is SVG paths on an integer grid, so the browser needs no mapping library |
 | PDF text | `pypdfium2` 5.16.0 (BSD-3-Clause and Apache-2.0), pinned in `requirements.txt`, build time only. Text is rebuilt into table rows from its position. It replaced `pdftotext`, whose layout output split or clipped table cells and whose usable modes differ between Xpdf and Poppler |
 | OCR | only if needed, with mandatory reconciliation |
 | Geometry | one of the two options above, build-time only |

@@ -3,6 +3,9 @@
   {
    "id": "aceh-i",
    "magnitude": 7,
+   "mostVotes": [
+    "pkb"
+   ],
    "name": "ACEH I",
    "seats": {
     "demokrat": 1,
@@ -17,6 +20,9 @@
   {
    "id": "aceh-ii",
    "magnitude": 6,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "ACEH II",
    "seats": {
     "gerindra": 1,
@@ -29,6 +35,9 @@
   {
    "id": "sumatera-utara-i",
    "magnitude": 10,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "SUMATERA UTARA I",
    "seats": {
     "demokrat": 1,
@@ -43,6 +52,9 @@
   {
    "id": "sumatera-utara-ii",
    "magnitude": 10,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "SUMATERA UTARA II",
    "seats": {
     "demokrat": 1,
@@ -57,6 +69,9 @@
   {
    "id": "sumatera-utara-iii",
    "magnitude": 10,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "SUMATERA UTARA III",
    "seats": {
     "demokrat": 1,
@@ -71,6 +86,9 @@
   {
    "id": "sumatera-barat-i",
    "magnitude": 8,
+   "mostVotes": [
+    "nasdem"
+   ],
    "name": "SUMATERA BARAT I",
    "seats": {
     "gerindra": 1,
@@ -85,6 +103,9 @@
   {
    "id": "sumatera-barat-ii",
    "magnitude": 6,
+   "mostVotes": [
+    "pks"
+   ],
    "name": "SUMATERA BARAT II",
    "seats": {
     "demokrat": 1,
@@ -98,6 +119,9 @@
   {
    "id": "riau-i",
    "magnitude": 7,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "RIAU I",
    "seats": {
     "demokrat": 1,
@@ -111,6 +135,9 @@
   {
    "id": "riau-ii",
    "magnitude": 6,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "RIAU II",
    "seats": {
     "gerindra": 1,
@@ -124,6 +151,9 @@
   {
    "id": "jambi",
    "magnitude": 8,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "JAMBI",
    "seats": {
     "demokrat": 1,
@@ -138,6 +168,9 @@
   {
    "id": "sumatera-selatan-i",
    "magnitude": 8,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "SUMATERA SELATAN I",
    "seats": {
     "demokrat": 1,
@@ -152,6 +185,9 @@
   {
    "id": "sumatera-selatan-ii",
    "magnitude": 9,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "SUMATERA SELATAN II",
    "seats": {
     "demokrat": 1,
@@ -167,6 +203,9 @@
   {
    "id": "kepulauan-bangka-belitung",
    "magnitude": 3,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "KEPULAUAN BANGKA BELITUNG",
    "seats": {
     "gerindra": 1,
@@ -177,6 +216,9 @@
   {
    "id": "bengkulu",
    "magnitude": 4,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "BENGKULU",
    "seats": {
     "golkar": 1,
@@ -188,6 +230,9 @@
   {
    "id": "lampung-i",
    "magnitude": 10,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "LAMPUNG I",
    "seats": {
     "demokrat": 1,
@@ -203,6 +248,9 @@
   {
    "id": "lampung-ii",
    "magnitude": 10,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "LAMPUNG II",
    "seats": {
     "demokrat": 1,
@@ -218,6 +266,9 @@
   {
    "id": "kepulauan-riau",
    "magnitude": 4,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "KEPULAUAN RIAU",
    "seats": {
     "gerindra": 1,
@@ -229,6 +280,9 @@
   {
    "id": "dki-jakarta-i",
    "magnitude": 6,
+   "mostVotes": [
+    "pks"
+   ],
    "name": "DKI JAKARTA I",
    "seats": {
     "gerindra": 1,
@@ -241,6 +295,9 @@
   {
    "id": "dki-jakarta-ii",
    "magnitude": 7,
+   "mostVotes": [
+    "pks"
+   ],
    "name": "DKI JAKARTA II",
    "seats": {
     "gerindra": 1,
@@ -254,6 +311,9 @@
   {
    "id": "dki-jakarta-iii",
    "magnitude": 8,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "DKI JAKARTA III",
    "seats": {
     "demokrat": 1,
@@ -268,6 +328,9 @@
   {
    "id": "jawa-barat-i",
    "magnitude": 7,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "JAWA BARAT I",
    "seats": {
     "demokrat": 1,
@@ -281,6 +344,9 @@
   {
    "id": "jawa-barat-ii",
    "magnitude": 10,
+   "mostVotes": [
+    "pkb"
+   ],
    "name": "JAWA BARAT II",
    "seats": {
     "demokrat": 1,
@@ -296,6 +362,9 @@
   {
    "id": "jawa-barat-iii",
    "magnitude": 9,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "JAWA BARAT III",
    "seats": {
     "gerindra": 2,
@@ -310,6 +379,9 @@
   {
    "id": "jawa-barat-iv",
    "magnitude": 6,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "JAWA BARAT IV",
    "seats": {
     "demokrat": 1,
@@ -323,6 +395,9 @@
   {
    "id": "jawa-barat-v",
    "magnitude": 9,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "JAWA BARAT V",
    "seats": {
     "demokrat": 1,
@@ -338,6 +413,9 @@
   {
    "id": "jawa-barat-vi",
    "magnitude": 6,
+   "mostVotes": [
+    "pks"
+   ],
    "name": "JAWA BARAT VI",
    "seats": {
     "gerindra": 1,
@@ -350,6 +428,9 @@
   {
    "id": "jawa-barat-vii",
    "magnitude": 10,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "JAWA BARAT VII",
    "seats": {
     "demokrat": 1,
@@ -365,6 +446,9 @@
   {
    "id": "jawa-barat-viii",
    "magnitude": 9,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "JAWA BARAT VIII",
    "seats": {
     "demokrat": 1,
@@ -379,6 +463,9 @@
   {
    "id": "jawa-barat-ix",
    "magnitude": 8,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "JAWA BARAT IX",
    "seats": {
     "gerindra": 1,
@@ -393,6 +480,9 @@
   {
    "id": "jawa-barat-x",
    "magnitude": 7,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA BARAT X",
    "seats": {
     "gerindra": 1,
@@ -407,6 +497,9 @@
   {
    "id": "jawa-barat-xi",
    "magnitude": 10,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "JAWA BARAT XI",
    "seats": {
     "gerindra": 2,
@@ -421,6 +514,9 @@
   {
    "id": "jawa-tengah-i",
    "magnitude": 8,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TENGAH I",
    "seats": {
     "demokrat": 1,
@@ -435,6 +531,9 @@
   {
    "id": "jawa-tengah-ii",
    "magnitude": 7,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "JAWA TENGAH II",
    "seats": {
     "gerindra": 1,
@@ -447,6 +546,9 @@
   {
    "id": "jawa-tengah-iii",
    "magnitude": 9,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TENGAH III",
    "seats": {
     "demokrat": 1,
@@ -460,6 +562,9 @@
   {
    "id": "jawa-tengah-iv",
    "magnitude": 7,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TENGAH IV",
    "seats": {
     "demokrat": 1,
@@ -472,6 +577,9 @@
   {
    "id": "jawa-tengah-v",
    "magnitude": 8,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TENGAH V",
    "seats": {
     "gerindra": 1,
@@ -485,6 +593,9 @@
   {
    "id": "jawa-tengah-vi",
    "magnitude": 8,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TENGAH VI",
    "seats": {
     "demokrat": 1,
@@ -498,6 +609,9 @@
   {
    "id": "jawa-tengah-vii",
    "magnitude": 7,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TENGAH VII",
    "seats": {
     "gerindra": 1,
@@ -512,6 +626,9 @@
   {
    "id": "jawa-tengah-viii",
    "magnitude": 8,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TENGAH VIII",
    "seats": {
     "demokrat": 1,
@@ -526,6 +643,9 @@
   {
    "id": "jawa-tengah-ix",
    "magnitude": 8,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TENGAH IX",
    "seats": {
     "gerindra": 1,
@@ -539,6 +659,9 @@
   {
    "id": "jawa-tengah-x",
    "magnitude": 7,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "JAWA TENGAH X",
    "seats": {
     "gerindra": 1,
@@ -552,6 +675,9 @@
   {
    "id": "jawa-timur-i",
    "magnitude": 10,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "JAWA TIMUR I",
    "seats": {
     "demokrat": 1,
@@ -567,6 +693,9 @@
   {
    "id": "jawa-timur-ii",
    "magnitude": 7,
+   "mostVotes": [
+    "pkb"
+   ],
    "name": "JAWA TIMUR II",
    "seats": {
     "gerindra": 1,
@@ -580,6 +709,9 @@
   {
    "id": "jawa-timur-iii",
    "magnitude": 7,
+   "mostVotes": [
+    "pkb"
+   ],
    "name": "JAWA TIMUR III",
    "seats": {
     "demokrat": 1,
@@ -592,6 +724,9 @@
   {
    "id": "jawa-timur-iv",
    "magnitude": 8,
+   "mostVotes": [
+    "pkb"
+   ],
    "name": "JAWA TIMUR IV",
    "seats": {
     "gerindra": 2,
@@ -605,6 +740,9 @@
   {
    "id": "jawa-timur-v",
    "magnitude": 8,
+   "mostVotes": [
+    "pkb"
+   ],
    "name": "JAWA TIMUR V",
    "seats": {
     "gerindra": 2,
@@ -617,6 +755,9 @@
   {
    "id": "jawa-timur-vi",
    "magnitude": 9,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TIMUR VI",
    "seats": {
     "gerindra": 1,
@@ -630,6 +771,9 @@
   {
    "id": "jawa-timur-vii",
    "magnitude": 8,
+   "mostVotes": [
+    "demokrat"
+   ],
    "name": "JAWA TIMUR VII",
    "seats": {
     "demokrat": 2,
@@ -643,6 +787,9 @@
   {
    "id": "jawa-timur-viii",
    "magnitude": 10,
+   "mostVotes": [
+    "pkb"
+   ],
    "name": "JAWA TIMUR VIII",
    "seats": {
     "demokrat": 1,
@@ -658,6 +805,9 @@
   {
    "id": "jawa-timur-ix",
    "magnitude": 6,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "JAWA TIMUR IX",
    "seats": {
     "gerindra": 1,
@@ -669,6 +819,9 @@
   {
    "id": "jawa-timur-x",
    "magnitude": 6,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TIMUR X",
    "seats": {
     "gerindra": 1,
@@ -681,6 +834,9 @@
   {
    "id": "jawa-timur-xi",
    "magnitude": 8,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "JAWA TIMUR XI",
    "seats": {
     "demokrat": 1,
@@ -695,6 +851,9 @@
   {
    "id": "daerah-istimewa-yogyakarta",
    "magnitude": 8,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "DAERAH ISTIMEWA YOGYAKARTA",
    "seats": {
     "gerindra": 1,
@@ -709,6 +868,9 @@
   {
    "id": "banten-i",
    "magnitude": 6,
+   "mostVotes": [
+    "pkb"
+   ],
    "name": "BANTEN I",
    "seats": {
     "demokrat": 1,
@@ -722,6 +884,9 @@
   {
    "id": "banten-ii",
    "magnitude": 6,
+   "mostVotes": [
+    "pan"
+   ],
    "name": "BANTEN II",
    "seats": {
     "gerindra": 1,
@@ -735,6 +900,9 @@
   {
    "id": "banten-iii",
    "magnitude": 10,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "BANTEN III",
    "seats": {
     "demokrat": 1,
@@ -750,6 +918,9 @@
   {
    "id": "bali",
    "magnitude": 9,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "BALI",
    "seats": {
     "demokrat": 1,
@@ -762,6 +933,9 @@
   {
    "id": "nusa-tenggara-barat-i",
    "magnitude": 3,
+   "mostVotes": [
+    "pkb"
+   ],
    "name": "NUSA TENGGARA BARAT I",
    "seats": {
     "nasdem": 1,
@@ -772,6 +946,9 @@
   {
    "id": "nusa-tenggara-barat-ii",
    "magnitude": 8,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "NUSA TENGGARA BARAT II",
    "seats": {
     "demokrat": 1,
@@ -787,6 +964,9 @@
   {
    "id": "nusa-tenggara-timur-i",
    "magnitude": 6,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "NUSA TENGGARA TIMUR I",
    "seats": {
     "demokrat": 1,
@@ -800,6 +980,9 @@
   {
    "id": "nusa-tenggara-timur-ii",
    "magnitude": 7,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "NUSA TENGGARA TIMUR II",
    "seats": {
     "demokrat": 1,
@@ -813,6 +996,9 @@
   {
    "id": "kalimantan-barat-i",
    "magnitude": 8,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "KALIMANTAN BARAT I",
    "seats": {
     "gerindra": 1,
@@ -827,6 +1013,9 @@
   {
    "id": "kalimantan-barat-ii",
    "magnitude": 4,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "KALIMANTAN BARAT II",
    "seats": {
     "golkar": 1,
@@ -837,6 +1026,9 @@
   {
    "id": "kalimantan-tengah",
    "magnitude": 6,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "KALIMANTAN TENGAH",
    "seats": {
     "demokrat": 1,
@@ -850,6 +1042,9 @@
   {
    "id": "kalimantan-selatan-i",
    "magnitude": 6,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "KALIMANTAN SELATAN I",
    "seats": {
     "gerindra": 1,
@@ -862,6 +1057,9 @@
   {
    "id": "kalimantan-selatan-ii",
    "magnitude": 5,
+   "mostVotes": [
+    "pan"
+   ],
    "name": "KALIMANTAN SELATAN II",
    "seats": {
     "gerindra": 1,
@@ -873,6 +1071,9 @@
   {
    "id": "kalimantan-timur",
    "magnitude": 8,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "KALIMANTAN TIMUR",
    "seats": {
     "gerindra": 1,
@@ -887,6 +1088,9 @@
   {
    "id": "kalimantan-utara",
    "magnitude": 3,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "KALIMANTAN UTARA",
    "seats": {
     "demokrat": 1,
@@ -897,6 +1101,9 @@
   {
    "id": "sulawesi-utara",
    "magnitude": 6,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "SULAWESI UTARA",
    "seats": {
     "demokrat": 1,
@@ -909,6 +1116,9 @@
   {
    "id": "sulawesi-tengah",
    "magnitude": 7,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "SULAWESI TENGAH",
    "seats": {
     "demokrat": 1,
@@ -922,6 +1132,9 @@
   {
    "id": "sulawesi-selatan-i",
    "magnitude": 8,
+   "mostVotes": [
+    "nasdem"
+   ],
    "name": "SULAWESI SELATAN I",
    "seats": {
     "gerindra": 1,
@@ -936,6 +1149,9 @@
   {
    "id": "sulawesi-selatan-ii",
    "magnitude": 9,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "SULAWESI SELATAN II",
    "seats": {
     "demokrat": 1,
@@ -950,6 +1166,9 @@
   {
    "id": "sulawesi-selatan-iii",
    "magnitude": 7,
+   "mostVotes": [
+    "nasdem"
+   ],
    "name": "SULAWESI SELATAN III",
    "seats": {
     "demokrat": 1,
@@ -962,6 +1181,9 @@
   {
    "id": "sulawesi-barat",
    "magnitude": 4,
+   "mostVotes": [
+    "nasdem"
+   ],
    "name": "SULAWESI BARAT",
    "seats": {
     "demokrat": 1,
@@ -973,6 +1195,9 @@
   {
    "id": "sulawesi-tenggara",
    "magnitude": 6,
+   "mostVotes": [
+    "gerindra"
+   ],
    "name": "SULAWESI TENGGARA",
    "seats": {
     "demokrat": 1,
@@ -986,6 +1211,9 @@
   {
    "id": "gorontalo",
    "magnitude": 3,
+   "mostVotes": [
+    "nasdem"
+   ],
    "name": "GORONTALO",
    "seats": {
     "gerindra": 1,
@@ -996,6 +1224,9 @@
   {
    "id": "maluku",
    "magnitude": 4,
+   "mostVotes": [
+    "pan"
+   ],
    "name": "MALUKU",
    "seats": {
     "gerindra": 1,
@@ -1007,6 +1238,9 @@
   {
    "id": "maluku-utara",
    "magnitude": 3,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "MALUKU UTARA",
    "seats": {
     "golkar": 1,
@@ -1017,6 +1251,9 @@
   {
    "id": "papua",
    "magnitude": 3,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "PAPUA",
    "seats": {
     "gerindra": 1,
@@ -1027,6 +1264,9 @@
   {
    "id": "papua-selatan",
    "magnitude": 3,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "PAPUA SELATAN",
    "seats": {
     "nasdem": 1,
@@ -1037,6 +1277,9 @@
   {
    "id": "papua-tengah",
    "magnitude": 3,
+   "mostVotes": [
+    "pdip"
+   ],
    "name": "PAPUA TENGAH",
    "seats": {
     "golkar": 1,
@@ -1047,6 +1290,9 @@
   {
    "id": "papua-pegunungan",
    "magnitude": 3,
+   "mostVotes": [
+    "nasdem"
+   ],
    "name": "PAPUA PEGUNUNGAN",
    "seats": {
     "nasdem": 1,
@@ -1057,6 +1303,9 @@
   {
    "id": "papua-barat",
    "magnitude": 3,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "PAPUA BARAT",
    "seats": {
     "golkar": 1,
@@ -1067,6 +1316,9 @@
   {
    "id": "papua-barat-daya",
    "magnitude": 3,
+   "mostVotes": [
+    "golkar"
+   ],
    "name": "PAPUA BARAT DAYA",
    "seats": {
     "demokrat": 1,

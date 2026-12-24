@@ -17,7 +17,7 @@ Position at 24 December 2026. IDs are permanent; numbering has gaps by subject. 
 | G014 | Overseas votes not separated | District figures, map notes | DKI Jakarta II confirmed (S140) | Overseas figures | Cannot show overseas component | 2 | Overseas recapitulation annex | open |
 | G015 | Court rulings behind the recount | Version history | Districts named by S105 | Ruling texts | Cannot explain changes | 2 | Read the PHPU rulings | open |
 | G018 | Number of regions in presidential annex rows | Schema sizing | 38 provinces plus overseas | Regency-level row count | Low | 3 | Count from district forms | open |
-| G020 | District composition not checked name by name | Boundaries | Matches 84 names and magnitudes; 514 distinct regions | Line-by-line review | Wrong map | 1 | Manual review against S140 | open |
+| G020 | District composition checked name by name | Boundaries | All 84 districts compared with Lampiran I of KPU Regulation 6/2023 (S140): text for most, page images for the last Papua rows | None for DPR 2024 | - | 1 | Done 24 December 2026 | closed |
 
 ## Rules and law
 
@@ -52,10 +52,10 @@ Position at 24 December 2026. IDs are permanent; numbering has gaps by subject. 
 
 | ID | Gap | Affects | Evidence so far | Missing | Impact | Pri | Resolution | Status |
 |---|---|---|---|---|---|---|---|---|
-| G022 | Open layers have 519 or 522 units against 514 | Map build | Metadata and gazetteer | Identification of extras | Bad joins | 2 | Compare names and codes | open |
+| G022 | Open layers have 519 or 522 units against 514 | Map build | geoBoundaries ADM2: the five extras are Danau, Danau Toba, Hutan, Waduk Cirata and Wadung Kedungombo; the other 514 match by the reviewed name table | OCHA layer (522) not examined | - | 2 | Done for the layer used | closed |
 | G023 | Law creating Papua Barat Daya | Lineage | Likely Law 29/2022 | Text | Citation | 3 | Read the law | open |
 | G024 | Row-count assumptions for data volume | Architecture | One synthetic size measurement | Real counts | Wrong splitting | 3 | Count after extraction | open |
-| G025 | TopoJSON size untested | Performance | None | Trial build | Slow map | 2 | Phase 3 trial | open |
+| G025 | Map size | Performance | DPR 2024 map built as SVG paths: about 225 kB, 83 kB compressed | TopoJSON not tried | - | 2 | Done 24 December 2026 | closed |
 | G040 | Reuse position for KPU documents and figures | All results data | Copyright law text (S035); site notices; portal terms (S110). Owner decided on 24 December 2026 to publish DPR 2024 with attribution; request drafted in [11](11-kpu-reuse-request.md), not sent | Clear licence or confirmation | KPU could ask for removal | 1 | Ask KPU | open (risk accepted) |
 | G047 | Terms of BPS, MK, ANRI, National Library, Kemendagri and BIG | Sources, maps | Pages unreadable or not read | Terms text | Cannot redistribute | 2 | Read by browser; request permission | open |
 | G048 | Personal data law provisions beyond Arts 1 and 4 | Candidate records | Two articles (S037) | Exemptions and public-figure provisions | Privacy risk | 2 | Read the full law | open |

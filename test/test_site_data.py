@@ -18,6 +18,7 @@ class SiteDataTest(unittest.TestCase):
         self.assertAlmostEqual(dua["share"], 90 / 390)
         self.assertEqual(result["districts"][0]["seats"], {"satu": 2})
         self.assertEqual(result["findings"], 0)
+        self.assertEqual(result["districts"][0]["mostVotes"], ["satu"])
 
     def test_a_missing_block_makes_the_national_figure_unknown(self):
         self.records[0]["parties"][1]["partyTotalVotes"] = None

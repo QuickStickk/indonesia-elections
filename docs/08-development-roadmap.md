@@ -72,6 +72,8 @@ Status: started 24 December 2026. Party, candidate and seat data reconcile for t
 - **Risks**: feature counts that do not match the 514 regions; licence of better sources; file size.
 - **Exit**: geometry reviewed by eye and by check.
 
+Status of the map: DPR 2024 built on 24 December 2026 as a derived (class C) map. Official or current BIG geometry is still not used.
+
 ### Phase 4: DPR 2024 site
 
 Status: built for local use on 24 December 2026, ahead of Phase 3 at the owner's request: district list instead of a map. Continuous integration and GitHub Pages deployment added the same day. Not done: a keyboard and screen-reader review by a person.

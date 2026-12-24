@@ -1,0 +1,687 @@
+{
+ "source": "KPU Regulation 6/2023, Lampiran I (S140); overseas voters are counted in dki-jakarta-ii",
+ "districts": {
+  "aceh-i": [
+   "Aceh Selatan",
+   "Aceh Tenggara",
+   "Aceh Barat",
+   "Aceh Besar",
+   "Pidie",
+   "Simeulue",
+   "Aceh Singkil",
+   "Aceh Barat Daya",
+   "Gayo Lues",
+   "Aceh Jaya",
+   "Nagan Raya",
+   "Pidie Jaya",
+   "Kota Banda Aceh",
+   "Kota Sabang",
+   "Kota Subulussalam"
+  ],
+  "aceh-ii": [
+   "Aceh Timur",
+   "Aceh Tengah",
+   "Bener Meriah",
+   "Aceh Utara",
+   "Bireuen",
+   "Aceh Tamiang",
+   "Kota Lhokseumawe",
+   "Kota Langsa"
+  ],
+  "sumatera-utara-i": [
+   "Kota Medan",
+   "Deli Serdang",
+   "Serdang Bedagai",
+   "Kota Tebing Tinggi"
+  ],
+  "sumatera-utara-ii": [
+   "Labuhanbatu",
+   "Labuhanbatu Selatan",
+   "Labuhanbatu Utara",
+   "Tapanuli Selatan",
+   "Kota Padang Sidempuan",
+   "Mandailing Natal",
+   "Kota Gunungsitoli",
+   "Kota Sibolga",
+   "Tapanuli Tengah",
+   "Tapanuli Utara",
+   "Humbang Hasundutan",
+   "Toba",
+   "Samosir",
+   "Padang Lawas Utara",
+   "Padang Lawas",
+   "Nias",
+   "Nias Selatan",
+   "Nias Utara",
+   "Nias Barat"
+  ],
+  "sumatera-utara-iii": [
+   "Asahan",
+   "Kota Tanjung Balai",
+   "Kota Pematangsiantar",
+   "Simalungun",
+   "Pakpak Bharat",
+   "Dairi",
+   "Karo",
+   "Kota Binjai",
+   "Langkat",
+   "Batu Bara"
+  ],
+  "sumatera-barat-i": [
+   "Kepulauan Mentawai",
+   "Pesisir Selatan",
+   "Kota Padang",
+   "Kota Solok",
+   "Solok",
+   "Solok Selatan",
+   "Kota Sawahlunto",
+   "Sijunjung",
+   "Dharmasraya",
+   "Kota Padang Panjang",
+   "Tanah Datar"
+  ],
+  "sumatera-barat-ii": [
+   "Pasaman",
+   "Pasaman Barat",
+   "Kota Payakumbuh",
+   "Lima Puluh Kota",
+   "Kota Bukittinggi",
+   "Agam",
+   "Kota Pariaman",
+   "Padang Pariaman"
+  ],
+  "riau-i": [
+   "Bengkalis",
+   "Rokan Hulu",
+   "Rokan Hilir",
+   "Siak",
+   "Kepulauan Meranti",
+   "Kota Pekanbaru",
+   "Kota Dumai"
+  ],
+  "riau-ii": [
+   "Kampar",
+   "Indragiri Hulu",
+   "Indragiri Hilir",
+   "Pelalawan",
+   "Kuantan Singingi"
+  ],
+  "jambi": [
+   "Kota Jambi",
+   "Muaro Jambi",
+   "Tanjung Jabung Timur",
+   "Tanjung Jabung Barat",
+   "Tebo",
+   "Bungo",
+   "Kota Sungai Penuh",
+   "Kerinci",
+   "Merangin",
+   "Sarolangun",
+   "Batanghari"
+  ],
+  "sumatera-selatan-i": [
+   "Kota Palembang",
+   "Musi Banyuasin",
+   "Banyuasin",
+   "Musi Rawas",
+   "Musi Rawas Utara",
+   "Kota Lubuk Linggau"
+  ],
+  "sumatera-selatan-ii": [
+   "Ogan Komering Ilir",
+   "Ogan Ilir",
+   "Kota Prabumulih",
+   "Muara Enim",
+   "Penukal Abab Lematang Ilir",
+   "Lahat",
+   "Empat Lawang",
+   "Kota Pagar Alam",
+   "Ogan Komering Ulu Selatan",
+   "Ogan Komering Ulu Timur",
+   "Ogan Komering Ulu"
+  ],
+  "bengkulu": [
+   "Kota Bengkulu",
+   "Bengkulu Utara",
+   "Bengkulu Tengah",
+   "Muko Muko",
+   "Rejang Lebong",
+   "Lebong",
+   "Kepahiang",
+   "Bengkulu Selatan",
+   "Kaur",
+   "Seluma"
+  ],
+  "lampung-i": [
+   "Lampung Selatan",
+   "Kota Bandar Lampung",
+   "Pesawaran",
+   "Tanggamus",
+   "Pringsewu",
+   "Lampung Barat",
+   "Pesisir Barat",
+   "Kota Metro"
+  ],
+  "lampung-ii": [
+   "Lampung Timur",
+   "Lampung Tengah",
+   "Way Kanan",
+   "Tulang Bawang",
+   "Mesuji",
+   "Tulang Bawang Barat",
+   "Lampung Utara"
+  ],
+  "kepulauan-bangka-belitung": [
+   "Kota Pangkal Pinang",
+   "Bangka Tengah",
+   "Bangka Selatan",
+   "Belitung",
+   "Belitung Timur",
+   "Bangka Barat",
+   "Bangka"
+  ],
+  "kepulauan-riau": [
+   "Kota Tanjung Pinang",
+   "Bintan",
+   "Lingga",
+   "Karimun",
+   "Kota Batam",
+   "Natuna",
+   "Kepulauan Anambas"
+  ],
+  "dki-jakarta-i": [
+   "Jakarta Timur"
+  ],
+  "dki-jakarta-ii": [
+   "Jakarta Pusat",
+   "Jakarta Selatan"
+  ],
+  "dki-jakarta-iii": [
+   "Kepulauan Seribu",
+   "Jakarta Utara",
+   "Jakarta Barat"
+  ],
+  "jawa-barat-i": [
+   "Kota Bandung",
+   "Kota Cimahi"
+  ],
+  "jawa-barat-ii": [
+   "Bandung",
+   "Bandung Barat"
+  ],
+  "jawa-barat-iii": [
+   "Cianjur",
+   "Kota Bogor"
+  ],
+  "jawa-barat-iv": [
+   "Sukabumi",
+   "Kota Sukabumi"
+  ],
+  "jawa-barat-ix": [
+   "Subang",
+   "Sumedang",
+   "Majalengka"
+  ],
+  "jawa-barat-v": [
+   "Bogor"
+  ],
+  "jawa-barat-vi": [
+   "Kota Depok",
+   "Kota Bekasi"
+  ],
+  "jawa-barat-vii": [
+   "Bekasi",
+   "Karawang",
+   "Purwakarta"
+  ],
+  "jawa-barat-viii": [
+   "Indramayu",
+   "Cirebon",
+   "Kota Cirebon"
+  ],
+  "jawa-barat-x": [
+   "Kuningan",
+   "Ciamis",
+   "Pangandaran",
+   "Kota Banjar"
+  ],
+  "jawa-barat-xi": [
+   "Garut",
+   "Tasikmalaya",
+   "Kota Tasikmalaya"
+  ],
+  "jawa-tengah-i": [
+   "Semarang",
+   "Kendal",
+   "Kota Salatiga",
+   "Kota Semarang"
+  ],
+  "jawa-tengah-ii": [
+   "Kudus",
+   "Jepara",
+   "Demak"
+  ],
+  "jawa-tengah-iii": [
+   "Grobogan",
+   "Blora",
+   "Rembang",
+   "Pati"
+  ],
+  "jawa-tengah-iv": [
+   "Wonogiri",
+   "Karanganyar",
+   "Sragen"
+  ],
+  "jawa-tengah-ix": [
+   "Tegal",
+   "Brebes",
+   "Kota Tegal"
+  ],
+  "jawa-tengah-v": [
+   "Boyolali",
+   "Klaten",
+   "Sukoharjo",
+   "Kota Surakarta"
+  ],
+  "jawa-tengah-vi": [
+   "Purworejo",
+   "Wonosobo",
+   "Magelang",
+   "Temanggung",
+   "Kota Magelang"
+  ],
+  "jawa-tengah-vii": [
+   "Purbalingga",
+   "Banjarnegara",
+   "Kebumen"
+  ],
+  "jawa-tengah-viii": [
+   "Cilacap",
+   "Banyumas"
+  ],
+  "jawa-tengah-x": [
+   "Batang",
+   "Pekalongan",
+   "Pemalang",
+   "Kota Pekalongan"
+  ],
+  "jawa-timur-i": [
+   "Kota Surabaya",
+   "Sidoarjo"
+  ],
+  "jawa-timur-ii": [
+   "Probolinggo",
+   "Pasuruan",
+   "Kota Probolinggo",
+   "Kota Pasuruan"
+  ],
+  "jawa-timur-iii": [
+   "Banyuwangi",
+   "Bondowoso",
+   "Situbondo"
+  ],
+  "jawa-timur-iv": [
+   "Lumajang",
+   "Jember"
+  ],
+  "jawa-timur-ix": [
+   "Bojonegoro",
+   "Tuban"
+  ],
+  "jawa-timur-v": [
+   "Malang",
+   "Kota Malang",
+   "Kota Batu"
+  ],
+  "jawa-timur-vi": [
+   "Tulungagung",
+   "Blitar",
+   "Kediri",
+   "Kota Kediri",
+   "Kota Blitar"
+  ],
+  "jawa-timur-vii": [
+   "Pacitan",
+   "Ponorogo",
+   "Trenggalek",
+   "Magetan",
+   "Ngawi"
+  ],
+  "jawa-timur-viii": [
+   "Mojokerto",
+   "Jombang",
+   "Nganjuk",
+   "Madiun",
+   "Kota Mojokerto",
+   "Kota Madiun"
+  ],
+  "jawa-timur-x": [
+   "Lamongan",
+   "Gresik"
+  ],
+  "jawa-timur-xi": [
+   "Bangkalan",
+   "Sampang",
+   "Pamekasan",
+   "Sumenep"
+  ],
+  "daerah-istimewa-yogyakarta": [
+   "Kota Yogyakarta",
+   "Bantul",
+   "Kulon Progo",
+   "Sleman",
+   "Gunungkidul"
+  ],
+  "banten-i": [
+   "Pandeglang",
+   "Lebak"
+  ],
+  "banten-ii": [
+   "Serang",
+   "Kota Cilegon",
+   "Kota Serang"
+  ],
+  "banten-iii": [
+   "Tangerang",
+   "Kota Tangerang",
+   "Kota Tangerang Selatan"
+  ],
+  "bali": [
+   "Jembrana",
+   "Tabanan",
+   "Buleleng",
+   "Badung",
+   "Gianyar",
+   "Klungkung",
+   "Bangli",
+   "Karangasem",
+   "Kota Denpasar"
+  ],
+  "nusa-tenggara-barat-i": [
+   "Sumbawa Barat",
+   "Sumbawa",
+   "Dompu",
+   "Bima",
+   "Kota Bima"
+  ],
+  "nusa-tenggara-barat-ii": [
+   "Lombok Barat",
+   "Lombok Tengah",
+   "Lombok Timur",
+   "Lombok Utara",
+   "Kota Mataram"
+  ],
+  "nusa-tenggara-timur-i": [
+   "Alor",
+   "Lembata",
+   "Flores Timur",
+   "Sikka",
+   "Ende",
+   "Ngada",
+   "Manggarai",
+   "Manggarai Timur",
+   "Manggarai Barat",
+   "Nagekeo"
+  ],
+  "nusa-tenggara-timur-ii": [
+   "Sumba Timur",
+   "Sumba Barat",
+   "Sumba Tengah",
+   "Sumba Barat Daya",
+   "Sabu Raijua",
+   "Timor Tengah Selatan",
+   "Timor Tengah Utara",
+   "Belu",
+   "Malaka",
+   "Kupang",
+   "Rote Ndao",
+   "Kota Kupang"
+  ],
+  "kalimantan-barat-i": [
+   "Sambas",
+   "Bengkayang",
+   "Kota Singkawang",
+   "Landak",
+   "Kayong Utara",
+   "Ketapang",
+   "Kota Pontianak",
+   "Mempawah",
+   "Kubu Raya"
+  ],
+  "kalimantan-barat-ii": [
+   "Sanggau",
+   "Sintang",
+   "Kapuas Hulu",
+   "Sekadau",
+   "Melawi"
+  ],
+  "kalimantan-tengah": [
+   "Murung Raya",
+   "Gunung Mas",
+   "Katingan",
+   "Lamandau",
+   "Sukamara",
+   "Kotawaringin Barat",
+   "Seruyan",
+   "Kotawaringin Timur",
+   "Kota Palangkaraya",
+   "Pulang Pisau",
+   "Kapuas",
+   "Barito Timur",
+   "Barito Selatan",
+   "Barito Utara"
+  ],
+  "kalimantan-selatan-i": [
+   "Barito Kuala",
+   "Tapin",
+   "Hulu Sungai Selatan",
+   "Hulu Sungai Tengah",
+   "Hulu Sungai Utara",
+   "Balangan",
+   "Tabalong",
+   "Banjar"
+  ],
+  "kalimantan-selatan-ii": [
+   "Tanah Laut",
+   "Tanah Bumbu",
+   "Kotabaru",
+   "Kota Banjarmasin",
+   "Kota Banjarbaru"
+  ],
+  "kalimantan-timur": [
+   "Kota Samarinda",
+   "Kota Balikpapan",
+   "Paser",
+   "Penajam Paser Utara",
+   "Kutai Kartanegara",
+   "Kota Bontang",
+   "Kutai Timur",
+   "Berau",
+   "Kutai Barat",
+   "Mahakam Ulu"
+  ],
+  "kalimantan-utara": [
+   "Bulungan",
+   "Malinau",
+   "Nunukan",
+   "Tana Tidung",
+   "Kota Tarakan"
+  ],
+  "sulawesi-utara": [
+   "Kota Manado",
+   "Minahasa Utara",
+   "Kota Bitung",
+   "Kepulauan Sangihe",
+   "Kepulauan Talaud",
+   "Kepulauan Siau Tagulandang Biaro",
+   "Bolaang Mongondow",
+   "Bolaang Mongondow Utara",
+   "Bolaang Mongondow Timur",
+   "Bolaang Mongondow Selatan",
+   "Kota Kotamobagu",
+   "Minahasa Selatan",
+   "Minahasa Tenggara",
+   "Kota Tomohon",
+   "Minahasa"
+  ],
+  "sulawesi-tengah": [
+   "Kota Palu",
+   "Parigi Moutong",
+   "Toli Toli",
+   "Buol",
+   "Banggai",
+   "Banggai Kepulauan",
+   "Banggai Laut",
+   "Poso",
+   "Morowali",
+   "Tojo Una Una",
+   "Morowali Utara",
+   "Donggala",
+   "Sigi"
+  ],
+  "sulawesi-selatan-i": [
+   "Bantaeng",
+   "Jeneponto",
+   "Takalar",
+   "Gowa",
+   "Kota Makassar",
+   "Kepulauan Selayar"
+  ],
+  "sulawesi-selatan-ii": [
+   "Bulukumba",
+   "Sinjai",
+   "Bone",
+   "Maros",
+   "Pangkajene dan Kepulauan",
+   "Barru",
+   "Kota Parepare",
+   "Soppeng",
+   "Wajo"
+  ],
+  "sulawesi-selatan-iii": [
+   "Sidenreng Rappang",
+   "Enrekang",
+   "Luwu",
+   "Tana Toraja",
+   "Toraja Utara",
+   "Luwu Utara",
+   "Luwu Timur",
+   "Pinrang",
+   "Kota Palopo"
+  ],
+  "sulawesi-barat": [
+   "Pasangkayu",
+   "Mamuju",
+   "Mamasa",
+   "Majene",
+   "Polewali Mandar",
+   "Mamuju Tengah"
+  ],
+  "sulawesi-tenggara": [
+   "Kolaka Utara",
+   "Konawe Utara",
+   "Kolaka",
+   "Konawe",
+   "Kota Kendari",
+   "Konawe Selatan",
+   "Bombana",
+   "Muna",
+   "Buton Utara",
+   "Buton",
+   "Kota Bau Bau",
+   "Wakatobi",
+   "Kolaka Timur",
+   "Konawe Kepulauan",
+   "Muna Barat",
+   "Buton Tengah",
+   "Buton Selatan"
+  ],
+  "gorontalo": [
+   "Bone Bolango",
+   "Kota Gorontalo",
+   "Gorontalo",
+   "Gorontalo Utara",
+   "Boalemo",
+   "Pohuwato"
+  ],
+  "maluku": [
+   "Kota Ambon",
+   "Buru",
+   "Buru Selatan",
+   "Maluku Tengah",
+   "Seram Bagian Timur",
+   "Seram Bagian Barat",
+   "Maluku Tenggara",
+   "Kepulauan Aru",
+   "Kota Tual",
+   "Kepulauan Tanimbar",
+   "Maluku Barat Daya"
+  ],
+  "maluku-utara": [
+   "Halmahera Barat",
+   "Kota Ternate",
+   "Halmahera Utara",
+   "Pulau Morotai",
+   "Halmahera Tengah",
+   "Halmahera Timur",
+   "Kota Tidore Kepulauan",
+   "Halmahera Selatan",
+   "Kepulauan Sula",
+   "Pulau Taliabu"
+  ],
+  "papua": [
+   "Jayapura",
+   "Kepulauan Yapen",
+   "Biak Numfor",
+   "Sarmi",
+   "Keerom",
+   "Waropen",
+   "Supiori",
+   "Mamberamo Raya",
+   "Kota Jayapura"
+  ],
+  "papua-selatan": [
+   "Merauke",
+   "Boven Digoel",
+   "Mappi",
+   "Asmat"
+  ],
+  "papua-tengah": [
+   "Nabire",
+   "Puncak Jaya",
+   "Paniai",
+   "Mimika",
+   "Puncak",
+   "Dogiyai",
+   "Intan Jaya",
+   "Deiyai"
+  ],
+  "papua-pegunungan": [
+   "Jayawijaya",
+   "Pegunungan Bintang",
+   "Yahukimo",
+   "Tolikara",
+   "Mamberamo Tengah",
+   "Yalimo",
+   "Lanny Jaya",
+   "Nduga"
+  ],
+  "papua-barat": [
+   "Manokwari",
+   "Fak Fak",
+   "Teluk Bintuni",
+   "Teluk Wondama",
+   "Kaimana",
+   "Manokwari Selatan",
+   "Pegunungan Arfak"
+  ],
+  "papua-barat-daya": [
+   "Sorong",
+   "Sorong Selatan",
+   "Raja Ampat",
+   "Tambrauw",
+   "Maybrat",
+   "Kota Sorong"
+  ]
+ }
+}
