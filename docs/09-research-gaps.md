@@ -47,6 +47,9 @@ Position at 24 December 2026. IDs are permanent; numbering has gaps by subject. 
 | G050 | Register of PAW and membership changes | Membership history | Legal procedure (S031, 2014 text) | Decisions list; later amendments | No membership history | 3 | DPR and presidential decisions | open |
 | G053 | Dates and official results 1955-2019 largely secondary; 2014 presidential poll date unconfirmed | Inventory | S050, S054-S057, S063-S068, S077 | Official documents | Errors in inventory | 2 | Locate determinations | open |
 | G054 | Pilkada counts and repeat-poll regions | Inventory | Conflicting reports (S071, S072) | Official lists | Wrong totals | 3 | KPU decisions | open |
+| G055 | Published history figures are secondary | All national results before DPR 2024, presidential, regional heads | S171; every stated total closes except G056 | Official determinations | Errors could be published | 1 | Check each election against official documents | open |
+| G056 | 2004 second round: province figures and national figure differ by 80 votes | pres2004-2 | S171 | KPU determination | Shown on the page as published | 2 | Read the determination | open |
+| G057 | Coverage not built | DPD, DPRD, regional heads before 2024 and their vote figures, district and candidate detail before DPR 2024 | None | Sources and extraction | Atlas is incomplete | 2 | Locate official annexes per election | open |
 
 ## Boundaries and licensing
 

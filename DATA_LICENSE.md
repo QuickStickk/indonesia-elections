@@ -56,6 +56,12 @@ On 24 December 2026 the repository owner decided to publish the DPR 2024 figures
 - Attribution: Komisi Pemilihan Umum, Decisions 360/2024 (Annex III), 1060/2024 and 1206/2024, from jdih.kpu.go.id, accessed 24 December 2026, transformed by this atlas. No endorsement is implied.
 - Objections: raise an issue in the repository; disputed data can be removed.
 
+## Historical data from Wikipedia
+
+`data/history/` is extracted from English Wikipedia articles at fixed revisions (S171) and is licensed CC BY-SA 4.0, with attribution and a link on each page and the changes stated. Facts were not copied into the DPR 2024 data, and no ODbL material is combined with it. This covers the earlier instruction not to import tables without an attribution and share-alike review.
+
+`data/dpr-2024/provinces.json` is derived from geoBoundaries ADM2 and is CC BY 3.0 IGO, like the district map.
+
 ## Personal data
 
 - Never collect or publish identity numbers (NIK), addresses, contact details, dates of birth, religion or ethnicity, even where a source prints them.

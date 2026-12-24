@@ -89,6 +89,8 @@ Status: built for local use on 24 December 2026, ahead of Phase 3 at the owner's
 
 ### Phase 5: DPR 2019, President 2024, DPD 2024
 
+Status of Phases 5 to 9, 24 December 2026: the owner asked for all phases. Built from a secondary source (S171): national DPR and Konstituante results 1955 to 2019, direct presidential results 2004 to 2024 by province, the 1999 assembly selection, 2019 provincial council seat counts and 2024 regional heads. Not built: DPD, other regional council and regional head data, and official district or candidate detail (G055, G057). The acceptance criteria below are therefore not met.
+
 - **Objective**: comparison and a second and third election type.
 - **Dependencies**: 2019 determination and district annex; region lineage for Papua.
 - **Deliverables**: datasets, views, comparison with explicit limits.

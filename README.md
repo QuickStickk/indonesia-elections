@@ -2,7 +2,7 @@
 
 An independent, politically neutral, open-source atlas of Indonesia's electoral history, to be published as a static website.
 
-**Status: DPR 2024 results are published.** Site: https://quickstickk.github.io/indonesia-elections/
+**Status: DPR 2024 in full; national results for 1955 to 2019, presidential elections and 2024 regional heads from a secondary source.** Site: https://quickstickk.github.io/indonesia-elections/
 
 The atlas is not affiliated with the General Elections Commission (KPU) or any government body, party or candidate.
 
@@ -20,6 +20,7 @@ python -m unittest discover -s test
 python test/smoke.py
 python -m scripts.build_dpr_2024
 python -m scripts.build_map
+python -m scripts.build_history
 python -m scripts.assemble_site
 python -m http.server -d _site
 ```
@@ -29,6 +30,8 @@ Then open http://localhost:8000/. The browser test uses synthetic data and an in
 The build downloads three KPU files into `research-cache/`, which Git ignores, checks them against recorded hashes and writes results and a validation report to `data/dpr-2024/`. Five party blocks on two scanned pages have no text layer and are typed into `data/transcriptions/kpu-2024.json`.
 
 ## Data source and reuse
+
+National results before DPR 2024, presidential results and 2024 regional heads come from Wikipedia and are licensed CC BY-SA 4.0 ([data/history](data/history/LICENSE.md)).
 
 Figures and candidate names are taken from General Elections Commission (KPU) decisions and rearranged by this atlas. The KPU has not approved this use, and the MIT licence does not cover them. The map outlines are derived from geoBoundaries (CC BY 3.0 IGO) and are not official. See [DATA_LICENSE.md](DATA_LICENSE.md).
 
