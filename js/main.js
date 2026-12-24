@@ -24,7 +24,7 @@ async function content(route) {
   if (page === "election") {
     const record = (await load("history/elections.json")).find((e) => e.id === id);
     if (!record) throw new Error(`unknown election ${id}`);
-    return history.election(record, record.map ? await load("dpr-2024/provinces.json") : null);
+    return history.election(record, record.provinces ? await load("dpr-2024/provinces.json") : null);
   }
   const summary = await load("dpr-2024/summary.json");
   const names = Object.fromEntries(summary.parties.map((p) => [p.id, p]));

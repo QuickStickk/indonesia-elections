@@ -66,7 +66,9 @@
    "page": "leg1992",
    "table": 3,
    "body": "DPR",
-   "context": "new-order"
+   "context": "new-order",
+   "provinces": 4,
+   "measure": "votes"
   },
   {
    "id": "leg1997",
@@ -76,7 +78,9 @@
    "page": "leg1997",
    "table": 5,
    "body": "DPR",
-   "context": "new-order"
+   "context": "new-order",
+   "provinces": 6,
+   "measure": "votes"
   },
   {
    "id": "leg1999",
@@ -85,7 +89,9 @@
    "date": "7 June 1999",
    "page": "leg1999",
    "table": 5,
-   "body": "DPR"
+   "body": "DPR",
+   "provinces": 6,
+   "measure": "seats"
   },
   {
    "id": "leg2004",
@@ -94,7 +100,12 @@
    "date": "5 April 2004",
    "page": "leg2004",
    "table": 5,
-   "body": "DPR"
+   "body": "DPR",
+   "provinces": 6,
+   "measure": "seats",
+   "columnNames": {
+    "PP": "Pioneers' Party"
+   }
   },
   {
    "id": "leg2009",
@@ -103,7 +114,9 @@
    "date": "9 April 2009",
    "page": "leg2009",
    "table": 6,
-   "body": "DPR"
+   "body": "DPR",
+   "provinces": 7,
+   "measure": "seats"
   },
   {
    "id": "leg2014",
@@ -112,7 +125,9 @@
    "date": "9 April 2014",
    "page": "leg2014",
    "table": 10,
-   "body": "DPR"
+   "body": "DPR",
+   "provinces": 11,
+   "measure": "seats"
   },
   {
    "id": "leg2019",
@@ -122,8 +137,9 @@
    "page": "leg2019",
    "table": 23,
    "body": "DPR",
-   "provinceSeats": 24,
-   "councilSeats": 25
+   "councilSeats": 25,
+   "provinces": 24,
+   "measure": "seats"
   }
  ],
  "presidential": [
@@ -182,8 +198,7 @@
    "date": "14 February 2024",
    "table": 9,
    "provinces": 10,
-   "label": "2024",
-   "map": true
+   "label": "2024"
   }
  ],
  "selections": [
@@ -220,7 +235,7 @@
    12
   ]
  },
- "provinceIds2024": {
+ "provinceIds": {
   "Aceh": "aceh",
   "North Sumatra": "sumatera-utara",
   "West Sumatra": "sumatera-barat",
@@ -258,6 +273,74 @@
   "Southwest Papua": "papua-barat-daya",
   "Central Papua": "papua-tengah",
   "Highland Papua": "papua-pegunungan",
-  "South Papua": "papua-selatan"
+  "South Papua": "papua-selatan",
+  "Bangka Belitung Islands": "kepulauan-bangka-belitung",
+  "Irian Jaya": "papua",
+  "West Irian Jaya": "papua-barat"
+ },
+ "notDrawn": [
+  "East Timor",
+  "Overseas"
+ ],
+ "splitFrom": {
+  "banten": "jawa-barat",
+  "kepulauan-bangka-belitung": "sumatera-selatan",
+  "kepulauan-riau": "riau",
+  "gorontalo": "sulawesi-utara",
+  "maluku-utara": "maluku",
+  "sulawesi-barat": "sulawesi-selatan",
+  "kalimantan-utara": "kalimantan-timur",
+  "papua-barat": "papua",
+  "papua-barat-daya": "papua-barat",
+  "papua-tengah": "papua",
+  "papua-pegunungan": "papua",
+  "papua-selatan": "papua"
+ },
+ "columnNames": {
+  "Golkar": "Golkar",
+  "PPP": "United Development Party",
+  "PDI": "Indonesian Democratic Party",
+  "PDI-P": "Indonesian Democratic Party of Struggle",
+  "PDI–P": "Indonesian Democratic Party of Struggle",
+  "PKB": "National Awakening Party",
+  "PAN": "National Mandate Party",
+  "PBB": "Crescent Star Party",
+  "PK": "Justice Party",
+  "PDKB": "Love the Nation Democratic Party [id]",
+  "PNU": "Nahdlatul Ummat Party",
+  "PKP": "Indonesian Justice and Unity Party",
+  "PDR": "People's Sovereignty Party",
+  "PKD": "Catholic Democratic Party",
+  "PKU": "Community Awakening Party [id]",
+  "PSII": "Indonesian Islamic Union Party",
+  "Masyumi": "Indonesian Masyumi Islamic Political Party",
+  "PNIFM": "Indonesian National Party – Marhaenist Front",
+  "IPKI": "League of Supporters of Indonesian Independence",
+  "PNIMM": "Indonesian National Party – Marhaen Masses",
+  "PBI": "Indonesian Unity in Diversity Party [id]",
+  "PP": "United Party [id]",
+  "Demokrat": "Democratic Party",
+  "PKS": "Prosperous Justice Party",
+  "PBR": "Reform Star Party",
+  "PDS": "Prosperous Peace Party",
+  "PPDK": "United Democratic Nationhood Party",
+  "PKPB": "Concern for the Nation Functional Party",
+  "PKPI": "Indonesian Justice and Unity Party",
+  "PPDI": "Indonesian Democratic Vanguard Party",
+  "PNI": "Indonesian National Party Marhaenism",
+  "Gerindra": "Gerindra Party",
+  "Hanura": "People's Conscience Party",
+  "Nasdem": "NasDem Party",
+  "NasDem": "NasDem Party",
+  "Yudhoyono": "Susilo Bambang Yudhoyono",
+  "Megawati": "Megawati Sukarnoputri",
+  "Wiranto": "Wiranto",
+  "Amien": "Amien Rais",
+  "Hamzah": "Hamzah Haz",
+  "Kalla": "Jusuf Kalla",
+  "Prabowo Subianto Gerindra": "Prabowo Subianto",
+  "Joko Widodo PDI-P": "Joko Widodo",
+  "Anies Baswedan Independent": "Anies Baswedan",
+  "Ganjar Pranowo PDI-P": "Ganjar Pranowo"
  }
 }

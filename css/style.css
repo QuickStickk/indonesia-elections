@@ -5,6 +5,7 @@
   --step-0: #e4e2dc; --step-1: #84b9f3; --step-2: #519ced; --step-3: #257de0; --step-4: #1757ac;
   --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
   --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2; --series-8: #ec4647;
+  --series-ppp: #8a5a2b;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -72,6 +73,12 @@ summary { cursor: pointer; }
 .map { display: block; width: 100%; height: auto; max-height: 75vh; }
 .map path { stroke: var(--surface); stroke-width: 0.75; }
 .map a:hover path, .map a:focus path { stroke: var(--text); stroke-width: 2; }
+/* History maps draw every outline first and the fills over them, so joined provinces show one outline. */
+.areas path.edge { fill: none; stroke: var(--surface); stroke-width: 2.5; }
+.areas path.fill { stroke: none; }
+.areas a:hover path.edge, .areas a:focus path.edge { stroke: var(--text); stroke-width: 5; }
+.areas a:hover path.fill, .areas a:focus path.fill { stroke: none; }
+.swatch.tied { background: repeating-linear-gradient(45deg, var(--muted) 0 3px, var(--surface) 3px 6px); }
 .readout { font-weight: 600; min-height: 1.5rem; margin: 0.5rem 0; text-align: center; }
 .bar.accent { background: var(--accent); }
 .warning { border-left: 4px solid var(--series-2); }
