@@ -16,7 +16,7 @@ function union(boxes) {
 }
 
 export function map(shapes, summary, names) {
-  const readout = el("p", { id: "readout", class: "readout", role: "status" }, "Point at or focus a district.");
+  const readout = el("p", { id: "readout", class: "readout", role: "status" }, "Point at or focus a district");
   const drawing = svg("svg", { class: "map", viewBox: union([shapes.viewBox]).join(" "), role: "group", "aria-label": "Map of the 84 DPR electoral districts" });
   const items = summary.districts.filter((d) => shapes.districts[d.id]).map((district) => {
     const path = svg("path", { d: shapes.districts[district.id].path, "fill-rule": "evenodd", "vector-effect": "non-scaling-stroke" });
@@ -65,7 +65,7 @@ export function map(shapes, summary, names) {
       legend.replaceChildren(...counts.filter(([, n]) => n > 0).map(([p, n]) => el("li", null, swatch(p.id), `${p.shortName}: ${n} ${n === 1 ? "district" : "districts"}`)));
       note.textContent = "Every district returns several members, so the party with most votes does not take all its seats.";
     }
-    readout.textContent = "Point at or focus a district.";
+    readout.textContent = "Point at or focus a district";
   }
   select.addEventListener("change", paint);
   paint();

@@ -157,6 +157,13 @@ def check(page, base):
     expect(page.locator("#view")).to_contain_text("has not approved")
     expect(page.locator("#view")).to_contain_text("CC BY-SA 4.0")
 
+    expect(page.locator('nav a[aria-current="page"]')).to_have_text("About")
+    page.goto(base)
+    expect(page.locator('nav a[aria-current="page"]')).to_have_text("All elections")
+    rows = page.locator("table.overview").first.locator("tbody tr")
+    expect(rows.locator(".swatch")).to_have_count(rows.count())
+    page.goto(base + "#/about")
+
     before = page.evaluate("document.documentElement.dataset.theme || ''")
     page.get_by_role("button", name="Switch colour theme").click()
     assert page.evaluate("document.documentElement.dataset.theme") != before
