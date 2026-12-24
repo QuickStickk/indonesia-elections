@@ -1,0 +1,3152 @@
+{
+ "governors": [
+  {
+   "elected": "Muzakir Manaf (PA)",
+   "note": "",
+   "region": "Aceh"
+  },
+  {
+   "elected": "Bobby Nasution (Gerindra)",
+   "note": "",
+   "region": "North Sumatra"
+  },
+  {
+   "elected": "Mahyeldi Ansharullah (PKS)",
+   "note": "",
+   "region": "West Sumatra"
+  },
+  {
+   "elected": "Abdul Wahid (PKB)",
+   "note": "",
+   "region": "Riau"
+  },
+  {
+   "elected": "Al Haris (PAN)",
+   "note": "",
+   "region": "Jambi"
+  },
+  {
+   "elected": "Herman Deru (Nasdem)",
+   "note": "",
+   "region": "South Sumatra"
+  },
+  {
+   "elected": "Helmi Hasan (PAN)",
+   "note": "",
+   "region": "Bengkulu"
+  },
+  {
+   "elected": "Rahmat Mirzani Djausal (Gerindra)",
+   "note": "",
+   "region": "Lampung"
+  },
+  {
+   "elected": "Hidayat Arsani (Golkar)",
+   "note": "",
+   "region": "Bangka Belitung Islands"
+  },
+  {
+   "elected": "Ansar Ahmad (Golkar)",
+   "note": "",
+   "region": "Riau Islands"
+  },
+  {
+   "elected": "Andra Soni (Gerindra)",
+   "note": "",
+   "region": "Banten"
+  },
+  {
+   "elected": "Pramono Anung (PDI-P)",
+   "note": "",
+   "region": "Jakarta"
+  },
+  {
+   "elected": "Dedi Mulyadi (Gerindra)",
+   "note": "",
+   "region": "West Java"
+  },
+  {
+   "elected": "Ahmad Luthfi (Gerindra)",
+   "note": "",
+   "region": "Central Java"
+  },
+  {
+   "elected": "Khofifah Indar Parawansa (PKB)",
+   "note": "",
+   "region": "East Java"
+  },
+  {
+   "elected": "Ria Norsan (Gerindra)",
+   "note": "",
+   "region": "West Kalimantan"
+  },
+  {
+   "elected": "Agustiar Sabran (Gerindra)",
+   "note": "",
+   "region": "Central Kalimantan"
+  },
+  {
+   "elected": "Muhidin (PAN)",
+   "note": "",
+   "region": "South Kalimantan"
+  },
+  {
+   "elected": "Rudy Mas'ud (Golkar)",
+   "note": "",
+   "region": "East Kalimantan"
+  },
+  {
+   "elected": "Zainal Arifin Paliwang (Gerindra)",
+   "note": "",
+   "region": "North Kalimantan"
+  },
+  {
+   "elected": "I Wayan Koster (PDI-P)",
+   "note": "",
+   "region": "Bali"
+  },
+  {
+   "elected": "Lalu Muhamad Iqbal (Gerindra)",
+   "note": "",
+   "region": "West Nusa Tenggara"
+  },
+  {
+   "elected": "Emanuel Melkiades Laka Lena (Golkar)",
+   "note": "",
+   "region": "East Nusa Tenggara"
+  },
+  {
+   "elected": "Yulius Selvanus (Gerindra)",
+   "note": "",
+   "region": "North Sulawesi"
+  },
+  {
+   "elected": "Gusnar Ismail (Demokrat)",
+   "note": "",
+   "region": "Gorontalo"
+  },
+  {
+   "elected": "Anwar Hafid (Demokrat)",
+   "note": "",
+   "region": "Central Sulawesi"
+  },
+  {
+   "elected": "Andi Sumangerukka (Gerindra)",
+   "note": "",
+   "region": "Southeast Sulawesi"
+  },
+  {
+   "elected": "Suhardi Duka (Demokrat)",
+   "note": "",
+   "region": "West Sulawesi"
+  },
+  {
+   "elected": "Andi Sudirman Sulaiman (Gerindra)",
+   "note": "",
+   "region": "South Sulawesi"
+  },
+  {
+   "elected": "Hendrik Lewerissa (Gerindra)",
+   "note": "",
+   "region": "Maluku"
+  },
+  {
+   "elected": "Sherly Tjoanda (Demokrat)",
+   "note": "",
+   "region": "North Maluku"
+  },
+  {
+   "elected": "Mathius Fakhiri (Golkar)",
+   "note": "",
+   "region": "Papua"
+  },
+  {
+   "elected": "Dominggus Mandacan (Nasdem)",
+   "note": "",
+   "region": "West Papua"
+  },
+  {
+   "elected": "Elisa Kambu (Gerindra)",
+   "note": "",
+   "region": "Southwest Papua"
+  },
+  {
+   "elected": "Meki Fritz Nawipa (PDI-P)",
+   "note": "",
+   "region": "Central Papua"
+  },
+  {
+   "elected": "John Tabo (Golkar)",
+   "note": "",
+   "region": "Highland Papua"
+  },
+  {
+   "elected": "Apolo Safanpo (Golkar)",
+   "note": "",
+   "region": "South Papua"
+  }
+ ],
+ "mayors": [
+  {
+   "elected": "Eri Cahyadi (PDI-P)",
+   "note": "",
+   "region": "Surabaya"
+  },
+  {
+   "elected": "Tri Adhianto Tjahyono (PDI-P)",
+   "note": "",
+   "region": "Bekasi"
+  },
+  {
+   "elected": "Muhammad Farhan (Nasdem)",
+   "note": "",
+   "region": "Bandung"
+  },
+  {
+   "elected": "Rico Waas (Nasdem)",
+   "note": "",
+   "region": "Medan"
+  },
+  {
+   "elected": "Supian Suri (Gerindra)",
+   "note": "",
+   "region": "Depok"
+  },
+  {
+   "elected": "Sachrudin (Golkar)",
+   "note": "",
+   "region": "Tangerang"
+  },
+  {
+   "elected": "Ratu Dewa",
+   "note": "",
+   "region": "Palembang"
+  },
+  {
+   "elected": "Agustina Wilujeng Pramestuti (PDI-P)",
+   "note": "",
+   "region": "Semarang"
+  },
+  {
+   "elected": "Munafri Arifuddin (Golkar)",
+   "note": "",
+   "region": "Makassar"
+  },
+  {
+   "elected": "Benyamin Davnie (Golkar)",
+   "note": "",
+   "region": "South Tangerang"
+  },
+  {
+   "elected": "Amsakar Achmad (Nasdem)",
+   "note": "",
+   "region": "Batam"
+  },
+  {
+   "elected": "Eva Dwiana (PDI-P)",
+   "note": "",
+   "region": "Bandar Lampung"
+  },
+  {
+   "elected": "Dedie Rachim (PAN)",
+   "note": "",
+   "region": "Bogor"
+  },
+  {
+   "elected": "Effendi Edo (Golkar)",
+   "note": "",
+   "region": "Cirebon"
+  },
+  {
+   "elected": "Agung Nugroho (Demokrat)",
+   "note": "",
+   "region": "Pekanbaru"
+  },
+  {
+   "elected": "Fadly Amran (Nasdem)",
+   "note": "",
+   "region": "Padang"
+  },
+  {
+   "elected": "Wahyu Hidayat (Gerindra)",
+   "note": "",
+   "region": "Malang"
+  },
+  {
+   "elected": "Andi Harun (Gerindra)",
+   "note": "",
+   "region": "Samarinda"
+  },
+  {
+   "elected": "I Gusti Ngurah Jaya Negara (PDI-P)",
+   "note": "",
+   "region": "Denpasar"
+  },
+  {
+   "elected": "Viman Alfarizi Ramadhan (Gerindra)",
+   "note": "",
+   "region": "Tasikmalaya"
+  },
+  {
+   "elected": "Budi Rustandi (Gerindra)",
+   "note": "",
+   "region": "Serang"
+  },
+  {
+   "elected": "Rahmad Mas'ud (Golkar)",
+   "note": "",
+   "region": "Balikpapan"
+  },
+  {
+   "elected": "Edi Rusdi Kamtono (Gerindra)",
+   "note": "",
+   "region": "Pontianak"
+  },
+  {
+   "elected": "Muhammad Yamin HR (Gerindra)",
+   "note": "",
+   "region": "Banjarmasin"
+  },
+  {
+   "elected": "Maulana (PAN)",
+   "note": "",
+   "region": "Jambi"
+  },
+  {
+   "elected": "Ngatiyana",
+   "note": "",
+   "region": "Cimahi"
+  },
+  {
+   "elected": "Respati Ardi (Gerindra)",
+   "note": "",
+   "region": "Surakarta"
+  },
+  {
+   "elected": "Andrei Angouw (PDI-P)",
+   "note": "",
+   "region": "Manado"
+  },
+  {
+   "elected": "Christian Widodo (PSI)",
+   "note": "",
+   "region": "Kupang"
+  },
+  {
+   "elected": "Robinsar (Golkar)",
+   "note": "",
+   "region": "Cilegon"
+  },
+  {
+   "elected": "Mohan Roliskana (Golkar)",
+   "note": "",
+   "region": "Mataram"
+  },
+  {
+   "elected": "Abisai Rollo (Golkar)",
+   "note": "",
+   "region": "Jayapura"
+  },
+  {
+   "elected": "Dedy Wahyudi (PAN)",
+   "note": "",
+   "region": "Bengkulu"
+  },
+  {
+   "elected": "Hasto Wardoyo (PDI-P)",
+   "note": "",
+   "region": "Yogyakarta"
+  },
+  {
+   "elected": "Hadianto Rasyid (Hanura)",
+   "note": "",
+   "region": "Palu"
+  },
+  {
+   "elected": "Bodewin Wattimena",
+   "note": "",
+   "region": "Ambon"
+  },
+  {
+   "elected": "Ayep Zaki (Nasdem)",
+   "note": "",
+   "region": "Sukabumi"
+  },
+  {
+   "elected": "Siska Karina Imran (Nasdem)",
+   "note": "",
+   "region": "Kendari"
+  },
+  {
+   "elected": "Paisal (Nasdem)",
+   "note": "",
+   "region": "Dumai"
+  },
+  {
+   "elected": "Achmad Afzan Arslan Djunaid (PDI-P)",
+   "note": "",
+   "region": "Pekalongan"
+  },
+  {
+   "elected": "Farid Naparin (Golkar)",
+   "note": "",
+   "region": "Palangka Raya"
+  },
+  {
+   "elected": "Amir Hamzah (Demokrat)",
+   "note": "",
+   "region": "Binjai"
+  },
+  {
+   "elected": "Vinanda Prameswati (Golkar)",
+   "note": "",
+   "region": "Kediri"
+  },
+  {
+   "elected": "Septinus Lobat",
+   "note": "",
+   "region": "Sorong"
+  },
+  {
+   "elected": "Dedy Yon Supriyono (Demokrat)",
+   "note": "",
+   "region": "Tegal"
+  },
+  {
+   "elected": "Wesly Silalahi",
+   "note": "",
+   "region": "Pematangsiantar"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "region": "Banjarbaru"
+  },
+  {
+   "elected": "Illiza Sa'aduddin Djamal (PPP)",
+   "note": "",
+   "region": "Banda Aceh"
+  },
+  {
+   "elected": "Khairul",
+   "note": "",
+   "region": "Tarakan"
+  },
+  {
+   "elected": "Aminuddin (Gerindra)",
+   "note": "",
+   "region": "Probolinggo"
+  },
+  {
+   "elected": "Chui Mie (PDI-P)",
+   "note": "",
+   "region": "Singkawang"
+  },
+  {
+   "elected": "Rachmat Hidayat (Nasdem)",
+   "note": "",
+   "region": "Lubuklinggau"
+  },
+  {
+   "elected": "Lis Darmansyah (PDI-P)",
+   "note": "",
+   "region": "Tanjungpinang"
+  },
+  {
+   "elected": "Hengky Honandar (Nasdem)",
+   "note": "",
+   "region": "Bitung"
+  },
+  {
+   "elected": "Letnan Dalimunthe",
+   "note": "",
+   "region": "Padangsidempuan"
+  },
+  {
+   "elected": "Repeat election in 2025",
+   "note": "",
+   "region": "Pangkalpinang"
+  },
+  {
+   "elected": "Nurochman (PKB)",
+   "note": "",
+   "region": "Batu"
+  },
+  {
+   "elected": "Adi Wibowo (Golkar)",
+   "note": "",
+   "region": "Pasuruan"
+  },
+  {
+   "elected": "Tauhid Soleman (Nasdem)",
+   "note": "",
+   "region": "Ternate"
+  },
+  {
+   "elected": "Sudarsono (Golkar)",
+   "note": "",
+   "region": "Banjar"
+  },
+  {
+   "elected": "Adhan Dambea (PAN)",
+   "note": "",
+   "region": "Gorontalo"
+  },
+  {
+   "elected": "Maidi",
+   "note": "",
+   "region": "Madiun"
+  },
+  {
+   "elected": "Arlan (Gerindra)",
+   "note": "",
+   "region": "Prabumulih"
+  },
+  {
+   "elected": "Robby Hernawan",
+   "note": "",
+   "region": "Salatiga"
+  },
+  {
+   "elected": "Sayuti Abubakar (PNA)",
+   "note": "",
+   "region": "Lhokseumawe"
+  },
+  {
+   "elected": "Jeffry Sentana (PAN)",
+   "note": "",
+   "region": "Langsa"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "region": "Palopo"
+  },
+  {
+   "elected": "Neni Moerniaeni (Golkar)",
+   "note": "",
+   "region": "Bontang"
+  },
+  {
+   "elected": "Mahyaruddin Salim (Golkar)",
+   "note": "",
+   "region": "Tanjungbalai"
+  },
+  {
+   "elected": "Iman Irdian Saragih (PDI-P)",
+   "note": "",
+   "region": "Tebing Tinggi"
+  },
+  {
+   "elected": "Bambang Iman Santoso (Demokrat)",
+   "note": "",
+   "region": "Metro"
+  },
+  {
+   "elected": "Yusran Fahim (PPP)",
+   "note": "",
+   "region": "Baubau"
+  },
+  {
+   "elected": "Abdul Rahman (Demokrat)",
+   "note": "",
+   "region": "Bima"
+  },
+  {
+   "elected": "Tasming Hamid (Nasdem)",
+   "note": "",
+   "region": "Parepare"
+  },
+  {
+   "elected": "Syauqul Muhibbin (PKB)",
+   "note": "",
+   "region": "Blitar"
+  },
+  {
+   "elected": "Ludi Oliansyah",
+   "note": "",
+   "region": "Pagar Alam"
+  },
+  {
+   "elected": "Zulmaeta",
+   "note": "",
+   "region": "Payakumbuh"
+  },
+  {
+   "elected": "Sowa'a Laoli (PDI-P)",
+   "note": "",
+   "region": "Gunungsitoli"
+  },
+  {
+   "elected": "Ika Puspitasari (PDI-P)",
+   "note": "",
+   "region": "Mojokerto"
+  },
+  {
+   "elected": "Weny Gaib (PKB)",
+   "note": "",
+   "region": "Kotamobagu"
+  },
+  {
+   "elected": "Damar Prasetyono (PDI-P)",
+   "note": "",
+   "region": "Magelang"
+  },
+  {
+   "elected": "Ramlan Nurmatias (Demokrat)",
+   "note": "",
+   "region": "Bukittinggi"
+  },
+  {
+   "elected": "Muhammad Sinen (PDI-P)",
+   "note": "",
+   "region": "Tidore"
+  },
+  {
+   "elected": "Caroll Senduk (PDI-P)",
+   "note": "",
+   "region": "Tomohon"
+  },
+  {
+   "elected": "Alfin",
+   "note": "",
+   "region": "Sungai Penuh"
+  },
+  {
+   "elected": "Yota Balad",
+   "note": "",
+   "region": "Pariaman"
+  },
+  {
+   "elected": "Rasyid Bancin (Gerindra)",
+   "note": "",
+   "region": "Subulussalam"
+  },
+  {
+   "elected": "Akhmad Syukri Nazri Penarik (Nasdem)",
+   "note": "",
+   "region": "Sibolga"
+  },
+  {
+   "elected": "Akhmad Yani Renuat",
+   "note": "",
+   "region": "Tual"
+  },
+  {
+   "elected": "Ramadhani Kirana Putra (Nasdem)",
+   "note": "",
+   "region": "Solok"
+  },
+  {
+   "elected": "Riyanda Putra (Gerindra)",
+   "note": "",
+   "region": "Sawahlunto"
+  },
+  {
+   "elected": "Hendri Arnis",
+   "note": "",
+   "region": "Padang Panjang"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "region": "Sabang"
+  }
+ ],
+ "regents": [
+  {
+   "elected": "Tarmizi (PA)",
+   "note": "",
+   "province": "Aceh",
+   "region": "West Aceh"
+  },
+  {
+   "elected": "Safaruddin (Gerindra)",
+   "note": "",
+   "province": "Aceh",
+   "region": "Southwest Aceh"
+  },
+  {
+   "elected": "Muharram Idris",
+   "note": "",
+   "province": "Aceh",
+   "region": "Aceh Besar"
+  },
+  {
+   "elected": "Safwandi (PA)",
+   "note": "",
+   "province": "Aceh",
+   "region": "Aceh Jaya"
+  },
+  {
+   "elected": "Mirwan MS (Gerindra)",
+   "note": "",
+   "province": "Aceh",
+   "region": "South Aceh"
+  },
+  {
+   "elected": "Safriadi Manik (PNA)",
+   "note": "",
+   "province": "Aceh",
+   "region": "Aceh Singkil"
+  },
+  {
+   "elected": "Armia Fahmi (PA)",
+   "note": "",
+   "province": "Aceh",
+   "region": "Aceh Tamiang"
+  },
+  {
+   "elected": "Haili Yoga",
+   "note": "",
+   "province": "Aceh",
+   "region": "Central Aceh"
+  },
+  {
+   "elected": "Muhammad Salim Fakhry (Golkar)",
+   "note": "",
+   "province": "Aceh",
+   "region": "Southeast Aceh"
+  },
+  {
+   "elected": "Iskandar Al Farlaky (PA)",
+   "note": "",
+   "province": "Aceh",
+   "region": "East Aceh"
+  },
+  {
+   "elected": "Ismail A Jalil (PA)",
+   "note": "",
+   "province": "Aceh",
+   "region": "North Aceh"
+  },
+  {
+   "elected": "Tagore Abu Bakar (Gerindra)",
+   "note": "",
+   "province": "Aceh",
+   "region": "Bener Meriah"
+  },
+  {
+   "elected": "Mukhlis (Golkar)",
+   "note": "",
+   "province": "Aceh",
+   "region": "Bireuen"
+  },
+  {
+   "elected": "Suhaidi",
+   "note": "",
+   "province": "Aceh",
+   "region": "Gayo Lues"
+  },
+  {
+   "elected": "TR Keumangan (Golkar)",
+   "note": "",
+   "province": "Aceh",
+   "region": "Nagan Raya"
+  },
+  {
+   "elected": "Sarjani Abdullah (PA)",
+   "note": "",
+   "province": "Aceh",
+   "region": "Pidie"
+  },
+  {
+   "elected": "Sibral Malasyi (PAS Aceh)",
+   "note": "",
+   "province": "Aceh",
+   "region": "Pidie Jaya"
+  },
+  {
+   "elected": "Mohammad Nasrun",
+   "note": "",
+   "province": "Aceh",
+   "region": "Simeulue"
+  },
+  {
+   "elected": "Taufik Zainal Abidin",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Asahan"
+  },
+  {
+   "elected": "Baharuddin Siagian",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Batubara"
+  },
+  {
+   "elected": "Vickner Sinaga (Golkar)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Dairi"
+  },
+  {
+   "elected": "Asri Ludin Tambunan (Golkar)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Deli Serdang"
+  },
+  {
+   "elected": "Oloan P Nababan (PDI-P)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Humbang Hasundutan"
+  },
+  {
+   "elected": "Antonius Ginting",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Karo"
+  },
+  {
+   "elected": "Maya Hasmita",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Labuhanbatu"
+  },
+  {
+   "elected": "Fery Sahputra Simatupang",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "South Labuhanbatu"
+  },
+  {
+   "elected": "Hendri Yanto Sitorus (Golkar)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "North Labuhanbatu"
+  },
+  {
+   "elected": "Syah Afandin (PAN)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Langkat"
+  },
+  {
+   "elected": "Saipullah Nasution (Golkar)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Mandailing Natal"
+  },
+  {
+   "elected": "Ya'atulo Gulo (PDI-P)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Nias"
+  },
+  {
+   "elected": "Eliyunus Waruwu (PDI-P)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "West Nias"
+  },
+  {
+   "elected": "Sokhiatulo Laia",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "South Nias"
+  },
+  {
+   "elected": "Amizaro Waruwu (PAN)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "North Nias"
+  },
+  {
+   "elected": "Putra Mahkota Alam",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Padang Lawas"
+  },
+  {
+   "elected": "Reski Basyah Harahap",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "North Padang Lawas"
+  },
+  {
+   "elected": "Franc Bernhard Tumanggor (Golkar)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Pakpak Bharat"
+  },
+  {
+   "elected": "Vandiko Timotius Gultom (Nasdem)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Samosir"
+  },
+  {
+   "elected": "Darma Wijaya (PDI-P)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Serdang Bedagai"
+  },
+  {
+   "elected": "Anton Achmad Saragih",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Simalungun"
+  },
+  {
+   "elected": "Gus Irawan Pasaribu (Gerindra)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "South Tapanuli"
+  },
+  {
+   "elected": "Masinton Pasaribu (PDI-P)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Central Tapanuli"
+  },
+  {
+   "elected": "Jonius Taripar Parsaoran Hutabarat (Perindo)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "North Tapanuli"
+  },
+  {
+   "elected": "Effendi Napitupulu (Nasdem)",
+   "note": "",
+   "province": "North Sumatra",
+   "region": "Toba"
+  },
+  {
+   "elected": "Benni Warlis (PKS)",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "Agam"
+  },
+  {
+   "elected": "Annisa Suci Ramadhani",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "Dharmasraya"
+  },
+  {
+   "elected": "Rinto Wardana",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "Mentawai Islands"
+  },
+  {
+   "elected": "Safni (PDI-P)",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "Lima Puluh Kota"
+  },
+  {
+   "elected": "John Kenedy Azis (Golkar)",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "Padang Pariaman"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "Pasaman"
+  },
+  {
+   "elected": "Yulianto (Demokrat)",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "West Pasaman"
+  },
+  {
+   "elected": "Hendrajoni (Nasdem)",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "South Pesisir"
+  },
+  {
+   "elected": "Benny Dwifa Yuswir (Golkar)",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "Sijunjung"
+  },
+  {
+   "elected": "Jon Firman Pandu (Gerindra)",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "Solok"
+  },
+  {
+   "elected": "Khairunas (Golkar)",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "South Solok"
+  },
+  {
+   "elected": "Eka Putra (Demokrat)",
+   "note": "",
+   "province": "West Sumatra",
+   "region": "Tanah Datar"
+  },
+  {
+   "elected": "Muhammad Fadhil Arief (PPP)",
+   "note": "",
+   "province": "Jambi",
+   "region": "Batanghari"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Jambi",
+   "region": "Bungo"
+  },
+  {
+   "elected": "Monadi (PAN)",
+   "note": "",
+   "province": "Jambi",
+   "region": "Kerinci"
+  },
+  {
+   "elected": "M Syukur",
+   "note": "",
+   "province": "Jambi",
+   "region": "Merangin"
+  },
+  {
+   "elected": "Zuwanda",
+   "note": "",
+   "province": "Jambi",
+   "region": "Muaro Jambi"
+  },
+  {
+   "elected": "Hurmin (PPP)",
+   "note": "",
+   "province": "Jambi",
+   "region": "Sarolangun"
+  },
+  {
+   "elected": "Anwar Sadat (PAN)",
+   "note": "",
+   "province": "Jambi",
+   "region": "West Tanjung Jabung"
+  },
+  {
+   "elected": "Dillah Hikmah Sari (PAN)",
+   "note": "",
+   "province": "Jambi",
+   "region": "East Tanjung Jabung"
+  },
+  {
+   "elected": "Agus Rubiyanto (Golkar)",
+   "note": "",
+   "province": "Jambi",
+   "region": "Tebo"
+  },
+  {
+   "elected": "Kasmarni",
+   "note": "",
+   "province": "Riau",
+   "region": "Bengkalis"
+  },
+  {
+   "elected": "Ade Agus Hartanto (PKB)",
+   "note": "",
+   "province": "Riau",
+   "region": "Indragiri Hilir"
+  },
+  {
+   "elected": "Herman (Nasdem)",
+   "note": "",
+   "province": "Riau",
+   "region": "Indragiri Hulu"
+  },
+  {
+   "elected": "Ahmad Yuzar",
+   "note": "",
+   "province": "Riau",
+   "region": "Kampar"
+  },
+  {
+   "elected": "Asmar (PKB)",
+   "note": "",
+   "province": "Riau",
+   "region": "Meranti Islands"
+  },
+  {
+   "elected": "Suhardiman Amby (Gerindra)",
+   "note": "",
+   "province": "Riau",
+   "region": "Kuantan Singingi"
+  },
+  {
+   "elected": "Zukri (PDI-P)",
+   "note": "",
+   "province": "Riau",
+   "region": "Pelalawan"
+  },
+  {
+   "elected": "Bistamam (Golkar)",
+   "note": "",
+   "province": "Riau",
+   "region": "Rokan Hilir"
+  },
+  {
+   "elected": "Anton (Gerindra)",
+   "note": "",
+   "province": "Riau",
+   "region": "Rokan Hulu"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Riau",
+   "region": "Siak"
+  },
+  {
+   "elected": "Roby Kurniawan (Golkar)",
+   "note": "",
+   "province": "Riau Islands",
+   "region": "Bintan"
+  },
+  {
+   "elected": "Iskandarsyah (PKS)",
+   "note": "",
+   "province": "Riau Islands",
+   "region": "Karimun"
+  },
+  {
+   "elected": "Aneng (Demokrat)",
+   "note": "",
+   "province": "Riau Islands",
+   "region": "Anambas Islands"
+  },
+  {
+   "elected": "Muhammad Nizar (Nasdem)",
+   "note": "",
+   "province": "Riau Islands",
+   "region": "Lingga"
+  },
+  {
+   "elected": "Cen Sui Lan (Golkar)",
+   "note": "",
+   "province": "Riau Islands",
+   "region": "Natuna"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Bengkulu",
+   "region": "South Bengkulu"
+  },
+  {
+   "elected": "Rachmat Riyanto",
+   "note": "",
+   "province": "Bengkulu",
+   "region": "Central Bengkulu"
+  },
+  {
+   "elected": "Arie Septia Adinata (PDI-P)",
+   "note": "",
+   "province": "Bengkulu",
+   "region": "North Bengkulu"
+  },
+  {
+   "elected": "Gusril Pausi (Golkar)",
+   "note": "",
+   "province": "Bengkulu",
+   "region": "Kaur"
+  },
+  {
+   "elected": "Zurdi Nata (Golkar)",
+   "note": "",
+   "province": "Bengkulu",
+   "region": "Kepahiang"
+  },
+  {
+   "elected": "Azhari",
+   "note": "",
+   "province": "Bengkulu",
+   "region": "Lebong"
+  },
+  {
+   "elected": "Choirul Huda (Golkar)",
+   "note": "",
+   "province": "Bengkulu",
+   "region": "Mukomuko"
+  },
+  {
+   "elected": "Muhammad Fikri (PAN)",
+   "note": "",
+   "province": "Bengkulu",
+   "region": "Rejang Lebong"
+  },
+  {
+   "elected": "Teddy Rahman (PDI-P)",
+   "note": "",
+   "province": "Bengkulu",
+   "region": "Seluma"
+  },
+  {
+   "elected": "Askolani (PDI-P)",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "Banyuasin"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "Empat Lawang"
+  },
+  {
+   "elected": "Bursah Zarnubi",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "Lahat"
+  },
+  {
+   "elected": "Edison (Nasdem)",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "Muara Enim"
+  },
+  {
+   "elected": "M Toha",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "Musi Banyuasin"
+  },
+  {
+   "elected": "Ratna Machmud (Golkar)",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "Musi Rawas"
+  },
+  {
+   "elected": "Devi Suhartoni (PDI-P)",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "North Musi Rawas"
+  },
+  {
+   "elected": "Panca Wijaya Akbar",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "Ogan Ilir"
+  },
+  {
+   "elected": "Muchendi Mahzareki (Demokrat)",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "Ogan Komering Ilir"
+  },
+  {
+   "elected": "Teddy Meilwansyah",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "Ogan Komering Ulu"
+  },
+  {
+   "elected": "Abusama",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "South Ogan Komering Ulu"
+  },
+  {
+   "elected": "Lanosin (Nasdem)",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "East Ogan Komering Ulu"
+  },
+  {
+   "elected": "Asgianto (Gerindra)",
+   "note": "",
+   "province": "South Sumatra",
+   "region": "Penukal Abab Lematang Ilir"
+  },
+  {
+   "elected": "Repeat election in 2025",
+   "note": "",
+   "province": "Bangka Belitung Islands",
+   "region": "Bangka"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Bangka Belitung Islands",
+   "region": "West Bangka"
+  },
+  {
+   "elected": "Riza Herdavid (PDI-P)",
+   "note": "",
+   "province": "Bangka Belitung Islands",
+   "region": "South Bangka"
+  },
+  {
+   "elected": "Algafry Rahman (Golkar)",
+   "note": "",
+   "province": "Bangka Belitung Islands",
+   "region": "Central Bangka"
+  },
+  {
+   "elected": "Djoni Alamsyah Hidayat",
+   "note": "",
+   "province": "Bangka Belitung Islands",
+   "region": "Belitung"
+  },
+  {
+   "elected": "Kamarudin Muten (PDI-P)",
+   "note": "",
+   "province": "Bangka Belitung Islands",
+   "region": "East Belitung"
+  },
+  {
+   "elected": "Parosil Mabsus (PDI-P)",
+   "note": "",
+   "province": "Lampung",
+   "region": "West Lampung"
+  },
+  {
+   "elected": "Radityo Egi Pratama (PAN)",
+   "note": "",
+   "province": "Lampung",
+   "region": "South Lampung"
+  },
+  {
+   "elected": "Ardito Wijaya (PKB)",
+   "note": "",
+   "province": "Lampung",
+   "region": "Central Lampung"
+  },
+  {
+   "elected": "Ela Siti Nuryamah (PKB)",
+   "note": "",
+   "province": "Lampung",
+   "region": "East Lampung"
+  },
+  {
+   "elected": "Hamartoni Ahadis",
+   "note": "",
+   "province": "Lampung",
+   "region": "North Lampung"
+  },
+  {
+   "elected": "Elfianah (Nasdem)",
+   "note": "",
+   "province": "Lampung",
+   "region": "Mesuji"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Lampung",
+   "region": "Pesawaran"
+  },
+  {
+   "elected": "Dedi Irawan (PPP)",
+   "note": "",
+   "province": "Lampung",
+   "region": "West Pesisir"
+  },
+  {
+   "elected": "Riyanto Pamungkas (PKS)",
+   "note": "",
+   "province": "Lampung",
+   "region": "Pringsewu"
+  },
+  {
+   "elected": "Moh Saleh Asnawi (Nasdem)",
+   "note": "",
+   "province": "Lampung",
+   "region": "Tanggamus"
+  },
+  {
+   "elected": "Qudrotul Ikhwan By",
+   "note": "",
+   "province": "Lampung",
+   "region": "Tulang Bawang"
+  },
+  {
+   "elected": "Novriwan Jaya",
+   "note": "",
+   "province": "Lampung",
+   "region": "West Tulang Bawang"
+  },
+  {
+   "elected": "Ali Rahman",
+   "note": "",
+   "province": "Lampung",
+   "region": "Way Kanan"
+  },
+  {
+   "elected": "Mochamad Hasbi Jayabaya (PDI-P)",
+   "note": "",
+   "province": "Banten",
+   "region": "Lebak"
+  },
+  {
+   "elected": "Dewi Setiani (Gerindra)",
+   "note": "",
+   "province": "Banten",
+   "region": "Pandeglang"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Banten",
+   "region": "Serang"
+  },
+  {
+   "elected": "Maesyal Rasyid (Gerindra)",
+   "note": "",
+   "province": "Banten",
+   "region": "Tangerang"
+  },
+  {
+   "elected": "Dadang Supriatna (PKB)",
+   "note": "",
+   "province": "West Java",
+   "region": "Bandung"
+  },
+  {
+   "elected": "Jeje Ritchie Ismail (PAN)",
+   "note": "",
+   "province": "West Java",
+   "region": "West Bandung"
+  },
+  {
+   "elected": "Ade Kuswara Kunang (PDI-P)",
+   "note": "",
+   "province": "West Java",
+   "region": "Bekasi"
+  },
+  {
+   "elected": "Rudy Susmanto (Gerindra)",
+   "note": "",
+   "province": "West Java",
+   "region": "Bogor"
+  },
+  {
+   "elected": "Herdiat Sunarya",
+   "note": "",
+   "province": "West Java",
+   "region": "Ciamis"
+  },
+  {
+   "elected": "Wahyu Ferdian (Gerindra)",
+   "note": "",
+   "province": "West Java",
+   "region": "Cianjur"
+  },
+  {
+   "elected": "Imron Rosyadi (PDI-P)",
+   "note": "",
+   "province": "West Java",
+   "region": "Cirebon"
+  },
+  {
+   "elected": "Abdusy Syakur Amin",
+   "note": "",
+   "province": "West Java",
+   "region": "Garut"
+  },
+  {
+   "elected": "Lucky Hakim (Nasdem)",
+   "note": "",
+   "province": "West Java",
+   "region": "Indramayu"
+  },
+  {
+   "elected": "Aep Syaepuloh (PKS)",
+   "note": "",
+   "province": "West Java",
+   "region": "Karawang"
+  },
+  {
+   "elected": "Dian Rachmat Yanuar",
+   "note": "",
+   "province": "West Java",
+   "region": "Kuningan"
+  },
+  {
+   "elected": "Eman Suherman (Gerindra)",
+   "note": "",
+   "province": "West Java",
+   "region": "Majalengka"
+  },
+  {
+   "elected": "Citra Pitriyami (PDI-P)",
+   "note": "",
+   "province": "West Java",
+   "region": "Pangandaran"
+  },
+  {
+   "elected": "Saepul Bahri Binzein (Gerindra)",
+   "note": "",
+   "province": "West Java",
+   "region": "Purwakarta"
+  },
+  {
+   "elected": "Reynaldy Putra Andita (Golkar)",
+   "note": "",
+   "province": "West Java",
+   "region": "Subang"
+  },
+  {
+   "elected": "Asep Japar (Golkar)",
+   "note": "",
+   "province": "West Java",
+   "region": "Sukabumi"
+  },
+  {
+   "elected": "Dony Ahmad Munir (PPP)",
+   "note": "",
+   "province": "West Java",
+   "region": "Sumedang"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "province": "West Java",
+   "region": "Tasikmalaya"
+  },
+  {
+   "elected": "Amalia Desiana (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Banjarnegara"
+  },
+  {
+   "elected": "Sadewo Tri Lastiono (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Banyumas"
+  },
+  {
+   "elected": "Faiz Kurniawan",
+   "note": "",
+   "province": "Central Java",
+   "region": "Batang"
+  },
+  {
+   "elected": "Arief Rohman (PKB)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Blora"
+  },
+  {
+   "elected": "Agus Irawan",
+   "note": "",
+   "province": "Central Java",
+   "region": "Boyolali"
+  },
+  {
+   "elected": "Paramitha Widya Kusuma (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Brebes"
+  },
+  {
+   "elected": "Syamsul Aulya Rachman (PKB)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Cilacap"
+  },
+  {
+   "elected": "Eisti'anah (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Demak"
+  },
+  {
+   "elected": "Setyo Hadi (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Grobogan"
+  },
+  {
+   "elected": "Witiarso Utomo (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Jepara"
+  },
+  {
+   "elected": "Rober Christanto (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Karanganyar"
+  },
+  {
+   "elected": "Lilis Nuryani (Nasdem)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Kebumen"
+  },
+  {
+   "elected": "Dyah Kartika Permanasari (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Kendal"
+  },
+  {
+   "elected": "Hamenang Wajar Ismoyo (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Klaten"
+  },
+  {
+   "elected": "Samani Intakoris (PKB)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Kudus"
+  },
+  {
+   "elected": "Grengseng Pamuji (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Magelang"
+  },
+  {
+   "elected": "Sudewo (Gerindra)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Pati"
+  },
+  {
+   "elected": "Fadia Arafiq (Golkar)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Pekalongan"
+  },
+  {
+   "elected": "Anom Widiyantoro",
+   "note": "",
+   "province": "Central Java",
+   "region": "Pemalang"
+  },
+  {
+   "elected": "Fahmi Muhammad Hanif (PKS)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Purbalingga"
+  },
+  {
+   "elected": "Yuli Hastuti (Golkar)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Purworejo"
+  },
+  {
+   "elected": "Harno (Demokrat)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Rembang"
+  },
+  {
+   "elected": "Ngesti Nugraha (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Semarang"
+  },
+  {
+   "elected": "Sigit Pamungkas (Golkar)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Sragen"
+  },
+  {
+   "elected": "Etik Suryani (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Sukoharjo"
+  },
+  {
+   "elected": "Ischak Maulana Rohman (PKB)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Tegal"
+  },
+  {
+   "elected": "Agus Setyawan (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Temanggung"
+  },
+  {
+   "elected": "Setyo Sukarno (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Wonogiri"
+  },
+  {
+   "elected": "Afif Nurhidayat (PDI-P)",
+   "note": "",
+   "province": "Central Java",
+   "region": "Wonosobo"
+  },
+  {
+   "elected": "Abdul Halim Muslih (PKB)",
+   "note": "",
+   "province": "Yogyakarta Special Region",
+   "region": "Bantul"
+  },
+  {
+   "elected": "Endah Subekti Kuntariningsih (PDI-P)",
+   "note": "",
+   "province": "Yogyakarta Special Region",
+   "region": "Gunungkidul"
+  },
+  {
+   "elected": "R Agung Setyawan",
+   "note": "",
+   "province": "Yogyakarta Special Region",
+   "region": "Kulon Progo"
+  },
+  {
+   "elected": "Harda Kiswaya",
+   "note": "",
+   "province": "Yogyakarta Special Region",
+   "region": "Sleman"
+  },
+  {
+   "elected": "Lukman Hakim (PKB)",
+   "note": "",
+   "province": "East Java",
+   "region": "Bangkalan"
+  },
+  {
+   "elected": "Ipuk Fiestiandani (PDI-P)",
+   "note": "",
+   "province": "East Java",
+   "region": "Banyuwangi"
+  },
+  {
+   "elected": "Rijanto (PDI-P)",
+   "note": "",
+   "province": "East Java",
+   "region": "Blitar"
+  },
+  {
+   "elected": "Setyo Wahono (Gerindra)",
+   "note": "",
+   "province": "East Java",
+   "region": "Bojonegoro"
+  },
+  {
+   "elected": "Abdul Hamid Wahid (PKB)",
+   "note": "",
+   "province": "East Java",
+   "region": "Bondowoso"
+  },
+  {
+   "elected": "Fandi Akhmad Yani (PDI-P)",
+   "note": "",
+   "province": "East Java",
+   "region": "Gresik"
+  },
+  {
+   "elected": "Muhammad Fawait (Gerindra)",
+   "note": "",
+   "province": "East Java",
+   "region": "Jember"
+  },
+  {
+   "elected": "Warsubi (Gerindra)",
+   "note": "",
+   "province": "East Java",
+   "region": "Jombang"
+  },
+  {
+   "elected": "Hanindhito Himawan Pramana (PDI-P)",
+   "note": "",
+   "province": "East Java",
+   "region": "Kediri"
+  },
+  {
+   "elected": "Yuhronur Efendi",
+   "note": "",
+   "province": "East Java",
+   "region": "Lamongan"
+  },
+  {
+   "elected": "Indah Amperawati (Gerindra)",
+   "note": "",
+   "province": "East Java",
+   "region": "Lumajang"
+  },
+  {
+   "elected": "Hari Wuryanto",
+   "note": "",
+   "province": "East Java",
+   "region": "Madiun"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "province": "East Java",
+   "region": "Magetan"
+  },
+  {
+   "elected": "Sanusi (PDI-P)",
+   "note": "",
+   "province": "East Java",
+   "region": "Malang"
+  },
+  {
+   "elected": "Muhammad Al Barra (PAN)",
+   "note": "",
+   "province": "East Java",
+   "region": "Mojokerto"
+  },
+  {
+   "elected": "Marhaen Djumadi (PDI-P)",
+   "note": "",
+   "province": "East Java",
+   "region": "Nganjuk"
+  },
+  {
+   "elected": "Ony Anwar Harsono (PDI-P)",
+   "note": "",
+   "province": "East Java",
+   "region": "Ngawi"
+  },
+  {
+   "elected": "Indrata Nur Bayuaji (Demokrat)",
+   "note": "",
+   "province": "East Java",
+   "region": "Pacitan"
+  },
+  {
+   "elected": "Kholilurrahman",
+   "note": "",
+   "province": "East Java",
+   "region": "Pamekasan"
+  },
+  {
+   "elected": "Mochamad Rusdi Sutejo (Gerindra)",
+   "note": "",
+   "province": "East Java",
+   "region": "Pasuruan"
+  },
+  {
+   "elected": "Sugiri Sancoko (PDI-P)",
+   "note": "",
+   "province": "East Java",
+   "region": "Ponorogo"
+  },
+  {
+   "elected": "Muhammad Haris (Gerindra)",
+   "note": "",
+   "province": "East Java",
+   "region": "Probolinggo"
+  },
+  {
+   "elected": "Slamet Junaidi (Nasdem)",
+   "note": "",
+   "province": "East Java",
+   "region": "Sampang"
+  },
+  {
+   "elected": "Subandi",
+   "note": "",
+   "province": "East Java",
+   "region": "Sidoarjo"
+  },
+  {
+   "elected": "Yusuf Rio Wahyu",
+   "note": "",
+   "province": "East Java",
+   "region": "Situbondo"
+  },
+  {
+   "elected": "Achmad Fauzi Wongsojudo (PDI-P)",
+   "note": "",
+   "province": "East Java",
+   "region": "Sumenep"
+  },
+  {
+   "elected": "Mochamad Nur Arifin (PDI-P)",
+   "note": "",
+   "province": "East Java",
+   "region": "Trenggalek"
+  },
+  {
+   "elected": "Aditya Halindra Faridzky (Golkar)",
+   "note": "",
+   "province": "East Java",
+   "region": "Tuban"
+  },
+  {
+   "elected": "Gatut Sunu Wibowo",
+   "note": "",
+   "province": "East Java",
+   "region": "Tulungagung"
+  },
+  {
+   "elected": "Sebastianus Darwis (Gerindra)",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Bengkayang"
+  },
+  {
+   "elected": "Fransiskus Diaan (PDI-P)",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Kapuas Hulu"
+  },
+  {
+   "elected": "Romi Wijaya",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "North Kayong"
+  },
+  {
+   "elected": "Alexander Wilyo",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Ketapang"
+  },
+  {
+   "elected": "Sujiwo (PDI-P)",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Kubu Raya"
+  },
+  {
+   "elected": "Karolin Margret Natasa (PDI-P)",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Landak"
+  },
+  {
+   "elected": "Dadi Sunarya Usfa Yursa (PAN)",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Melawi"
+  },
+  {
+   "elected": "Erlina (Golkar)",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Mempawah"
+  },
+  {
+   "elected": "Satono (Gerindra)",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Sambas"
+  },
+  {
+   "elected": "Yohanes Ontot (PDI-P)",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Sanggau"
+  },
+  {
+   "elected": "Aron (Demokrat)",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Sekadau"
+  },
+  {
+   "elected": "Gregorius Herkulanus Bala (Gerindra)",
+   "note": "",
+   "province": "West Kalimantan",
+   "region": "Sintang"
+  },
+  {
+   "elected": "Eddy Raya Samsuri (Golkar)",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "South Barito"
+  },
+  {
+   "elected": "M Yamin (PDI-P)",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "East Barito"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "North Barito"
+  },
+  {
+   "elected": "Jaya Samaya Monong (Golkar)",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "Gunung Mas"
+  },
+  {
+   "elected": "Muhammad Wiyatno (PDI-P)",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "Kapuas"
+  },
+  {
+   "elected": "Saiful",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "Katingan"
+  },
+  {
+   "elected": "Nurhidayah (Golkar)",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "West Kotawaringin"
+  },
+  {
+   "elected": "Halikinnor (PDI-P)",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "East Kotawaringin"
+  },
+  {
+   "elected": "Rizky Aditya Putra (Gerindra)",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "Lamandau"
+  },
+  {
+   "elected": "Heriyus",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "Murung Raya"
+  },
+  {
+   "elected": "Ahmad Rifa'i (Golkar)",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "Pulang Pisau"
+  },
+  {
+   "elected": "Ahmad Selanorwanda (Golkar)",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "Seruyan"
+  },
+  {
+   "elected": "Masduki (PDI-P)",
+   "note": "",
+   "province": "Central Kalimantan",
+   "region": "Sukamara"
+  },
+  {
+   "elected": "Abdul Hadi (PPP)",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "Balangan"
+  },
+  {
+   "elected": "Saidi Mansyur (Nasdem)",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "Banjar"
+  },
+  {
+   "elected": "Bahrul Ilmi (PPP)",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "Barito Kuala"
+  },
+  {
+   "elected": "Syafrudin Noor (Golkar)",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "South Hulu Sungai"
+  },
+  {
+   "elected": "Samsul Rizal (Golkar)",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "Central Hulu Sungai"
+  },
+  {
+   "elected": "Sahrujani (Golkar)",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "North Hulu Sungai"
+  },
+  {
+   "elected": "Muh Rusli",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "Kotabaru"
+  },
+  {
+   "elected": "Muhammad Noor Rifani",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "Tabalong"
+  },
+  {
+   "elected": "Andi Rudi Latif (Golkar)",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "Tanah Bumbu"
+  },
+  {
+   "elected": "Rahmat Trianto (Nasdem)",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "Tanah Laut"
+  },
+  {
+   "elected": "Yamani (Golkar)",
+   "note": "",
+   "province": "South Kalimantan",
+   "region": "Tapin"
+  },
+  {
+   "elected": "Sri Juniarsih Mas (PKS)",
+   "note": "",
+   "province": "East Kalimantan",
+   "region": "Berau"
+  },
+  {
+   "elected": "Frederick Edwin (PDI-P)",
+   "note": "",
+   "province": "East Kalimantan",
+   "region": "West Kutai"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "province": "East Kalimantan",
+   "region": "Kutai Kartanegara"
+  },
+  {
+   "elected": "Ardiansyah Sulaiman (PKS)",
+   "note": "",
+   "province": "East Kalimantan",
+   "region": "East Kutai"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "province": "East Kalimantan",
+   "region": "Mahakam Ulu"
+  },
+  {
+   "elected": "Fahmi Fadli (PKB)",
+   "note": "",
+   "province": "East Kalimantan",
+   "region": "Paser"
+  },
+  {
+   "elected": "Mudyat Noor (Nasdem)",
+   "note": "",
+   "province": "East Kalimantan",
+   "region": "Penajam North Paser"
+  },
+  {
+   "elected": "Syarwani (Golkar)",
+   "note": "",
+   "province": "North Kalimantan",
+   "region": "Bulungan"
+  },
+  {
+   "elected": "Wempi W Mawa (Demokrat)",
+   "note": "",
+   "province": "North Kalimantan",
+   "region": "Malinau"
+  },
+  {
+   "elected": "Irwan Sabri",
+   "note": "",
+   "province": "North Kalimantan",
+   "region": "Nunukan"
+  },
+  {
+   "elected": "Ibrahim Ali (PAN)",
+   "note": "",
+   "province": "North Kalimantan",
+   "region": "Tana Tidung"
+  },
+  {
+   "elected": "I Wayan Adi Arnawa (PDI-P)",
+   "note": "",
+   "province": "Bali",
+   "region": "Badung"
+  },
+  {
+   "elected": "Sang Nyoman Sedana Arta (PDI-P)",
+   "note": "",
+   "province": "Bali",
+   "region": "Bangli"
+  },
+  {
+   "elected": "Nyoman Sutjidra (PDI-P)",
+   "note": "",
+   "province": "Bali",
+   "region": "Buleleng"
+  },
+  {
+   "elected": "I Made Agus Mahayastra (PDI-P)",
+   "note": "",
+   "province": "Bali",
+   "region": "Gianyar"
+  },
+  {
+   "elected": "I Made Kembang Hartawan (PDI-P)",
+   "note": "",
+   "province": "Bali",
+   "region": "Jembrana"
+  },
+  {
+   "elected": "I Gusti Putu Parwata",
+   "note": "",
+   "province": "Bali",
+   "region": "Karangasem"
+  },
+  {
+   "elected": "I Made Satria (PDI-P)",
+   "note": "",
+   "province": "Bali",
+   "region": "Klungkung"
+  },
+  {
+   "elected": "I Komang Gede Sanjaya (PDI-P)",
+   "note": "",
+   "province": "Bali",
+   "region": "Tabanan"
+  },
+  {
+   "elected": "Ady Mahyudi (PAN)",
+   "note": "",
+   "province": "West Nusa Tenggara",
+   "region": "Bima"
+  },
+  {
+   "elected": "Bambang Firdaus (Gerindra)",
+   "note": "",
+   "province": "West Nusa Tenggara",
+   "region": "Dompu"
+  },
+  {
+   "elected": "Lalu Ahmad Zaini",
+   "note": "",
+   "province": "West Nusa Tenggara",
+   "region": "West Lombok"
+  },
+  {
+   "elected": "Lalu Pathul Bahri (Gerindra)",
+   "note": "",
+   "province": "West Nusa Tenggara",
+   "region": "Central Lombok"
+  },
+  {
+   "elected": "Haerul Warisin (Gerindra)",
+   "note": "",
+   "province": "West Nusa Tenggara",
+   "region": "East Lombok"
+  },
+  {
+   "elected": "Najmul Akhyar (Perindo)",
+   "note": "",
+   "province": "West Nusa Tenggara",
+   "region": "North Lombok"
+  },
+  {
+   "elected": "Syarafuddin Jarot (Nasdem)",
+   "note": "",
+   "province": "West Nusa Tenggara",
+   "region": "Sumbawa"
+  },
+  {
+   "elected": "Amar Nurmansyah",
+   "note": "",
+   "province": "West Nusa Tenggara",
+   "region": "West Sumbawa"
+  },
+  {
+   "elected": "Iskandar Lakamau (Gerindra)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Alor"
+  },
+  {
+   "elected": "Willybrodus Lay (Demokrat)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Belu"
+  },
+  {
+   "elected": "Yosef B. Badeoda (Demokrat)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Ende"
+  },
+  {
+   "elected": "Antonius Doni Dihem (Nasdem)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "East Flores"
+  },
+  {
+   "elected": "Yosef Lede (Gerindra)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Kupang"
+  },
+  {
+   "elected": "Petrus Kanisius Tuaq (PAN)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Lembata"
+  },
+  {
+   "elected": "Stefanus Bria Seran (Golkar)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Malaka"
+  },
+  {
+   "elected": "Herybertus G.L. Nabit (PDI-P)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Manggarai"
+  },
+  {
+   "elected": "Edistasius Endi (Nasdem)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "West Manggarai"
+  },
+  {
+   "elected": "Agas Andreas (PAN)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "East Manggarai"
+  },
+  {
+   "elected": "Simpllisius Donatus (PDI-P)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Nagekeo"
+  },
+  {
+   "elected": "Raymundus Bena (Gerindra)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Ngada"
+  },
+  {
+   "elected": "Paulus Henuk (Perindo)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Rote Ndao"
+  },
+  {
+   "elected": "Krisman Riwu Kore (PDI-P)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Sabu Raijua"
+  },
+  {
+   "elected": "Juventus Prima Yoris Kago (PSI)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Sikka"
+  },
+  {
+   "elected": "Yohanis Dade (Hanura)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "West Sumba"
+  },
+  {
+   "elected": "Ratu Ngadu Bonnu Wulla (Nasdem)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Southwest Sumba"
+  },
+  {
+   "elected": "Paulus S.K. Limu (Nasdem)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "Central Sumba"
+  },
+  {
+   "elected": "Umbu Lili Pekuwali (Golkar)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "East Sumba"
+  },
+  {
+   "elected": "Eduard Markus Lioe",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "South Central Timor"
+  },
+  {
+   "elected": "Yosep Falentinus (Demokrat)",
+   "note": "",
+   "province": "East Nusa Tenggara",
+   "region": "North Central Timor"
+  },
+  {
+   "elected": "Fathul Fauzy Nurdin (Golkar)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Bantaeng"
+  },
+  {
+   "elected": "Ina Kartika Sari (Golkar)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Barru"
+  },
+  {
+   "elected": "Andi Asman Sulaiman",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Bone"
+  },
+  {
+   "elected": "Muchtar Ali Yusuf (Gerindra)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Bulukumba"
+  },
+  {
+   "elected": "Muh Yusuf R (Nasdem)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Enrekang"
+  },
+  {
+   "elected": "Sitti Husniah Talenrang (PAN)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Gowa"
+  },
+  {
+   "elected": "Paris Yasir (Nasdem)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Jeneponto"
+  },
+  {
+   "elected": "Muhammad Natsir Ali (Golkar)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Selayar Islands"
+  },
+  {
+   "elected": "Patahudding (Golkar)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Luwu"
+  },
+  {
+   "elected": "Irwan Bachri Syam (Nasdem)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "East Luwu"
+  },
+  {
+   "elected": "Andi Abdullah Rahim (Gerindra)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "North Luwu"
+  },
+  {
+   "elected": "Andi Syafril Chaidir Syam (PAN)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Maros"
+  },
+  {
+   "elected": "Muhammad Yusran Lalogau (Nasdem)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Pangkajene and Islands"
+  },
+  {
+   "elected": "Irwan Hamid (Nasdem)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Pinrang"
+  },
+  {
+   "elected": "Syaharuddin Alrif (Nasdem)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Sidenreng Rappang"
+  },
+  {
+   "elected": "Ratnawati Arif",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Sinjai"
+  },
+  {
+   "elected": "Suwardi Haseng (Golkar)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Soppeng"
+  },
+  {
+   "elected": "Firdaus Daeng Manye",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Takalar"
+  },
+  {
+   "elected": "Zadrak Tombeg (Gerindra)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Tana Toraja"
+  },
+  {
+   "elected": "Frederik V Palimbong (Gerindra)",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "North Toraja"
+  },
+  {
+   "elected": "Andi Rosman",
+   "note": "",
+   "province": "South Sulawesi",
+   "region": "Wajo"
+  },
+  {
+   "elected": "Andi Achmad Syukri (Demokrat)",
+   "note": "",
+   "province": "West Sulawesi",
+   "region": "Majene"
+  },
+  {
+   "elected": "Welem Sambolangi (Golkar)",
+   "note": "",
+   "province": "West Sulawesi",
+   "region": "Mamasa"
+  },
+  {
+   "elected": "Sitti Sutinah (Demokrat)",
+   "note": "",
+   "province": "West Sulawesi",
+   "region": "Mamuju"
+  },
+  {
+   "elected": "Arsal Aras (Demokrat)",
+   "note": "",
+   "province": "West Sulawesi",
+   "region": "Central Mamuju"
+  },
+  {
+   "elected": "Yaumil Ambo Djiwa (Golkar)",
+   "note": "",
+   "province": "West Sulawesi",
+   "region": "Pasangkayu"
+  },
+  {
+   "elected": "Samsul Mahmud (Golkar)",
+   "note": "",
+   "province": "West Sulawesi",
+   "region": "Polewali Mandar"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Banggai"
+  },
+  {
+   "elected": "Rusli Moidady",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Banggai Islands"
+  },
+  {
+   "elected": "Sofyan Kaepa (Nasdem)",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Banggai Laut"
+  },
+  {
+   "elected": "Risharyudi Triwibowo (PKB)",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Buol"
+  },
+  {
+   "elected": "Vera Elena Laruni (Perindo)",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Donggala"
+  },
+  {
+   "elected": "Iksan",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Morowali"
+  },
+  {
+   "elected": "Delis Julkarson Hehi (Hanura)",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "North Morowali"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Parigi Moutong"
+  },
+  {
+   "elected": "Verna Inkiriwang (Demokrat)",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Poso"
+  },
+  {
+   "elected": "Mohamad Rizal Intjenae (Golkar)",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Sigi"
+  },
+  {
+   "elected": "Ilham Lawidu (Golkar)",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Tojo Una-Una"
+  },
+  {
+   "elected": "Amran Hi Yahya (PBB)",
+   "note": "",
+   "province": "Central Sulawesi",
+   "region": "Tolitoli"
+  },
+  {
+   "elected": "Burhanuddin (PKB)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "Bombana"
+  },
+  {
+   "elected": "Alvin Akawijaya Putra (Nasdem)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "Buton"
+  },
+  {
+   "elected": "Muhammad Adios (Gerindra)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "South Buton"
+  },
+  {
+   "elected": "Azhari",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "Central Buton"
+  },
+  {
+   "elected": "Afirudin Mathara (Gerindra)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "North Buton"
+  },
+  {
+   "elected": "Amri Jamaluddin",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "Kolaka"
+  },
+  {
+   "elected": "Abdul Azis (Nasdem)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "East Kolaka"
+  },
+  {
+   "elected": "Nur Rahman Umar (Nasdem)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "North Kolaka"
+  },
+  {
+   "elected": "Yusran Akbar (Golkar)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "Konawe"
+  },
+  {
+   "elected": "Rifqi Saifullah Razak (Demokrat)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "Konawe Islands"
+  },
+  {
+   "elected": "Irham Kalenggo (Golkar)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "South Konawe"
+  },
+  {
+   "elected": "Ikbar (PBB)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "North Konawe"
+  },
+  {
+   "elected": "Bachrun (PDIP)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "Muna"
+  },
+  {
+   "elected": "La Ode Darwin (Nasdem)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "West Muna"
+  },
+  {
+   "elected": "Haliana (PDIP)",
+   "note": "",
+   "province": "Southeast Sulawesi",
+   "region": "Wakatobi"
+  },
+  {
+   "elected": "Rum Pagau (Nasdem)",
+   "note": "",
+   "province": "Gorontalo",
+   "region": "Boalemo"
+  },
+  {
+   "elected": "Ismet Mile (Golkar)",
+   "note": "",
+   "province": "Gorontalo",
+   "region": "Bone Bolango"
+  },
+  {
+   "elected": "Sofyan Puhi (Nasdem)",
+   "note": "",
+   "province": "Gorontalo",
+   "region": "Gorontalo"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Gorontalo",
+   "region": "North Gorontalo"
+  },
+  {
+   "elected": "Saipul A Mbuinga (Gerindra)",
+   "note": "",
+   "province": "Gorontalo",
+   "region": "Pohuwato"
+  },
+  {
+   "elected": "Yusra Alhabsyi (PKB)",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "Bolaang Mongondow"
+  },
+  {
+   "elected": "Iskandar Kamaru (PDIP)",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "South Bolaang Mongondow"
+  },
+  {
+   "elected": "Oskar Manoppo (Demokrat)",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "East Bolaang Mongondow"
+  },
+  {
+   "elected": "Sirajudin Lasena",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "North Bolaang Mongondow"
+  },
+  {
+   "elected": "Michael Thungari (Nasdem)",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "Sangihe Islands"
+  },
+  {
+   "elected": "Chyntia Ingrid Kalangit (Golkar)",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "Sitaro Islands"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "Talaud Islands"
+  },
+  {
+   "elected": "Robby Dondokambey (PDIP)",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "Minahasa"
+  },
+  {
+   "elected": "Franky Donny Wongkar (PDIP)",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "South Minahasa"
+  },
+  {
+   "elected": "Ronald Kandoli (PDIP)",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "Southeast Minahasa"
+  },
+  {
+   "elected": "Joune James Esau Ganda (PDIP)",
+   "note": "",
+   "province": "North Sulawesi",
+   "region": "North Minahasa"
+  },
+  {
+   "elected": "James Uang (Demokrat)",
+   "note": "",
+   "province": "North Maluku",
+   "region": "West Halmahera"
+  },
+  {
+   "elected": "Hasan Ali (PKS)",
+   "note": "",
+   "province": "North Maluku",
+   "region": "South Halmahera"
+  },
+  {
+   "elected": "Ikram Malan (Golkar)",
+   "note": "",
+   "province": "North Maluku",
+   "region": "Central Halmahera"
+  },
+  {
+   "elected": "Ubaid Yakub (Gerindra)",
+   "note": "",
+   "province": "North Maluku",
+   "region": "East Halmahera"
+  },
+  {
+   "elected": "Piet Hein Babua (Golkar)",
+   "note": "",
+   "province": "North Maluku",
+   "region": "North Halmahera"
+  },
+  {
+   "elected": "Fifian Adeningsi Mus (PDIP)",
+   "note": "",
+   "province": "North Maluku",
+   "region": "Sula Islands"
+  },
+  {
+   "elected": "Rusli Sibua",
+   "note": "",
+   "province": "North Maluku",
+   "region": "Morotai Island"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "province": "North Maluku",
+   "region": "Taliabu Island"
+  },
+  {
+   "elected": "Partial 2025 repeat ordered by MK",
+   "note": "",
+   "province": "Maluku",
+   "region": "Buru"
+  },
+  {
+   "elected": "Hamidi (PAN)",
+   "note": "",
+   "province": "Maluku",
+   "region": "South Buru"
+  },
+  {
+   "elected": "Timotius Kaidel",
+   "note": "",
+   "province": "Maluku",
+   "region": "Aru Islands"
+  },
+  {
+   "elected": "Ricky Jauwerissa (PSI)",
+   "note": "",
+   "province": "Maluku",
+   "region": "Tanimbar Islands"
+  },
+  {
+   "elected": "Zulkarnain Awat Amir (Golkar)",
+   "note": "",
+   "province": "Maluku",
+   "region": "Central Maluku"
+  },
+  {
+   "elected": "Asri Arman (Demokrat)",
+   "note": "",
+   "province": "Maluku",
+   "region": "West Seram"
+  },
+  {
+   "elected": "Fachri Husni (PKS)",
+   "note": "",
+   "province": "Maluku",
+   "region": "East Seram"
+  },
+  {
+   "elected": "Benyamin Thomas Noach (PDI-P)",
+   "note": "",
+   "province": "Maluku",
+   "region": "South West Maluku"
+  },
+  {
+   "elected": "Muhammad Thaher Hanubun (Nasdem)",
+   "note": "",
+   "province": "Maluku",
+   "region": "South East Maluku"
+  },
+  {
+   "elected": "Yunus Wonda (Demokrat)",
+   "note": "",
+   "province": "Papua",
+   "region": "Jayapura"
+  },
+  {
+   "elected": "Benyamin Arisoy (Demokrat)",
+   "note": "",
+   "province": "Papua",
+   "region": "Yapen Islands"
+  },
+  {
+   "elected": "Markus Mansnembra",
+   "note": "",
+   "province": "Papua",
+   "region": "Biak Numfor"
+  },
+  {
+   "elected": "Dominggus Catue",
+   "note": "",
+   "province": "Papua",
+   "region": "Sarmi"
+  },
+  {
+   "elected": "Piter Gusbager (Golkar)",
+   "note": "",
+   "province": "Papua",
+   "region": "Keerom"
+  },
+  {
+   "elected": "Fransiscus Xaverius Mote (PDI-P)",
+   "note": "",
+   "province": "Papua",
+   "region": "Waropen"
+  },
+  {
+   "elected": "Heronimus Mansoben",
+   "note": "",
+   "province": "Papua",
+   "region": "Supiori"
+  },
+  {
+   "elected": "Robby Wilson Rumansara (Golkar)",
+   "note": "",
+   "province": "Papua",
+   "region": "Mamberamo Raya"
+  },
+  {
+   "elected": "Samaun Dahlan",
+   "note": "",
+   "province": "West Papua",
+   "region": "Fakfak"
+  },
+  {
+   "elected": "Hasan Achmad",
+   "note": "",
+   "province": "West Papua",
+   "region": "Kaimana"
+  },
+  {
+   "elected": "Elysa Auri",
+   "note": "",
+   "province": "West Papua",
+   "region": "Teluk Wondama"
+  },
+  {
+   "elected": "Yohanis Manibuy",
+   "note": "",
+   "province": "West Papua",
+   "region": "Teluk Bintuni"
+  },
+  {
+   "elected": "Hermus Indou (PDI-P)",
+   "note": "",
+   "province": "West Papua",
+   "region": "Manokwari"
+  },
+  {
+   "elected": "Bernard Mandacan",
+   "note": "",
+   "province": "West Papua",
+   "region": "South Manokwari"
+  },
+  {
+   "elected": "Dominggus Saiba",
+   "note": "",
+   "province": "West Papua",
+   "region": "Arfak Mountains"
+  },
+  {
+   "elected": "Johny Kamuru (Golkar)",
+   "note": "",
+   "province": "Southwest Papua",
+   "region": "Sorong"
+  },
+  {
+   "elected": "Petronela Krenak (PDI-P)",
+   "note": "",
+   "province": "Southwest Papua",
+   "region": "South Sorong"
+  },
+  {
+   "elected": "Orideko Iriano Burdam",
+   "note": "",
+   "province": "Southwest Papua",
+   "region": "Raja Ampat"
+  },
+  {
+   "elected": "Yeskiel Yesnath (Demokrat)",
+   "note": "",
+   "province": "Southwest Papua",
+   "region": "Tambrauw"
+  },
+  {
+   "elected": "Karel Murafer (Demokrat)",
+   "note": "",
+   "province": "Southwest Papua",
+   "region": "Maybrat"
+  },
+  {
+   "elected": "Mesak Magai (PDI-P)",
+   "note": "",
+   "province": "Central Papua",
+   "region": "Nabire"
+  },
+  {
+   "elected": "Miren Kogoya",
+   "note": "",
+   "province": "Central Papua",
+   "region": "Puncak Jaya"
+  },
+  {
+   "elected": "Yampit Nawipa",
+   "note": "",
+   "province": "Central Papua",
+   "region": "Paniai"
+  },
+  {
+   "elected": "Johannes Rettob (PDI-P)",
+   "note": "",
+   "province": "Central Papua",
+   "region": "Mimika"
+  },
+  {
+   "elected": "Elvis Tabuni",
+   "note": "",
+   "province": "Central Papua",
+   "region": "Puncak"
+  },
+  {
+   "elected": "Yudas Tebai",
+   "note": "",
+   "province": "Central Papua",
+   "region": "Dogiyai"
+  },
+  {
+   "elected": "Aner Maisini",
+   "note": "",
+   "province": "Central Papua",
+   "region": "Intan Jaya"
+  },
+  {
+   "elected": "Melkianus Mote",
+   "note": "",
+   "province": "Central Papua",
+   "region": "Deiyai"
+  },
+  {
+   "elected": "Atenius Murip",
+   "note": "",
+   "province": "Highland Papua",
+   "region": "Jayawijaya"
+  },
+  {
+   "elected": "Spei Yan Bidana",
+   "note": "",
+   "province": "Highland Papua",
+   "region": "Bintang Mountains"
+  },
+  {
+   "elected": "Didimus Yahuli",
+   "note": "",
+   "province": "Highland Papua",
+   "region": "Yahukimo"
+  },
+  {
+   "elected": "Willem Wandik (Demokrat)",
+   "note": "",
+   "province": "Highland Papua",
+   "region": "Tolikara"
+  },
+  {
+   "elected": "Yonas Kelenak",
+   "note": "",
+   "province": "Highland Papua",
+   "region": "Central Mamberamo"
+  },
+  {
+   "elected": "Nahor Nekwek (Gerindra)",
+   "note": "",
+   "province": "Highland Papua",
+   "region": "Yalimo"
+  },
+  {
+   "elected": "Aletinus Yigibalom",
+   "note": "",
+   "province": "Highland Papua",
+   "region": "Lanny Jaya"
+  },
+  {
+   "elected": "Dinard Kelnea",
+   "note": "",
+   "province": "Highland Papua",
+   "region": "Nduga"
+  },
+  {
+   "elected": "Yoseph Gebze",
+   "note": "",
+   "province": "South Papua",
+   "region": "Merauke"
+  },
+  {
+   "elected": "Total 2025 repeat ordered by MK",
+   "note": "",
+   "province": "South Papua",
+   "region": "Boven Digoel"
+  },
+  {
+   "elected": "Kristosimus Yohanes Agawemu (PKB)",
+   "note": "",
+   "province": "South Papua",
+   "region": "Mappi"
+  },
+  {
+   "elected": "Thomas Eppe Safanpo (PDI-P)",
+   "note": "",
+   "province": "South Papua",
+   "region": "Asmat"
+  }
+ ],
+ "source": {
+  "title": "2024 Indonesian local elections",
+  "url": "https://en.wikipedia.org/w/index.php?title=2024_Indonesian_local_elections&oldid=1392792759"
+ }
+}

@@ -1,0 +1,4949 @@
+[
+ {
+  "appointed": null,
+  "body": "DPR",
+  "cast": null,
+  "date": "29 September 1955",
+  "elected": 257,
+  "findings": [],
+  "id": "leg1955",
+  "invalid": null,
+  "kind": "legislative",
+  "registered": 43104464,
+  "rows": [
+   {
+    "name": "Indonesian National Party",
+    "seats": 57,
+    "share": 0.22322578418659594,
+    "votes": 8434653
+   },
+   {
+    "name": "Masyumi Party",
+    "seats": 57,
+    "share": 0.2091788660981616,
+    "votes": 7903886
+   },
+   {
+    "name": "Nahdlatul Ulama",
+    "seats": 45,
+    "share": 0.18407002681122095,
+    "votes": 6955141
+   },
+   {
+    "name": "Communist Party of Indonesia",
+    "seats": 39,
+    "share": 0.16347400082767638,
+    "votes": 6176914
+   },
+   {
+    "name": "Indonesian Islamic Union Party",
+    "seats": 8,
+    "share": 0.028877897724191623,
+    "votes": 1091160
+   },
+   {
+    "name": "Indonesian Christian Party",
+    "seats": 8,
+    "share": 0.026553316410173174,
+    "votes": 1003325
+   },
+   {
+    "name": "Catholic Party",
+    "seats": 6,
+    "share": 0.020397880138516306,
+    "votes": 770740
+   },
+   {
+    "name": "Socialist Party of Indonesia",
+    "seats": 5,
+    "share": 0.019933440251458642,
+    "votes": 753191
+   },
+   {
+    "name": "League of Supporters of Indonesian Independence",
+    "seats": 4,
+    "share": 0.014325836087733485,
+    "votes": 541306
+   },
+   {
+    "name": "Islamic Education Movement",
+    "seats": 4,
+    "share": 0.012783119699542407,
+    "votes": 483014
+   },
+   {
+    "name": "National People's Party",
+    "seats": 2,
+    "share": 0.006407915417051484,
+    "votes": 242125
+   },
+   {
+    "name": "Labour Party",
+    "seats": 2,
+    "share": 0.005932651214431306,
+    "votes": 224167
+   },
+   {
+    "name": "Movement to Defend the Pancasila",
+    "seats": 2,
+    "share": 0.0058219732494375655,
+    "votes": 219985
+   },
+   {
+    "name": "Indonesia People's Party",
+    "seats": 2,
+    "share": 0.005458763208410763,
+    "votes": 206261
+   },
+   {
+    "name": "Police Employee's Association of the Republic of Indonesia",
+    "seats": 2,
+    "share": 0.005304152813505591,
+    "votes": 200419
+   },
+   {
+    "name": "Murba Party",
+    "seats": 2,
+    "share": 0.0052821601332306515,
+    "votes": 199588
+   },
+   {
+    "name": "Consultative Council for Indonesian Citizenship",
+    "seats": 1,
+    "share": 0.004734301559979716,
+    "votes": 178887
+   },
+   {
+    "name": "Great Indonesia Unity Party–Wongsonegoro",
+    "seats": 1,
+    "share": 0.0047235566403748715,
+    "votes": 178481
+   },
+   {
+    "name": "Indonesian Movement",
+    "seats": 1,
+    "share": 0.004096619693283359,
+    "votes": 154792
+   },
+   {
+    "name": "Indonesian Marhaen People's Union",
+    "seats": 1,
+    "share": 0.003950928110956592,
+    "votes": 149287
+   },
+   {
+    "name": "Dayak Unity Party",
+    "seats": 1,
+    "share": 0.0038653657339061944,
+    "votes": 146054
+   },
+   {
+    "name": "Great Indonesia Unity Party–Hazairin",
+    "seats": 1,
+    "share": 0.0030340900570880753,
+    "votes": 114644
+   },
+   {
+    "name": "Islamic Tharikah Unity Party",
+    "seats": 1,
+    "share": 0.002253019090837418,
+    "votes": 85131
+   },
+   {
+    "name": "Islamic Victory Force",
+    "seats": 1,
+    "share": 0.002155706112051674,
+    "votes": 81454
+   },
+   {
+    "name": "Village People's Union",
+    "seats": 1,
+    "share": 0.0020621512085957027,
+    "votes": 77919
+   },
+   {
+    "name": "Party of the People of Free Indonesia",
+    "seats": 1,
+    "share": 0.0019193443460643251,
+    "votes": 72523
+   },
+   {
+    "name": "Acoma Party",
+    "seats": 1,
+    "share": 0.0017073836044012778,
+    "votes": 64514
+   },
+   {
+    "name": "R. Soejono Prawirosoedarso & Associates",
+    "seats": 1,
+    "share": 0.001410733841222217,
+    "votes": 53305
+   },
+   {
+    "name": "Other parties and independents",
+    "seats": 0,
+    "share": 0.02705901572990067,
+    "votes": 1022433
+   }
+  ],
+  "source": {
+   "title": "1955 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1955_Indonesian_legislative_election&oldid=1360593689"
+  },
+  "turnout": null,
+  "valid": 37785299,
+  "year": 1955
+ },
+ {
+  "appointed": null,
+  "body": "Konstituante",
+  "cast": null,
+  "date": "15 December 1955",
+  "elected": 514,
+  "findings": [],
+  "id": "kon1955",
+  "invalid": null,
+  "kind": "legislative",
+  "registered": null,
+  "rows": [
+   {
+    "name": "Indonesian National Party",
+    "seats": 119,
+    "share": 0.23971754710092116,
+    "votes": 9070218
+   },
+   {
+    "name": "Masyumi Party",
+    "seats": 112,
+    "share": 0.2058724894518225,
+    "votes": 7789619
+   },
+   {
+    "name": "Nahdlatul Ulama",
+    "seats": 91,
+    "share": 0.18472166409137275,
+    "votes": 6989333
+   },
+   {
+    "name": "Communist Party of Indonesia",
+    "seats": 80,
+    "share": 0.1647195788367001,
+    "votes": 6232512
+   },
+   {
+    "name": "Indonesian Islamic Union Party",
+    "seats": 16,
+    "share": 0.028012766832980485,
+    "votes": 1059922
+   },
+   {
+    "name": "Indonesian Christian Party",
+    "seats": 16,
+    "share": 0.026133341861117546,
+    "votes": 988810
+   },
+   {
+    "name": "Catholic Party",
+    "seats": 10,
+    "share": 0.019784573899086624,
+    "votes": 748591
+   },
+   {
+    "name": "Socialist Party of Indonesia",
+    "seats": 10,
+    "share": 0.018392844801419134,
+    "votes": 695932
+   },
+   {
+    "name": "League of Supporters of Indonesian Independence",
+    "seats": 8,
+    "share": 0.014398643870877543,
+    "votes": 544803
+   },
+   {
+    "name": "Islamic Education Movement",
+    "seats": 7,
+    "share": 0.012299011776931665,
+    "votes": 465359
+   },
+   {
+    "name": "Labour Party",
+    "seats": 5,
+    "share": 0.008775697823604633,
+    "votes": 332047
+   },
+   {
+    "name": "Murba Party",
+    "seats": 4,
+    "share": 0.0065711422689447305,
+    "votes": 248633
+   },
+   {
+    "name": "National People's Party",
+    "seats": 3,
+    "share": 0.005831630089035617,
+    "votes": 220652
+   },
+   {
+    "name": "Police Employee's Association of the Republic of Indonesia",
+    "seats": 3,
+    "share": 0.0047399503741102815,
+    "votes": 179346
+   },
+   {
+    "name": "Dayak Unity Party",
+    "seats": 3,
+    "share": 0.004472382334747862,
+    "votes": 169222
+   },
+   {
+    "name": "Permai",
+    "seats": 2,
+    "share": 0.004344571287893194,
+    "votes": 164386
+   },
+   {
+    "name": "Great Indonesia Unity Party–Wongsonegoro",
+    "seats": 2,
+    "share": 0.004292611710118943,
+    "votes": 162420
+   },
+   {
+    "name": "Consultative Council for Indonesian Citizenship",
+    "seats": 2,
+    "share": 0.0042407049905112985,
+    "votes": 160456
+   },
+   {
+    "name": "Indonesian Movement",
+    "seats": 2,
+    "share": 0.004175160863919161,
+    "votes": 157976
+   },
+   {
+    "name": "Movement to Defend the Pancasila",
+    "seats": 2,
+    "share": 0.004040795404405279,
+    "votes": 152892
+   },
+   {
+    "name": "Party of the People of Free Indonesia",
+    "seats": 2,
+    "share": 0.0038033300909252965,
+    "votes": 143907
+   },
+   {
+    "name": "Indonesia People's Party",
+    "seats": 2,
+    "share": 0.0035417878825560255,
+    "votes": 134011
+   },
+   {
+    "name": "Great Indonesia Unity Party–Hazairin",
+    "seats": 2,
+    "share": 0.002682789817032778,
+    "votes": 101509
+   },
+   {
+    "name": "Islamic Victory Force",
+    "seats": 1,
+    "share": 0.0022428248672830544,
+    "votes": 84862
+   },
+   {
+    "name": "Islamic Tharikah Unity Party",
+    "seats": 1,
+    "share": 0.001979881917498709,
+    "votes": 74913
+   },
+   {
+    "name": "Acoma Party",
+    "seats": 1,
+    "share": 0.0014759057279884389,
+    "votes": 55844
+   },
+   {
+    "name": "Gerekan Banteng RI",
+    "seats": 1,
+    "share": 0.001053833267635037,
+    "votes": 39874
+   },
+   {
+    "name": "Village People's Party",
+    "seats": 1,
+    "share": 0.0010380815339862814,
+    "votes": 39278
+   },
+   {
+    "name": "R. Soedjono Prawirosoedarso & Associates",
+    "seats": 1,
+    "share": 0.0010137139191806561,
+    "votes": 38356
+   },
+   {
+    "name": "Gerakan Pilihan Sunda",
+    "seats": 1,
+    "share": 0.000925942933530459,
+    "votes": 35035
+   },
+   {
+    "name": "Great Indonesia Unity Party–Nusa Tenggara",
+    "seats": 1,
+    "share": 0.0008939108845668821,
+    "votes": 33823
+   },
+   {
+    "name": "Raja Keprabon and Associates",
+    "seats": 1,
+    "share": 0.0008896029439884473,
+    "votes": 33660
+   },
+   {
+    "name": "L.M. Idrus Effendi",
+    "seats": 1,
+    "share": 0.000845413516705361,
+    "votes": 31988
+   },
+   {
+    "name": "Partai Tani Indonesia",
+    "seats": 1,
+    "share": 0.0007944582440966348,
+    "votes": 30060
+   },
+   {
+    "name": "Other parties",
+    "seats": 0,
+    "share": 0.011281412782505426,
+    "votes": 426856
+   }
+  ],
+  "source": {
+   "title": "1955 Indonesian Constitutional Assembly election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1955_Indonesian_Constitutional_Assembly_election&oldid=1377991036"
+  },
+  "turnout": null,
+  "valid": 37837105,
+  "year": 1955
+ },
+ {
+  "appointed": 100,
+  "body": "DPR",
+  "cast": null,
+  "context": "new-order",
+  "date": "3 July 1971",
+  "elected": 360,
+  "findings": [],
+  "id": "leg1971",
+  "invalid": null,
+  "kind": "legislative",
+  "registered": 58179245,
+  "rows": [
+   {
+    "appointed": 100,
+    "name": "Golkar",
+    "seats": 236,
+    "share": 0.6279521265903868,
+    "votes": 34348673
+   },
+   {
+    "appointed": 0,
+    "name": "Nahdlatul Ulama",
+    "seats": 58,
+    "share": 0.18672288264964135,
+    "votes": 10213650
+   },
+   {
+    "appointed": 0,
+    "name": "Indonesian National Party",
+    "seats": 20,
+    "share": 0.06934735008316072,
+    "votes": 3793266
+   },
+   {
+    "appointed": 0,
+    "name": "Parmusi",
+    "seats": 24,
+    "share": 0.05357901841495506,
+    "votes": 2930746
+   },
+   {
+    "appointed": 0,
+    "name": "Indonesian Islamic Union Party",
+    "seats": 10,
+    "share": 0.02391679603559147,
+    "votes": 1308237
+   },
+   {
+    "appointed": 0,
+    "name": "Indonesian Christian Party",
+    "seats": 7,
+    "share": 0.013407049046820512,
+    "votes": 733359
+   },
+   {
+    "appointed": 0,
+    "name": "Catholic Party",
+    "seats": 3,
+    "share": 0.01103739340694996,
+    "votes": 603740
+   },
+   {
+    "appointed": 0,
+    "name": "Islamic Education Movement",
+    "seats": 2,
+    "share": 0.006970976649900093,
+    "votes": 381309
+   },
+   {
+    "appointed": 0,
+    "name": "League of Supporters of Indonesian Independence",
+    "seats": 0,
+    "share": 0.006186582040434769,
+    "votes": 338403
+   },
+   {
+    "appointed": 0,
+    "name": "Murba Party",
+    "seats": 0,
+    "share": 0.0008798250821593298,
+    "votes": 48126
+   }
+  ],
+  "source": {
+   "title": "1971 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1971_Indonesian_legislative_election&oldid=1387107241"
+  },
+  "turnout": null,
+  "valid": 54699509,
+  "year": 1971
+ },
+ {
+  "appointed": 100,
+  "body": "DPR",
+  "cast": null,
+  "context": "new-order",
+  "date": "2 May 1977",
+  "elected": 360,
+  "findings": [],
+  "id": "leg1977",
+  "invalid": null,
+  "kind": "legislative",
+  "registered": 70378750,
+  "rows": [
+   {
+    "appointed": 100,
+    "name": "Golkar",
+    "seats": 232,
+    "share": 0.6211113212554374,
+    "votes": 39750096
+   },
+   {
+    "appointed": 0,
+    "name": "United Development Party",
+    "seats": 99,
+    "share": 0.29287462500592204,
+    "votes": 18743491
+   },
+   {
+    "appointed": 0,
+    "name": "Indonesian Democratic Party",
+    "seats": 29,
+    "share": 0.08601405373864049,
+    "votes": 5504757
+   }
+  ],
+  "source": {
+   "title": "1977 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1977_Indonesian_legislative_election&oldid=1392649726"
+  },
+  "turnout": null,
+  "valid": 63998344,
+  "year": 1977
+ },
+ {
+  "appointed": 100,
+  "body": "DPR",
+  "cast": null,
+  "context": "new-order",
+  "date": "4 May 1982",
+  "elected": 360,
+  "findings": [],
+  "id": "leg1982",
+  "invalid": null,
+  "kind": "legislative",
+  "registered": 81629250,
+  "rows": [
+   {
+    "name": "Golkar",
+    "seats": 242,
+    "share": 0.6433794841450078,
+    "votes": 48334724
+   },
+   {
+    "name": "United Development Party",
+    "seats": 94,
+    "share": 0.2778238557343682,
+    "votes": 20871880
+   },
+   {
+    "name": "Indonesian Democratic Party",
+    "seats": 24,
+    "share": 0.07879666012062406,
+    "votes": 5919702
+   }
+  ],
+  "source": {
+   "title": "1982 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1982_Indonesian_legislative_election&oldid=1387107383"
+  },
+  "turnout": null,
+  "valid": 75126306,
+  "year": 1982
+ },
+ {
+  "appointed": 100,
+  "body": "DPR",
+  "cast": null,
+  "context": "new-order",
+  "date": "23 April 1987",
+  "elected": 400,
+  "findings": [],
+  "id": "leg1987",
+  "invalid": null,
+  "kind": "legislative",
+  "registered": 93965953,
+  "rows": [
+   {
+    "name": "Golkar",
+    "seats": 299,
+    "share": 0.731149581128717,
+    "votes": 62783680
+   },
+   {
+    "name": "United Development Party",
+    "seats": 61,
+    "share": 0.15956046767353035,
+    "votes": 13701428
+   },
+   {
+    "name": "Indonesian Democratic Party",
+    "seats": 40,
+    "share": 0.10928995119775266,
+    "votes": 9384708
+   }
+  ],
+  "source": {
+   "title": "1987 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1987_Indonesian_legislative_election&oldid=1387107337"
+  },
+  "turnout": null,
+  "valid": 85869816,
+  "year": 1987
+ },
+ {
+  "appointed": 100,
+  "body": "DPR",
+  "cast": null,
+  "context": "new-order",
+  "date": "9 June 1992",
+  "elected": 400,
+  "findings": [],
+  "id": "leg1992",
+  "invalid": null,
+  "kind": "legislative",
+  "registered": 105565697,
+  "rows": [
+   {
+    "name": "Golkar",
+    "seats": 282,
+    "share": 0.681047636447475,
+    "votes": 66599331
+   },
+   {
+    "name": "United Development Party",
+    "seats": 62,
+    "share": 0.17000435854413623,
+    "votes": 16624647
+   },
+   {
+    "name": "Indonesian Democratic Party",
+    "seats": 56,
+    "share": 0.14894800500838873,
+    "votes": 14565556
+   }
+  ],
+  "source": {
+   "title": "1992 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1992_Indonesian_legislative_election&oldid=1388269474"
+  },
+  "turnout": null,
+  "valid": 97789534,
+  "year": 1992
+ },
+ {
+  "appointed": 75,
+  "body": "DPR",
+  "cast": null,
+  "context": "new-order",
+  "date": "29 May 1997",
+  "elected": 425,
+  "findings": [],
+  "id": "leg1997",
+  "invalid": null,
+  "kind": "legislative",
+  "registered": 124740987,
+  "rows": [
+   {
+    "name": "Golkar",
+    "seats": 325,
+    "share": 0.7450840136520415,
+    "votes": 84187907
+   },
+   {
+    "name": "United Development Party",
+    "seats": 89,
+    "share": 0.22426557971437766,
+    "votes": 25340028
+   },
+   {
+    "name": "Indonesian Democratic Party",
+    "seats": 11,
+    "share": 0.030650406633580894,
+    "votes": 3463225
+   }
+  ],
+  "source": {
+   "title": "1997 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1997_Indonesian_legislative_election&oldid=1387107507"
+  },
+  "turnout": null,
+  "valid": 112991160,
+  "year": 1997
+ },
+ {
+  "appointed": 38,
+  "body": "DPR",
+  "cast": null,
+  "date": "7 June 1999",
+  "elected": 462,
+  "findings": [],
+  "id": "leg1999",
+  "invalid": null,
+  "kind": "legislative",
+  "registered": null,
+  "rows": [
+   {
+    "name": "Indonesian Democratic Party of Struggle",
+    "seats": 153,
+    "share": 0.3373683663198331,
+    "votes": 35689073
+   },
+   {
+    "name": "Golkar",
+    "seats": 120,
+    "share": 0.22443046009364073,
+    "votes": 23741749
+   },
+   {
+    "name": "National Awakening Party",
+    "seats": 51,
+    "share": 0.12607432613833988,
+    "votes": 13336982
+   },
+   {
+    "name": "United Development Party",
+    "seats": 58,
+    "share": 0.1071014520441287,
+    "votes": 11329905
+   },
+   {
+    "name": "National Mandate Party",
+    "seats": 34,
+    "share": 0.07117112808768962,
+    "votes": 7528956
+   },
+   {
+    "name": "Crescent Star Party",
+    "seats": 13,
+    "share": 0.01937586441073133,
+    "votes": 2049708
+   },
+   {
+    "name": "Justice Party",
+    "seats": 7,
+    "share": 0.01357983120386038,
+    "votes": 1436565
+   },
+   {
+    "name": "Indonesian Justice and Unity Party",
+    "seats": 4,
+    "share": 0.010073916597102918,
+    "votes": 1065686
+   },
+   {
+    "name": "Nahdlatul Ummat Party",
+    "seats": 5,
+    "share": 0.006420270699346489,
+    "votes": 679179
+   },
+   {
+    "name": "Indonesian Democratic Party",
+    "seats": 2,
+    "share": 0.006192198466307581,
+    "votes": 655052
+   },
+   {
+    "name": "United Party [id]",
+    "seats": 1,
+    "share": 0.005208860878972255,
+    "votes": 551028
+   },
+   {
+    "name": "Love the Nation Democratic Party [id]",
+    "seats": 5,
+    "share": 0.0052071404352199,
+    "votes": 550846
+   },
+   {
+    "name": "Indonesian Masyumi Islamic Political Party",
+    "seats": 1,
+    "share": 0.004317349613671992,
+    "votes": 456718
+   },
+   {
+    "name": "People's Sovereignty Party",
+    "seats": 1,
+    "share": 0.004044498578133589,
+    "votes": 427854
+   },
+   {
+    "name": "Indonesian National Party – Supeni",
+    "seats": 0,
+    "share": 0.0035650714034730713,
+    "votes": 377137
+   },
+   {
+    "name": "Indonesian Islamic Union Party",
+    "seats": 1,
+    "share": 0.00355356711750265,
+    "votes": 375920
+   },
+   {
+    "name": "Indonesian National Christian Party",
+    "seats": 0,
+    "share": 0.003494949141083109,
+    "votes": 369719
+   },
+   {
+    "name": "Indonesian National Party – Marhaenist Front",
+    "seats": 1,
+    "share": 0.0034520042181877732,
+    "votes": 365176
+   },
+   {
+    "name": "Indonesian Unity in Diversity Party [id]",
+    "seats": 1,
+    "share": 0.003443638324117253,
+    "votes": 364291
+   },
+   {
+    "name": "Indonesian National Party – Marhaen Masses",
+    "seats": 1,
+    "share": 0.0032680868904634394,
+    "votes": 345720
+   },
+   {
+    "name": "League of Supporters of Indonesian Independence",
+    "seats": 1,
+    "share": 0.003105911434334807,
+    "votes": 328564
+   },
+   {
+    "name": "Community Awakening Party [id]",
+    "seats": 1,
+    "share": 0.002836501286301115,
+    "votes": 300064
+   },
+   {
+    "name": "Indonesian Muslim Awakening Party [id]",
+    "seats": 0,
+    "share": 0.00273653594189914,
+    "votes": 289489
+   },
+   {
+    "name": "Islamic Community Party [id]",
+    "seats": 0,
+    "share": 0.002545774651115985,
+    "votes": 269309
+   },
+   {
+    "name": "Catholic Democratic Party",
+    "seats": 1,
+    "share": 0.0020482260991298326,
+    "votes": 216675
+   },
+   {
+    "name": "Aceh Orphans' Foundation Party [id]",
+    "seats": 0,
+    "share": 0.0020227408444246104,
+    "votes": 213979
+   },
+   {
+    "name": "Republican Party",
+    "seats": 0,
+    "share": 0.001967705550324535,
+    "votes": 208157
+   },
+   {
+    "name": "Familial Consultative Party of Mutual Assistance [id]",
+    "seats": 0,
+    "share": 0.0019303378901428792,
+    "votes": 204204
+   },
+   {
+    "name": "New Indonesia Party [id]",
+    "seats": 0,
+    "share": 0.0018217041560655743,
+    "votes": 192712
+   },
+   {
+    "name": "Indonesian National Solidarity Party [id]",
+    "seats": 0,
+    "share": 0.0017031164259924982,
+    "votes": 180167
+   },
+   {
+    "name": "Love and Peace Party [id]",
+    "seats": 0,
+    "share": 0.001588924335176814,
+    "votes": 168087
+   },
+   {
+    "name": "Indonesian Islamic Union Party – 1905 [id]",
+    "seats": 0,
+    "share": 0.001444605572719608,
+    "votes": 152820
+   },
+   {
+    "name": "New Masyumi Party [id]",
+    "seats": 0,
+    "share": 0.0014424219325723873,
+    "votes": 152589
+   },
+   {
+    "name": "National Party of the Indonesian Nation [id]",
+    "seats": 0,
+    "share": 0.0014097807662158842,
+    "votes": 149136
+   },
+   {
+    "name": "Indonesian Democratic Union Party",
+    "seats": 0,
+    "share": 0.0013326821989399968,
+    "votes": 140980
+   },
+   {
+    "name": "National Labor Party",
+    "seats": 0,
+    "share": 0.0010552275584158953,
+    "votes": 111629
+   },
+   {
+    "name": "National Freedom Party [id]",
+    "seats": 0,
+    "share": 0.000986750115877086,
+    "votes": 104385
+   },
+   {
+    "name": "Democratic National Party [id]",
+    "seats": 0,
+    "share": 0.0009167885542771787,
+    "votes": 96984
+   },
+   {
+    "name": "Indonesian Democratic Alliance Party [id]",
+    "seats": 0,
+    "share": 0.0008114255539268794,
+    "votes": 85838
+   },
+   {
+    "name": "People's Democratic Party",
+    "seats": 0,
+    "share": 0.0007442337177085115,
+    "votes": 78730
+   },
+   {
+    "name": "Indonesian Workers' Party [id]",
+    "seats": 0,
+    "share": 0.0006043673124345989,
+    "votes": 63934
+   },
+   {
+    "name": "Democratic Islamic Party [id]",
+    "seats": 0,
+    "share": 0.0005946023761918338,
+    "votes": 62901
+   },
+   {
+    "name": "Great People's Consultative Party",
+    "seats": 0,
+    "share": 0.0005861419522448109,
+    "votes": 62006
+   },
+   {
+    "name": "All-Indonesia Workers' Solidarity Party [id]",
+    "seats": 0,
+    "share": 0.0005776248103718861,
+    "votes": 61105
+   },
+   {
+    "name": "Indonesian People's Party [id]",
+    "seats": 0,
+    "share": 0.0005179291933602101,
+    "votes": 54790
+   },
+   {
+    "name": "Indonesian Muslim Community [id]",
+    "seats": 0,
+    "share": 0.00047112745150355015,
+    "votes": 49839
+   },
+   {
+    "name": "Workers' Solidarity Party [id]",
+    "seats": 0,
+    "share": 0.0004708249558987404,
+    "votes": 49807
+   },
+   {
+    "name": "People's Choice Party [id]",
+    "seats": 0,
+    "share": 0.0003830067006274071,
+    "votes": 40517
+   }
+  ],
+  "source": {
+   "title": "1999 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1999_Indonesian_legislative_election&oldid=1373348831"
+  },
+  "turnout": null,
+  "valid": 105786661,
+  "year": 1999
+ },
+ {
+  "appointed": null,
+  "body": "DPR",
+  "cast": 124420339,
+  "date": "5 April 2004",
+  "elected": 550,
+  "findings": [],
+  "id": "leg2004",
+  "invalid": 10957925,
+  "kind": "legislative",
+  "registered": 148000369,
+  "rows": [
+   {
+    "name": "Golkar",
+    "seats": 128,
+    "share": 0.2157609391247396,
+    "votes": 24480757
+   },
+   {
+    "name": "Indonesian Democratic Party of Struggle",
+    "seats": 109,
+    "share": 0.18531801200704226,
+    "votes": 21026629
+   },
+   {
+    "name": "National Awakening Party",
+    "seats": 52,
+    "share": 0.10566991814575706,
+    "votes": 11989564
+   },
+   {
+    "name": "United Development Party",
+    "seats": 58,
+    "share": 0.08151390115849289,
+    "votes": 9248764
+   },
+   {
+    "name": "Democratic Party",
+    "seats": 55,
+    "share": 0.07452005207645239,
+    "votes": 8455225
+   },
+   {
+    "name": "Prosperous Justice Party",
+    "seats": 45,
+    "share": 0.07337249144020504,
+    "votes": 8325020
+   },
+   {
+    "name": "National Mandate Party",
+    "seats": 53,
+    "share": 0.06436778262094794,
+    "votes": 7303324
+   },
+   {
+    "name": "Crescent Star Party",
+    "seats": 11,
+    "share": 0.02618036136618775,
+    "votes": 2970487
+   },
+   {
+    "name": "Reform Star Party",
+    "seats": 14,
+    "share": 0.02436928585002607,
+    "votes": 2764998
+   },
+   {
+    "name": "Prosperous Peace Party",
+    "seats": 13,
+    "share": 0.0212780066533751,
+    "votes": 2414254
+   },
+   {
+    "name": "Concern for the Nation Functional Party",
+    "seats": 2,
+    "share": 0.021146121569385966,
+    "votes": 2399290
+   },
+   {
+    "name": "Indonesian Justice and Unity Party",
+    "seats": 1,
+    "share": 0.012552526865857094,
+    "votes": 1424240
+   },
+   {
+    "name": "United Democratic Nationhood Party",
+    "seats": 4,
+    "share": 0.01157787811565511,
+    "votes": 1313654
+   },
+   {
+    "name": "Freedom Bull National Party",
+    "seats": 0,
+    "share": 0.010844604452008222,
+    "votes": 1230455
+   },
+   {
+    "name": "Pancasila Patriots' Party",
+    "seats": 0,
+    "share": 0.009458101252807823,
+    "votes": 1073139
+   },
+   {
+    "name": "Indonesian National Party Marhaenism",
+    "seats": 1,
+    "share": 0.008136253825870477,
+    "votes": 923159
+   },
+   {
+    "name": "Indonesian Nahdlatul Community Party",
+    "seats": 0,
+    "share": 0.007893450953722878,
+    "votes": 895610
+   },
+   {
+    "name": "Pioneers' Party",
+    "seats": 3,
+    "share": 0.007746459545625391,
+    "votes": 878932
+   },
+   {
+    "name": "Indonesian Democratic Vanguard Party",
+    "seats": 1,
+    "share": 0.007542682813006253,
+    "votes": 855811
+   },
+   {
+    "name": "Freedom Party",
+    "seats": 0,
+    "share": 0.0074257277832992345,
+    "votes": 842541
+   },
+   {
+    "name": "Indonesian Unity Party",
+    "seats": 0,
+    "share": 0.005986969394111428,
+    "votes": 679296
+   },
+   {
+    "name": "New Indonesia Alliance Party",
+    "seats": 0,
+    "share": 0.00593105660522964,
+    "votes": 672952
+   },
+   {
+    "name": "Regional Unity Party",
+    "seats": 0,
+    "share": 0.005798536949866059,
+    "votes": 657916
+   },
+   {
+    "name": "Social Democrat Labor Party",
+    "seats": 0,
+    "share": 0.005608879430328355,
+    "votes": 636397
+   }
+  ],
+  "source": {
+   "title": "2004 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=2004_Indonesian_legislative_election&oldid=1390694593"
+  },
+  "turnout": 0.840675870206783,
+  "valid": 113462414,
+  "year": 2004
+ },
+ {
+  "appointed": null,
+  "body": "DPR",
+  "cast": 121588366,
+  "date": "9 April 2009",
+  "elected": 560,
+  "findings": [],
+  "id": "leg2009",
+  "invalid": 17540248,
+  "kind": "legislative",
+  "registered": 171265442,
+  "rows": [
+   {
+    "name": "Democratic Party",
+    "seats": 148,
+    "share": 0.20812769530343644,
+    "votes": 21655295
+   },
+   {
+    "name": "Golkar",
+    "seats": 106,
+    "share": 0.14446678410848335,
+    "votes": 15031497
+   },
+   {
+    "name": "Indonesian Democratic Party of Struggle",
+    "seats": 94,
+    "share": 0.14009275977485725,
+    "votes": 14576388
+   },
+   {
+    "name": "Prosperous Justice Party",
+    "seats": 57,
+    "share": 0.07885722642287485,
+    "votes": 8204946
+   },
+   {
+    "name": "National Mandate Party",
+    "seats": 46,
+    "share": 0.06029385365720887,
+    "votes": 6273462
+   },
+   {
+    "name": "United Development Party",
+    "seats": 38,
+    "share": 0.053286230511156385,
+    "votes": 5544332
+   },
+   {
+    "name": "National Awakening Party",
+    "seats": 28,
+    "share": 0.04946078890153496,
+    "votes": 5146302
+   },
+   {
+    "name": "Gerindra Party",
+    "seats": 26,
+    "share": 0.044621614395754856,
+    "votes": 4642795
+   },
+   {
+    "name": "People's Conscience Party",
+    "seats": 17,
+    "share": 0.03772889001221531,
+    "votes": 3925620
+   },
+   {
+    "name": "Crescent Star Party",
+    "seats": 0,
+    "share": 0.01792095845501021,
+    "votes": 1864642
+   },
+   {
+    "name": "Ulema National Awakening Party",
+    "seats": 0,
+    "share": 0.014680794130269612,
+    "votes": 1527509
+   },
+   {
+    "name": "Prosperous Peace Party",
+    "seats": 0,
+    "share": 0.01462815502342868,
+    "votes": 1522032
+   },
+   {
+    "name": "Concern for the Nation Functional Party",
+    "seats": 0,
+    "share": 0.014045184363642214,
+    "votes": 1461375
+   },
+   {
+    "name": "Reform Star Party",
+    "seats": 0,
+    "share": 0.012149667137660289,
+    "votes": 1264150
+   },
+   {
+    "name": "National People's Concern Party",
+    "seats": 0,
+    "share": 0.012118912136402121,
+    "votes": 1260950
+   },
+   {
+    "name": "Indonesian Justice and Unity Party",
+    "seats": 0,
+    "share": 0.008997116122753897,
+    "votes": 936133
+   },
+   {
+    "name": "Democratic Renewal Party",
+    "seats": 0,
+    "share": 0.008620617241726563,
+    "votes": 896959
+   },
+   {
+    "name": "National Front Party",
+    "seats": 0,
+    "share": 0.007311155786594813,
+    "votes": 760712
+   },
+   {
+    "name": "Indonesian Workers and Employers Party",
+    "seats": 0,
+    "share": 0.007169423285484125,
+    "votes": 745965
+   },
+   {
+    "name": "Democratic Nationhood Party",
+    "seats": 0,
+    "share": 0.006452360820212048,
+    "votes": 671356
+   },
+   {
+    "name": "Archipelago Republic Party",
+    "seats": 0,
+    "share": 0.006072325114040026,
+    "votes": 631814
+   },
+   {
+    "name": "Regional Unity Party",
+    "seats": 0,
+    "share": 0.0053177223253571965,
+    "votes": 553299
+   },
+   {
+    "name": "Patriot Party",
+    "seats": 0,
+    "share": 0.005264852556006828,
+    "votes": 547798
+   },
+   {
+    "name": "Indonesian National Populist Fortress Party",
+    "seats": 0,
+    "share": 0.004506145896843612,
+    "votes": 468856
+   },
+   {
+    "name": "Sovereignty Party",
+    "seats": 0,
+    "share": 0.004209879125348524,
+    "votes": 438030
+   },
+   {
+    "name": "Indonesian Youth Party",
+    "seats": 0,
+    "share": 0.003993950183702506,
+    "votes": 415563
+   },
+   {
+    "name": "National Sun Party",
+    "seats": 0,
+    "share": 0.003991364841409241,
+    "votes": 415294
+   },
+   {
+    "name": "Functional Party of Struggle",
+    "seats": 0,
+    "share": 0.0033789270460422936,
+    "votes": 351571
+   },
+   {
+    "name": "Pioneers' Party",
+    "seats": 0,
+    "share": 0.003316657779432397,
+    "votes": 345092
+   },
+   {
+    "name": "Indonesian Democratic Party of Devotion",
+    "seats": 0,
+    "share": 0.003130964848398315,
+    "votes": 325771
+   },
+   {
+    "name": "Prosperous Indonesia Party",
+    "seats": 0,
+    "share": 0.0030852936715299356,
+    "votes": 321019
+   },
+   {
+    "name": "Indonesian National Party Marhaenism",
+    "seats": 0,
+    "share": 0.0030508288482450014,
+    "votes": 317433
+   },
+   {
+    "name": "Labour Party",
+    "seats": 0,
+    "share": 0.00255044497777461,
+    "votes": 265369
+   },
+   {
+    "name": "New Indonesia Party of Struggle",
+    "seats": 0,
+    "share": 0.001910683285977359,
+    "votes": 198803
+   },
+   {
+    "name": "Indonesian Nahdlatul Community Party",
+    "seats": 0,
+    "share": 0.00141118362179314,
+    "votes": 146831
+   },
+   {
+    "name": "Indonesian Unity Party",
+    "seats": 0,
+    "share": 0.0013605051462824151,
+    "votes": 141558
+   },
+   {
+    "name": "Indonesian Democratic Vanguard Party",
+    "seats": 0,
+    "share": 0.0013454159737901266,
+    "votes": 139988
+   },
+   {
+    "name": "Freedom Party",
+    "seats": 0,
+    "share": 0.0010726671673196434,
+    "votes": 111609
+   }
+  ],
+  "source": {
+   "title": "2009 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=2009_Indonesian_legislative_election&oldid=1390744125"
+  },
+  "turnout": 0.7099410399442989,
+  "valid": 104048118,
+  "year": 2009
+ },
+ {
+  "appointed": null,
+  "body": "DPR",
+  "cast": 140016815,
+  "date": "9 April 2014",
+  "elected": 560,
+  "findings": [],
+  "id": "leg2014",
+  "invalid": 15033341,
+  "kind": "legislative",
+  "registered": 187866698,
+  "rows": [
+   {
+    "name": "Indonesian Democratic Party of Struggle",
+    "seats": 109,
+    "share": 0.18947491409944325,
+    "votes": 23681233
+   },
+   {
+    "name": "Golkar",
+    "seats": 91,
+    "share": 0.14747722566905125,
+    "votes": 18432216
+   },
+   {
+    "name": "Gerindra Party",
+    "seats": 73,
+    "share": 0.11809633328003029,
+    "votes": 14760090
+   },
+   {
+    "name": "Democratic Party",
+    "seats": 61,
+    "share": 0.10184506473231814,
+    "votes": 12728950
+   },
+   {
+    "name": "National Awakening Party",
+    "seats": 47,
+    "share": 0.09040408814368531,
+    "votes": 11299017
+   },
+   {
+    "name": "National Mandate Party",
+    "seats": 49,
+    "share": 0.07586118945613561,
+    "votes": 9481395
+   },
+   {
+    "name": "Prosperous Justice Party",
+    "seats": 40,
+    "share": 0.06785023434378212,
+    "votes": 8480158
+   },
+   {
+    "name": "NasDem Party",
+    "seats": 35,
+    "share": 0.06723204061362545,
+    "votes": 8402894
+   },
+   {
+    "name": "United Development Party",
+    "seats": 39,
+    "share": 0.06526880505817913,
+    "votes": 8157522
+   },
+   {
+    "name": "People's Conscience Party",
+    "seats": 16,
+    "share": 0.05273340377784666,
+    "votes": 6590804
+   },
+   {
+    "name": "Crescent Star Party",
+    "seats": 0,
+    "share": 0.01461038761012516,
+    "votes": 1826057
+   },
+   {
+    "name": "Indonesian Justice and Unity Party",
+    "seats": 0,
+    "share": 0.009146313215777632,
+    "votes": 1143138
+   }
+  ],
+  "source": {
+   "title": "2014 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=2014_Indonesian_legislative_election&oldid=1369116608"
+  },
+  "turnout": 0.7452987490097899,
+  "valid": 124983474,
+  "year": 2014
+ },
+ {
+  "appointed": null,
+  "body": "DPR",
+  "cast": 157475213,
+  "councilSeats": [
+   [
+    "Province",
+    "PKB",
+    "Gerindra",
+    "PDIP",
+    "Golkar",
+    "NasDem",
+    "Garuda",
+    "Berkarya",
+    "PKS",
+    "Perindo",
+    "PPP",
+    "PSI",
+    "PAN",
+    "Hanura",
+    "Demokrat",
+    "PBB",
+    "PKPI",
+    "PA",
+    "PNA",
+    "PDA",
+    "SIRA",
+    "Total"
+   ],
+   [
+    "Aceh",
+    "3",
+    "8",
+    "1",
+    "9",
+    "2",
+    "0",
+    "0",
+    "6",
+    "0",
+    "6",
+    "0",
+    "6",
+    "1",
+    "10",
+    "0",
+    "1",
+    "18",
+    "6",
+    "3",
+    "1",
+    "81"
+   ],
+   [
+    "North Sumatra",
+    "2",
+    "15",
+    "19",
+    "15",
+    "12",
+    "0",
+    "0",
+    "11",
+    "1",
+    "2",
+    "0",
+    "8",
+    "6",
+    "9",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "100"
+   ],
+   [
+    "West Sumatra",
+    "3",
+    "14",
+    "3",
+    "8",
+    "3",
+    "0",
+    "0",
+    "10",
+    "0",
+    "4",
+    "0",
+    "10",
+    "0",
+    "10",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "65"
+   ],
+   [
+    "Riau",
+    "6",
+    "8",
+    "10",
+    "11",
+    "2",
+    "0",
+    "0",
+    "7",
+    "0",
+    "4",
+    "0",
+    "7",
+    "1",
+    "9",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "65"
+   ],
+   [
+    "Jambi",
+    "5",
+    "7",
+    "9",
+    "7",
+    "2",
+    "0",
+    "1",
+    "5",
+    "0",
+    "3",
+    "0",
+    "7",
+    "2",
+    "7",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "55"
+   ],
+   [
+    "Bengkulu",
+    "4",
+    "6",
+    "7",
+    "7",
+    "5",
+    "0",
+    "0",
+    "2",
+    "2",
+    "2",
+    "0",
+    "2",
+    "3",
+    "5",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "South Sumatra",
+    "8",
+    "10",
+    "11",
+    "13",
+    "6",
+    "0",
+    "0",
+    "6",
+    "3",
+    "1",
+    "0",
+    "5",
+    "3",
+    "9",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "75"
+   ],
+   [
+    "Riau Islands",
+    "3",
+    "4",
+    "8",
+    "8",
+    "6",
+    "0",
+    "0",
+    "6",
+    "0",
+    "1",
+    "0",
+    "2",
+    "3",
+    "4",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "Bangka Belitung",
+    "0",
+    "6",
+    "10",
+    "7",
+    "5",
+    "0",
+    "0",
+    "4",
+    "0",
+    "6",
+    "0",
+    "1",
+    "0",
+    "5",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "Lampung",
+    "9",
+    "11",
+    "19",
+    "10",
+    "9",
+    "0",
+    "0",
+    "9",
+    "0",
+    "1",
+    "0",
+    "7",
+    "0",
+    "10",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "85"
+   ],
+   [
+    "Banten",
+    "7",
+    "16",
+    "13",
+    "11",
+    "4",
+    "0",
+    "1",
+    "11",
+    "0",
+    "5",
+    "1",
+    "6",
+    "1",
+    "9",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "85"
+   ],
+   [
+    "Jakarta",
+    "5",
+    "19",
+    "25",
+    "6",
+    "7",
+    "0",
+    "0",
+    "16",
+    "0",
+    "1",
+    "8",
+    "9",
+    "0",
+    "10",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "106"
+   ],
+   [
+    "West Java",
+    "12",
+    "25",
+    "20",
+    "16",
+    "4",
+    "0",
+    "0",
+    "21",
+    "1",
+    "3",
+    "0",
+    "7",
+    "0",
+    "11",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "120"
+   ],
+   [
+    "Central Java",
+    "20",
+    "13",
+    "42",
+    "12",
+    "3",
+    "0",
+    "0",
+    "10",
+    "0",
+    "9",
+    "0",
+    "6",
+    "0",
+    "5",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "120"
+   ],
+   [
+    "Yogyakarta",
+    "6",
+    "7",
+    "17",
+    "5",
+    "3",
+    "0",
+    "0",
+    "7",
+    "0",
+    "1",
+    "1",
+    "7",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "55"
+   ],
+   [
+    "East Java",
+    "25",
+    "15",
+    "27",
+    "13",
+    "9",
+    "0",
+    "0",
+    "4",
+    "0",
+    "5",
+    "0",
+    "6",
+    "1",
+    "14",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "120"
+   ],
+   [
+    "Bali",
+    "0",
+    "6",
+    "33",
+    "8",
+    "2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "1",
+    "4",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "55"
+   ],
+   [
+    "NTB",
+    "6",
+    "9",
+    "4",
+    "10",
+    "5",
+    "0",
+    "2",
+    "7",
+    "0",
+    "7",
+    "0",
+    "5",
+    "1",
+    "7",
+    "2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "65"
+   ],
+   [
+    "NTT",
+    "7",
+    "6",
+    "10",
+    "10",
+    "9",
+    "0",
+    "0",
+    "0",
+    "6",
+    "1",
+    "1",
+    "6",
+    "5",
+    "4",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "65"
+   ],
+   [
+    "West Kalimantan",
+    "5",
+    "7",
+    "15",
+    "8",
+    "8",
+    "0",
+    "0",
+    "3",
+    "1",
+    "3",
+    "0",
+    "5",
+    "2",
+    "7",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "65"
+   ],
+   [
+    "Central Kalimantan",
+    "4",
+    "5",
+    "12",
+    "7",
+    "5",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "0",
+    "2",
+    "1",
+    "6",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "South Kalimantan",
+    "5",
+    "8",
+    "8",
+    "12",
+    "4",
+    "0",
+    "0",
+    "5",
+    "0",
+    "3",
+    "0",
+    "6",
+    "1",
+    "3",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "55"
+   ],
+   [
+    "East Kalimantan",
+    "5",
+    "8",
+    "11",
+    "12",
+    "2",
+    "0",
+    "0",
+    "4",
+    "0",
+    "4",
+    "0",
+    "5",
+    "1",
+    "3",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "55"
+   ],
+   [
+    "North Kalimantan",
+    "2",
+    "5",
+    "5",
+    "4",
+    "2",
+    "0",
+    "0",
+    "3",
+    "1",
+    "1",
+    "0",
+    "2",
+    "5",
+    "4",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "35"
+   ],
+   [
+    "South Sulawesi",
+    "8",
+    "11",
+    "8",
+    "13",
+    "12",
+    "0",
+    "0",
+    "8",
+    "1",
+    "6",
+    "0",
+    "7",
+    "1",
+    "10",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "85"
+   ],
+   [
+    "West Sulawesi",
+    "2",
+    "4",
+    "6",
+    "8",
+    "6",
+    "0",
+    "0",
+    "0",
+    "3",
+    "1",
+    "0",
+    "2",
+    "4",
+    "9",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "Southeast Sulawesi",
+    "3",
+    "4",
+    "5",
+    "7",
+    "5",
+    "0",
+    "0",
+    "4",
+    "0",
+    "2",
+    "0",
+    "8",
+    "1",
+    "5",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "Central Sulawesi",
+    "4",
+    "6",
+    "6",
+    "7",
+    "7",
+    "0",
+    "0",
+    "4",
+    "2",
+    "1",
+    "0",
+    "2",
+    "2",
+    "4",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "Gorontalo",
+    "1",
+    "4",
+    "7",
+    "10",
+    "6",
+    "0",
+    "0",
+    "4",
+    "0",
+    "5",
+    "0",
+    "3",
+    "2",
+    "3",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "North Sulawesi",
+    "1",
+    "2",
+    "18",
+    "7",
+    "8",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "1",
+    "2",
+    "0",
+    "5",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "North Maluku",
+    "1",
+    "5",
+    "8",
+    "8",
+    "4",
+    "1",
+    "2",
+    "2",
+    "2",
+    "0",
+    "0",
+    "4",
+    "2",
+    "4",
+    "2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "Maluku",
+    "3",
+    "6",
+    "7",
+    "6",
+    "3",
+    "0",
+    "1",
+    "5",
+    "2",
+    "2",
+    "0",
+    "1",
+    "5",
+    "4",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "West Papua",
+    "2",
+    "3",
+    "7",
+    "8",
+    "7",
+    "0",
+    "0",
+    "2",
+    "2",
+    "0",
+    "0",
+    "3",
+    "3",
+    "6",
+    "0",
+    "2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "45"
+   ],
+   [
+    "Papua",
+    "3",
+    "5",
+    "7",
+    "6",
+    "8",
+    "1",
+    "3",
+    "3",
+    "1",
+    "1",
+    "0",
+    "6",
+    "3",
+    "8",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "55"
+   ]
+  ],
+  "date": "17 April 2019",
+  "elected": 575,
+  "findings": [],
+  "id": "leg2019",
+  "invalid": 17503953,
+  "kind": "legislative",
+  "provinceSeats": [
+   [
+    "Province",
+    "Total seats",
+    "Seats won",
+    "Seats won",
+    "Seats won",
+    "Seats won",
+    "Seats won",
+    "Seats won",
+    "Seats won",
+    "Seats won",
+    "Seats won"
+   ],
+   [
+    "Province",
+    "Total seats",
+    "PDI-P",
+    "Golkar",
+    "Gerindra",
+    "NasDem",
+    "PKB",
+    "Demokrat",
+    "PKS",
+    "PAN",
+    "PPP"
+   ],
+   [
+    "Aceh",
+    "13",
+    "0",
+    "2",
+    "2",
+    "0",
+    "2",
+    "2",
+    "2",
+    "1",
+    "2"
+   ],
+   [
+    "North Sumatra",
+    "30",
+    "7",
+    "4",
+    "4",
+    "4",
+    "1",
+    "3",
+    "4",
+    "3",
+    "0"
+   ],
+   [
+    "West Sumatra",
+    "14",
+    "0",
+    "2",
+    "3",
+    "1",
+    "0",
+    "2",
+    "2",
+    "3",
+    "1"
+   ],
+   [
+    "Riau",
+    "13",
+    "2",
+    "2",
+    "2",
+    "0",
+    "1",
+    "2",
+    "2",
+    "1",
+    "1"
+   ],
+   [
+    "Jambi",
+    "8",
+    "1",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "South Sumatra",
+    "17",
+    "2",
+    "3",
+    "3",
+    "3",
+    "1",
+    "2",
+    "1",
+    "2",
+    "0"
+   ],
+   [
+    "Bengkulu",
+    "4",
+    "1",
+    "1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "Lampung",
+    "20",
+    "5",
+    "3",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "0"
+   ],
+   [
+    "Bangka Belitung Islands",
+    "3",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Riau Islands",
+    "4",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "Jakarta",
+    "21",
+    "7",
+    "1",
+    "3",
+    "1",
+    "0",
+    "2",
+    "5",
+    "2",
+    "0"
+   ],
+   [
+    "West Java",
+    "91",
+    "13",
+    "14",
+    "17",
+    "5",
+    "8",
+    "10",
+    "13",
+    "8",
+    "3"
+   ],
+   [
+    "Central Java",
+    "77",
+    "26",
+    "11",
+    "8",
+    "5",
+    "13",
+    "5",
+    "5",
+    "0",
+    "4"
+   ],
+   [
+    "Yogyakarta",
+    "8",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "East Java",
+    "87",
+    "20",
+    "11",
+    "11",
+    "9",
+    "19",
+    "7",
+    "2",
+    "5",
+    "3"
+   ],
+   [
+    "Banten",
+    "22",
+    "5",
+    "3",
+    "4",
+    "0",
+    "1",
+    "3",
+    "3",
+    "2",
+    "1"
+   ],
+   [
+    "Bali",
+    "9",
+    "6",
+    "2",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "West Nusa Tenggara",
+    "11",
+    "1",
+    "1",
+    "2",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "1"
+   ],
+   [
+    "East Nusa Tenggara",
+    "13",
+    "3",
+    "2",
+    "0",
+    "3",
+    "2",
+    "2",
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "North Kalimantan",
+    "3",
+    "1",
+    "0",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "West Kalimantan",
+    "12",
+    "4",
+    "2",
+    "1",
+    "2",
+    "1",
+    "0",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "Central Kalimantan",
+    "6",
+    "2",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "South Kalimantan",
+    "11",
+    "3",
+    "2",
+    "2",
+    "0",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "East Kalimantan",
+    "8",
+    "2",
+    "2",
+    "1",
+    "1",
+    "0",
+    "1",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "North Sulawesi",
+    "6",
+    "3",
+    "1",
+    "0",
+    "2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Central Sulawesi",
+    "7",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "South Sulawesi",
+    "24",
+    "3",
+    "4",
+    "3",
+    "4",
+    "2",
+    "2",
+    "1",
+    "3",
+    "2"
+   ],
+   [
+    "Southeast Sulawesi",
+    "6",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "Gorontalo",
+    "3",
+    "0",
+    "1",
+    "1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "West Sulawesi",
+    "4",
+    "1",
+    "0",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Maluku",
+    "4",
+    "1",
+    "0",
+    "1",
+    "1",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "North Maluku",
+    "3",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Papua",
+    "10",
+    "1",
+    "1",
+    "1",
+    "3",
+    "1",
+    "1",
+    "0",
+    "2",
+    "0"
+   ],
+   [
+    "West Papua",
+    "3",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Total",
+    "575",
+    "128",
+    "85",
+    "78",
+    "59",
+    "58",
+    "54",
+    "50",
+    "44",
+    "19"
+   ]
+  ],
+  "registered": 192770611,
+  "rows": [
+   {
+    "name": "Indonesian Democratic Party of Struggle",
+    "seats": 128,
+    "share": 0.19328225665754528,
+    "votes": 27053961
+   },
+   {
+    "name": "Gerindra Party",
+    "seats": 78,
+    "share": 0.12570322650521257,
+    "votes": 17594839
+   },
+   {
+    "name": "Golkar",
+    "seats": 85,
+    "share": 0.12309519111280416,
+    "votes": 17229789
+   },
+   {
+    "name": "National Awakening Party",
+    "seats": 58,
+    "share": 0.09694916656462191,
+    "votes": 13570097
+   },
+   {
+    "name": "NasDem Party",
+    "seats": 59,
+    "share": 0.09045994156228929,
+    "votes": 12661792
+   },
+   {
+    "name": "Prosperous Justice Party",
+    "seats": 50,
+    "share": 0.08211444978061926,
+    "votes": 11493663
+   },
+   {
+    "name": "Democratic Party",
+    "seats": 54,
+    "share": 0.07770528749973388,
+    "votes": 10876507
+   },
+   {
+    "name": "National Mandate Party",
+    "seats": 44,
+    "share": 0.0683899180446043,
+    "votes": 9572623
+   },
+   {
+    "name": "United Development Party",
+    "seats": 19,
+    "share": 0.045174609416247305,
+    "votes": 6323147
+   },
+   {
+    "name": "Perindo Party",
+    "seats": 0,
+    "share": 0.026707768437606406,
+    "votes": 3738320
+   },
+   {
+    "name": "Berkarya Party",
+    "seats": 0,
+    "share": 0.02092926076395969,
+    "votes": 2929495
+   },
+   {
+    "name": "Indonesian Solidarity Party",
+    "seats": 0,
+    "share": 0.018935037092614584,
+    "votes": 2650361
+   },
+   {
+    "name": "People's Conscience Party",
+    "seats": 0,
+    "share": 0.015442505840127466,
+    "votes": 2161507
+   },
+   {
+    "name": "Crescent Star Party",
+    "seats": 0,
+    "share": 0.007857670210298885,
+    "votes": 1099848
+   },
+   {
+    "name": "Garuda Party",
+    "seats": 0,
+    "share": 0.005019144644407716,
+    "votes": 702536
+   },
+   {
+    "name": "Indonesian Justice and Unity Party",
+    "seats": 0,
+    "share": 0.0022345658673073314,
+    "votes": 312775
+   }
+  ],
+  "source": {
+   "title": "2019 Indonesian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?title=2019_Indonesian_legislative_election&oldid=1389886933"
+  },
+  "turnout": 0.8169046732958687,
+  "valid": 139971260,
+  "year": 2019
+ },
+ {
+  "appointed": null,
+  "cast": 121293844,
+  "date": "5 July 2004",
+  "elected": null,
+  "findings": [],
+  "id": "pres2004-1",
+  "invalid": 2636976,
+  "kind": "presidential",
+  "label": "2004, first round",
+  "provinces": {
+   "candidates": [
+    "Yudhoyono",
+    "Megawati",
+    "Wiranto",
+    "Amien",
+    "Hamzah"
+   ],
+   "rows": [
+    {
+     "name": "Aceh",
+     "votes": [
+      519197,
+      120226,
+      204534,
+      1195823,
+      88836
+     ]
+    },
+    {
+     "name": "North Sumatra",
+     "votes": [
+      1523612,
+      2233777,
+      934213,
+      798790,
+      105687
+     ]
+    },
+    {
+     "name": "West Sumatra",
+     "votes": [
+      518648,
+      121254,
+      610847,
+      741811,
+      57228
+     ]
+    },
+    {
+     "name": "Riau",
+     "votes": [
+      677761,
+      460328,
+      504017,
+      397761,
+      44092
+     ]
+    },
+    {
+     "name": "Jambi",
+     "votes": [
+      520145,
+      273925,
+      364651,
+      155974,
+      28437
+     ]
+    },
+    {
+     "name": "South Sumatra",
+     "votes": [
+      1241095,
+      1127608,
+      640294,
+      341716,
+      50644
+     ]
+    },
+    {
+     "name": "Bengkulu",
+     "votes": [
+      196057,
+      155657,
+      253986,
+      121483,
+      12480
+     ]
+    },
+    {
+     "name": "Lampung",
+     "votes": [
+      1430729,
+      896581,
+      881715,
+      359285,
+      58297
+     ]
+    },
+    {
+     "name": "Bangka Belitung Islands",
+     "votes": [
+      165657,
+      179777,
+      82250,
+      58759,
+      11656
+     ]
+    },
+    {
+     "name": "Riau Islands",
+     "votes": [
+      224334,
+      153138,
+      81816,
+      128551,
+      9437
+     ]
+    },
+    {
+     "name": "Jakarta",
+     "votes": [
+      1988306,
+      1172891,
+      499455,
+      1415582,
+      121924
+     ]
+    },
+    {
+     "name": "West Java",
+     "votes": [
+      7100175,
+      5095705,
+      5341526,
+      3562173,
+      810519
+     ]
+    },
+    {
+     "name": "Central Java",
+     "votes": [
+      5276432,
+      5807127,
+      3943032,
+      2409138,
+      820273
+     ]
+    },
+    {
+     "name": "Yogyakarta",
+     "votes": [
+      576012,
+      557133,
+      334067,
+      558068,
+      28293
+     ]
+    },
+    {
+     "name": "East Java",
+     "votes": [
+      7458399,
+      5896278,
+      5076454,
+      1902254,
+      599806
+     ]
+    },
+    {
+     "name": "Banten",
+     "votes": [
+      1706548,
+      1193414,
+      922299,
+      796758,
+      172971
+     ]
+    },
+    {
+     "name": "Bali",
+     "votes": [
+      654127,
+      1115788,
+      210784,
+      48472,
+      9791
+     ]
+    },
+    {
+     "name": "West Nusa Tenggara",
+     "votes": [
+      715838,
+      223204,
+      723484,
+      436073,
+      68382
+     ]
+    },
+    {
+     "name": "East Nusa Tenggara",
+     "votes": [
+      312777,
+      1344116,
+      432823,
+      58341,
+      8757
+     ]
+    },
+    {
+     "name": "West Kalimantan",
+     "votes": [
+      477724,
+      821577,
+      415492,
+      185097,
+      113244
+     ]
+    },
+    {
+     "name": "Central Kalimantan",
+     "votes": [
+      303123,
+      296335,
+      170193,
+      88439,
+      23976
+     ]
+    },
+    {
+     "name": "South Kalimantan",
+     "votes": [
+      600156,
+      211881,
+      353732,
+      339993,
+      103429
+     ]
+    },
+    {
+     "name": "East Kalimantan",
+     "votes": [
+      558900,
+      337458,
+      246715,
+      255665,
+      31459
+     ]
+    },
+    {
+     "name": "North Sulawesi",
+     "votes": [
+      355436,
+      389135,
+      451663,
+      47309,
+      13380
+     ]
+    },
+    {
+     "name": "Central Sulawesi",
+     "votes": [
+      539624,
+      119917,
+      455167,
+      101877,
+      17865
+     ]
+    },
+    {
+     "name": "South Sulawesi",
+     "votes": [
+      2854774,
+      381385,
+      678445,
+      476483,
+      57728
+     ]
+    },
+    {
+     "name": "Southeast Sulawesi",
+     "votes": [
+      398544,
+      108905,
+      361386,
+      74496,
+      11907
+     ]
+    },
+    {
+     "name": "Gorontalo",
+     "votes": [
+      31210,
+      39647,
+      402162,
+      39569,
+      12624
+     ]
+    },
+    {
+     "name": "Maluku",
+     "votes": [
+      100748,
+      269611,
+      288091,
+      40392,
+      8887
+     ]
+    },
+    {
+     "name": "North Maluku",
+     "votes": [
+      102353,
+      98459,
+      181373,
+      75404,
+      6272
+     ]
+    },
+    {
+     "name": "West Irian Jaya",
+     "votes": [
+      148675,
+      102191,
+      38425,
+      18221,
+      3538
+     ]
+    },
+    {
+     "name": "Papua",
+     "votes": [
+      465424,
+      202295,
+      157702,
+      126429,
+      43776
+     ]
+    },
+    {
+     "name": "Overseas",
+     "votes": [
+      95644,
+      62381,
+      43995,
+      36745,
+      14266
+     ]
+    }
+   ]
+  },
+  "registered": 155048803,
+  "rows": [
+   {
+    "name": "Susilo Bambang Yudhoyono",
+    "party": "Democratic Party",
+    "runningMate": "Jusuf Kalla",
+    "share": 0.3357427570058566,
+    "votes": 39838184
+   },
+   {
+    "name": "Megawati Sukarnoputri",
+    "party": "Indonesian Democratic Party of Struggle",
+    "runningMate": "Hasyim Muzadi",
+    "share": 0.26605374414568234,
+    "votes": 31569104
+   },
+   {
+    "name": "Wiranto",
+    "party": "Golkar",
+    "runningMate": "Salahuddin Wahid",
+    "share": 0.221536169318071,
+    "votes": 26286788
+   },
+   {
+    "name": "Amien Rais",
+    "party": "National Mandate Party",
+    "runningMate": "Siswono Yudo Husodo",
+    "share": 0.14658174695795947,
+    "votes": 17392931
+   },
+   {
+    "name": "Hamzah Haz",
+    "party": "United Development Party",
+    "runningMate": "Agum Gumelar",
+    "share": 0.030085582572430616,
+    "votes": 3569861
+   }
+  ],
+  "source": {
+   "title": "2004 Indonesian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?title=2004_Indonesian_presidential_election&oldid=1390694625"
+  },
+  "turnout": 0.7822946172631852,
+  "valid": 118656868,
+  "year": 2004
+ },
+ {
+  "appointed": null,
+  "cast": 116662700,
+  "date": "20 September 2004",
+  "elected": null,
+  "findings": [
+   "Province votes for Megawati Sukarnoputri add to 44,990,784, the national figure is 44,990,704."
+  ],
+  "id": "pres2004-2",
+  "invalid": 2405646,
+  "kind": "presidential",
+  "label": "2004, second round",
+  "provinces": {
+   "candidates": [
+    "Yudhoyono",
+    "Megawati"
+   ],
+   "rows": [
+    {
+     "name": "Aceh",
+     "votes": [
+      1561156,
+      463769
+     ]
+    },
+    {
+     "name": "North Sumatra",
+     "votes": [
+      2808212,
+      2530065
+     ]
+    },
+    {
+     "name": "West Sumatra",
+     "votes": [
+      1585796,
+      307196
+     ]
+    },
+    {
+     "name": "South Sumatra",
+     "votes": [
+      1719016,
+      1652302
+     ]
+    },
+    {
+     "name": "Riau",
+     "votes": [
+      1309245,
+      680707
+     ]
+    },
+    {
+     "name": "Bengkulu",
+     "votes": [
+      444156,
+      275632
+     ]
+    },
+    {
+     "name": "Lampung",
+     "votes": [
+      2165778,
+      1407236
+     ]
+    },
+    {
+     "name": "Bangka Belitung Islands",
+     "votes": [
+      233454,
+      221715
+     ]
+    },
+    {
+     "name": "Riau Islands",
+     "votes": [
+      367374,
+      194933
+     ]
+    },
+    {
+     "name": "Jambi",
+     "votes": [
+      917952,
+      402542
+     ]
+    },
+    {
+     "name": "Jakarta",
+     "votes": [
+      3392663,
+      1509402
+     ]
+    },
+    {
+     "name": "West Java",
+     "votes": [
+      13186776,
+      7825251
+     ]
+    },
+    {
+     "name": "Central Java",
+     "votes": [
+      8991744,
+      8409066
+     ]
+    },
+    {
+     "name": "Yogyakarta",
+     "votes": [
+      1151043,
+      777467
+     ]
+    },
+    {
+     "name": "East Java",
+     "votes": [
+      12150901,
+      8217996
+     ]
+    },
+    {
+     "name": "Banten",
+     "votes": [
+      2913659,
+      1728732
+     ]
+    },
+    {
+     "name": "Bali",
+     "votes": [
+      755432,
+      1246521
+     ]
+    },
+    {
+     "name": "West Nusa Tenggara",
+     "votes": [
+      1563494,
+      522411
+     ]
+    },
+    {
+     "name": "East Nusa Tenggara",
+     "votes": [
+      590459,
+      1513088
+     ]
+    },
+    {
+     "name": "West Kalimantan",
+     "votes": [
+      962365,
+      963065
+     ]
+    },
+    {
+     "name": "Central Kalimantan",
+     "votes": [
+      474839,
+      374546
+     ]
+    },
+    {
+     "name": "South Kalimantan",
+     "votes": [
+      1096637,
+      399528
+     ]
+    },
+    {
+     "name": "East Kalimantan",
+     "votes": [
+      856365,
+      482247
+     ]
+    },
+    {
+     "name": "North Sulawesi",
+     "votes": [
+      686688,
+      523903
+     ]
+    },
+    {
+     "name": "Central Sulawesi",
+     "votes": [
+      933261,
+      263813
+     ]
+    },
+    {
+     "name": "South Sulawesi",
+     "votes": [
+      3869361,
+      565953
+     ]
+    },
+    {
+     "name": "Southeast Sulawesi",
+     "votes": [
+      721792,
+      202705
+     ]
+    },
+    {
+     "name": "Gorontalo",
+     "votes": [
+      276402,
+      200230
+     ]
+    },
+    {
+     "name": "Maluku",
+     "votes": [
+      311269,
+      374437
+     ]
+    },
+    {
+     "name": "North Maluku",
+     "votes": [
+      277077,
+      170975
+     ]
+    },
+    {
+     "name": "Papua",
+     "votes": [
+      642869,
+      380091
+     ]
+    },
+    {
+     "name": "West Irian Jaya",
+     "votes": [
+      182481,
+      124760
+     ]
+    },
+    {
+     "name": "Overseas",
+     "votes": [
+      166634,
+      78500
+     ]
+    }
+   ]
+  },
+  "registered": 155048803,
+  "rows": [
+   {
+    "name": "Susilo Bambang Yudhoyono",
+    "party": "Democratic Party",
+    "runningMate": "Jusuf Kalla",
+    "share": 0.6062325919938387,
+    "votes": 69266350
+   },
+   {
+    "name": "Megawati Sukarnoputri",
+    "party": "Indonesian Democratic Party of Struggle",
+    "runningMate": "Hasyim Muzadi",
+    "share": 0.3937674080061613,
+    "votes": 44990704
+   }
+  ],
+  "source": {
+   "title": "2004 Indonesian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?title=2004_Indonesian_presidential_election&oldid=1390694625"
+  },
+  "turnout": 0.7524256733539568,
+  "valid": 114257054,
+  "year": 2004
+ },
+ {
+  "appointed": null,
+  "cast": 127983655,
+  "date": "8 July 2009",
+  "elected": null,
+  "findings": [],
+  "id": "pres2009",
+  "invalid": 6479174,
+  "kind": "presidential",
+  "label": "2009",
+  "provinces": {
+   "candidates": [
+    "Yudhoyono",
+    "Megawati",
+    "Kalla"
+   ],
+   "rows": [
+    {
+     "name": "Aceh",
+     "votes": [
+      2093567,
+      53835,
+      97717
+     ]
+    },
+    {
+     "name": "North Sumatra",
+     "votes": [
+      4234116,
+      1395532,
+      303684
+     ]
+    },
+    {
+     "name": "West Sumatra",
+     "votes": [
+      1828155,
+      134662,
+      324336
+     ]
+    },
+    {
+     "name": "Riau",
+     "votes": [
+      1502684,
+      555564,
+      287067
+     ]
+    },
+    {
+     "name": "Riau Islands",
+     "votes": [
+      481795,
+      198364,
+      68417
+     ]
+    },
+    {
+     "name": "Bangka Belitung Islands",
+     "votes": [
+      267914,
+      211984,
+      69796
+     ]
+    },
+    {
+     "name": "Jambi",
+     "votes": [
+      927038,
+      455239,
+      178223
+     ]
+    },
+    {
+     "name": "South Sumatra",
+     "votes": [
+      2075451,
+      1518648,
+      244245
+     ]
+    },
+    {
+     "name": "Bengkulu",
+     "votes": [
+      545327,
+      197566,
+      107338
+     ]
+    },
+    {
+     "name": "Lampung",
+     "votes": [
+      2803691,
+      963228,
+      225426
+     ]
+    },
+    {
+     "name": "Jakarta",
+     "votes": [
+      3543472,
+      1028227,
+      464257
+     ]
+    },
+    {
+     "name": "West Java",
+     "votes": [
+      14385202,
+      5793987,
+      1925533
+     ]
+    },
+    {
+     "name": "Central Java",
+     "votes": [
+      9281132,
+      6694981,
+      1514316
+     ]
+    },
+    {
+     "name": "Yogyakarta",
+     "votes": [
+      1219187,
+      555071,
+      201389
+     ]
+    },
+    {
+     "name": "East Java",
+     "votes": [
+      11732298,
+      5916628,
+      1801836
+     ]
+    },
+    {
+     "name": "Banten",
+     "votes": [
+      3350243,
+      1389285,
+      410270
+     ]
+    },
+    {
+     "name": "Bali",
+     "votes": [
+      822951,
+      992815,
+      96571
+     ]
+    },
+    {
+     "name": "West Nusa Tenggara",
+     "votes": [
+      1693864,
+      188705,
+      387257
+     ]
+    },
+    {
+     "name": "East Nusa Tenggara",
+     "votes": [
+      1125592,
+      881761,
+      127441
+     ]
+    },
+    {
+     "name": "West Kalimantan",
+     "votes": [
+      1235144,
+      848603,
+      202459
+     ]
+    },
+    {
+     "name": "Central Kalimantan",
+     "votes": [
+      491319,
+      430087,
+      95305
+     ]
+    },
+    {
+     "name": "South Kalimantan",
+     "votes": [
+      1106775,
+      376941,
+      245142
+     ]
+    },
+    {
+     "name": "East Kalimantan",
+     "votes": [
+      833059,
+      443323,
+      328990
+     ]
+    },
+    {
+     "name": "North Sulawesi",
+     "votes": [
+      691954,
+      393147,
+      177174
+     ]
+    },
+    {
+     "name": "Central Sulawesi",
+     "votes": [
+      669413,
+      110627,
+      544758
+     ]
+    },
+    {
+     "name": "South Sulawesi",
+     "votes": [
+      1335115,
+      167970,
+      2719701
+     ]
+    },
+    {
+     "name": "Southeast Sulawesi",
+     "votes": [
+      499075,
+      87536,
+      507504
+     ]
+    },
+    {
+     "name": "West Sulawesi",
+     "votes": [
+      293778,
+      26815,
+      258336
+     ]
+    },
+    {
+     "name": "Gorontalo",
+     "votes": [
+      241222,
+      35225,
+      269057
+     ]
+    },
+    {
+     "name": "North Maluku",
+     "votes": [
+      214757,
+      112173,
+      224583
+     ]
+    },
+    {
+     "name": "Maluku",
+     "votes": [
+      423165,
+      192978,
+      171842
+     ]
+    },
+    {
+     "name": "Papua",
+     "votes": [
+      1377384,
+      104593,
+      378119
+     ]
+    },
+    {
+     "name": "West Papua",
+     "votes": [
+      313577,
+      44484,
+      65982
+     ]
+    },
+    {
+     "name": "Overseas",
+     "votes": [
+      235146,
+      47521,
+      57743
+     ]
+    }
+   ]
+  },
+  "registered": 176367056,
+  "rows": [
+   {
+    "name": "Susilo Bambang Yudhoyono",
+    "party": "Democratic Party",
+    "runningMate": "Boediono",
+    "share": 0.6079986630287323,
+    "votes": 73874562
+   },
+   {
+    "name": "Megawati Sukarnoputri",
+    "party": "Indonesian Democratic Party of Struggle",
+    "runningMate": "Prabowo Subianto",
+    "share": 0.26787575842573247,
+    "votes": 32548105
+   },
+   {
+    "name": "Jusuf Kalla",
+    "party": "Golkar",
+    "runningMate": "Wiranto",
+    "share": 0.12412557854553528,
+    "votes": 15081814
+   }
+  ],
+  "source": {
+   "title": "2009 Indonesian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?title=2009_Indonesian_presidential_election&oldid=1390744178"
+  },
+  "turnout": 0.7256664475932512,
+  "valid": 121504481,
+  "year": 2009
+ },
+ {
+  "appointed": null,
+  "cast": 134953967,
+  "date": "9 July 2014",
+  "elected": null,
+  "findings": [],
+  "id": "pres2014",
+  "invalid": 1379690,
+  "kind": "presidential",
+  "label": "2014",
+  "provinces": {
+   "candidates": [
+    "Prabowo Subianto Gerindra",
+    "Joko Widodo PDI-P"
+   ],
+   "rows": [
+    {
+     "name": "Aceh",
+     "votes": [
+      1089290,
+      913309
+     ]
+    },
+    {
+     "name": "North Sumatra",
+     "votes": [
+      2831514,
+      3494835
+     ]
+    },
+    {
+     "name": "West Sumatra",
+     "votes": [
+      1797505,
+      539308
+     ]
+    },
+    {
+     "name": "Riau",
+     "votes": [
+      1349338,
+      1342817
+     ]
+    },
+    {
+     "name": "Jambi",
+     "votes": [
+      871316,
+      897787
+     ]
+    },
+    {
+     "name": "South Sumatra",
+     "votes": [
+      2132163,
+      2027049
+     ]
+    },
+    {
+     "name": "Bengkulu",
+     "votes": [
+      433173,
+      523669
+     ]
+    },
+    {
+     "name": "Lampung",
+     "votes": [
+      2033924,
+      2299889
+     ]
+    },
+    {
+     "name": "Bangka Belitung Islands",
+     "votes": [
+      200706,
+      412359
+     ]
+    },
+    {
+     "name": "Riau Islands",
+     "votes": [
+      332908,
+      491819
+     ]
+    },
+    {
+     "name": "Banten",
+     "votes": [
+      3192671,
+      2398631
+     ]
+    },
+    {
+     "name": "Jakarta",
+     "votes": [
+      2528064,
+      2859894
+     ]
+    },
+    {
+     "name": "West Java",
+     "votes": [
+      14167381,
+      9530315
+     ]
+    },
+    {
+     "name": "Central Java",
+     "votes": [
+      6485720,
+      12959540
+     ]
+    },
+    {
+     "name": "Yogyakarta",
+     "votes": [
+      977342,
+      1234249
+     ]
+    },
+    {
+     "name": "East Java",
+     "votes": [
+      10277088,
+      11669313
+     ]
+    },
+    {
+     "name": "West Kalimantan",
+     "votes": [
+      1032354,
+      1573046
+     ]
+    },
+    {
+     "name": "Central Kalimantan",
+     "votes": [
+      468277,
+      696199
+     ]
+    },
+    {
+     "name": "South Kalimantan",
+     "votes": [
+      941809,
+      939748
+     ]
+    },
+    {
+     "name": "East Kalimantan",
+     "votes": [
+      687734,
+      1190156
+     ]
+    },
+    {
+     "name": "Bali",
+     "votes": [
+      614241,
+      1535110
+     ]
+    },
+    {
+     "name": "West Nusa Tenggara",
+     "votes": [
+      1844178,
+      701238
+     ]
+    },
+    {
+     "name": "East Nusa Tenggara",
+     "votes": [
+      769391,
+      1488076
+     ]
+    },
+    {
+     "name": "North Sulawesi",
+     "votes": [
+      620095,
+      724553
+     ]
+    },
+    {
+     "name": "Gorontalo",
+     "votes": [
+      378735,
+      221497
+     ]
+    },
+    {
+     "name": "Central Sulawesi",
+     "votes": [
+      632009,
+      767151
+     ]
+    },
+    {
+     "name": "Southeast Sulawesi",
+     "votes": [
+      511134,
+      622217
+     ]
+    },
+    {
+     "name": "West Sulawesi",
+     "votes": [
+      165494,
+      456021
+     ]
+    },
+    {
+     "name": "South Sulawesi",
+     "votes": [
+      1214857,
+      3037026
+     ]
+    },
+    {
+     "name": "Maluku",
+     "votes": [
+      433981,
+      443040
+     ]
+    },
+    {
+     "name": "North Maluku",
+     "votes": [
+      306792,
+      256601
+     ]
+    },
+    {
+     "name": "Papua",
+     "votes": [
+      769132,
+      2026735
+     ]
+    },
+    {
+     "name": "West Papua",
+     "votes": [
+      172528,
+      360379
+     ]
+    },
+    {
+     "name": "Overseas",
+     "votes": [
+      313600,
+      364257
+     ]
+    }
+   ]
+  },
+  "registered": 193944150,
+  "rows": [
+   {
+    "name": "Joko Widodo",
+    "party": "Indonesian Democratic Party of Struggle",
+    "runningMate": "Jusuf Kalla",
+    "share": 0.5315232438053923,
+    "votes": 70997833
+   },
+   {
+    "name": "Prabowo Subianto",
+    "party": "Gerindra Party",
+    "runningMate": "Hatta Rajasa",
+    "share": 0.4684767561946077,
+    "votes": 62576444
+   }
+  ],
+  "source": {
+   "title": "2014 Indonesian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?title=2014_Indonesian_presidential_election&oldid=1387828946"
+  },
+  "turnout": 0.6958393279714804,
+  "valid": 133574277,
+  "year": 2014
+ },
+ {
+  "appointed": null,
+  "cast": 158012506,
+  "date": "17 April 2019",
+  "elected": null,
+  "findings": [],
+  "id": "pres2019",
+  "invalid": 3754905,
+  "kind": "presidential",
+  "label": "2019",
+  "provinces": {
+   "candidates": [
+    "Joko Widodo PDI-P",
+    "Prabowo Subianto Gerindra"
+   ],
+   "rows": [
+    {
+     "name": "Aceh",
+     "votes": [
+      404188,
+      2400746
+     ]
+    },
+    {
+     "name": "North Sumatra",
+     "votes": [
+      3936515,
+      3587786
+     ]
+    },
+    {
+     "name": "West Sumatra",
+     "votes": [
+      407761,
+      2488733
+     ]
+    },
+    {
+     "name": "Riau",
+     "votes": [
+      1248713,
+      1975287
+     ]
+    },
+    {
+     "name": "Jambi",
+     "votes": [
+      859833,
+      1203025
+     ]
+    },
+    {
+     "name": "South Sumatra",
+     "votes": [
+      1942987,
+      2877781
+     ]
+    },
+    {
+     "name": "Bengkulu",
+     "votes": [
+      583488,
+      585999
+     ]
+    },
+    {
+     "name": "Lampung",
+     "votes": [
+      2853585,
+      1955689
+     ]
+    },
+    {
+     "name": "Bangka Belitung Islands",
+     "votes": [
+      495729,
+      288235
+     ]
+    },
+    {
+     "name": "Riau Islands",
+     "votes": [
+      550692,
+      465511
+     ]
+    },
+    {
+     "name": "Banten",
+     "votes": [
+      2537524,
+      4059514
+     ]
+    },
+    {
+     "name": "Jakarta",
+     "votes": [
+      3279547,
+      3066137
+     ]
+    },
+    {
+     "name": "West Java",
+     "votes": [
+      10750568,
+      16077446
+     ]
+    },
+    {
+     "name": "Central Java",
+     "votes": [
+      16825511,
+      4944447
+     ]
+    },
+    {
+     "name": "Yogyakarta",
+     "votes": [
+      1655174,
+      742481
+     ]
+    },
+    {
+     "name": "East Java",
+     "votes": [
+      16231668,
+      8441247
+     ]
+    },
+    {
+     "name": "West Kalimantan",
+     "votes": [
+      1709896,
+      1263757
+     ]
+    },
+    {
+     "name": "Central Kalimantan",
+     "votes": [
+      830948,
+      537138
+     ]
+    },
+    {
+     "name": "South Kalimantan",
+     "votes": [
+      823939,
+      1470163
+     ]
+    },
+    {
+     "name": "East Kalimantan",
+     "votes": [
+      1094845,
+      870443
+     ]
+    },
+    {
+     "name": "North Kalimantan",
+     "votes": [
+      248239,
+      106162
+     ]
+    },
+    {
+     "name": "Bali",
+     "votes": [
+      2351057,
+      213415
+     ]
+    },
+    {
+     "name": "West Nusa Tenggara",
+     "votes": [
+      951242,
+      2011319
+     ]
+    },
+    {
+     "name": "East Nusa Tenggara",
+     "votes": [
+      2368982,
+      305587
+     ]
+    },
+    {
+     "name": "North Sulawesi",
+     "votes": [
+      1220524,
+      359685
+     ]
+    },
+    {
+     "name": "Gorontalo",
+     "votes": [
+      369803,
+      345129
+     ]
+    },
+    {
+     "name": "Central Sulawesi",
+     "votes": [
+      914588,
+      706654
+     ]
+    },
+    {
+     "name": "Southeast Sulawesi",
+     "votes": [
+      555664,
+      842117
+     ]
+    },
+    {
+     "name": "West Sulawesi",
+     "votes": [
+      475312,
+      263620
+     ]
+    },
+    {
+     "name": "South Sulawesi",
+     "votes": [
+      2117591,
+      2809393
+     ]
+    },
+    {
+     "name": "Maluku",
+     "votes": [
+      599457,
+      392940
+     ]
+    },
+    {
+     "name": "North Maluku",
+     "votes": [
+      310548,
+      344823
+     ]
+    },
+    {
+     "name": "Papua",
+     "votes": [
+      3021713,
+      311352
+     ]
+    },
+    {
+     "name": "West Papua",
+     "votes": [
+      508997,
+      128732
+     ]
+    },
+    {
+     "name": "Overseas",
+     "votes": [
+      570534,
+      207746
+     ]
+    }
+   ]
+  },
+  "registered": 192770611,
+  "rows": [
+   {
+    "name": "Joko Widodo",
+    "party": "Indonesian Democratic Party of Struggle",
+    "runningMate": "Ma'ruf Amin",
+    "share": 0.5549636545948877,
+    "votes": 85607362
+   },
+   {
+    "name": "Prabowo Subianto",
+    "party": "Gerindra Party",
+    "runningMate": "Sandiaga Uno",
+    "share": 0.44503634540511233,
+    "votes": 68650239
+   }
+  ],
+  "source": {
+   "title": "2019 Indonesian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?title=2019_Indonesian_presidential_election&oldid=1389886933"
+  },
+  "turnout": 0.8196918875771992,
+  "valid": 154257601,
+  "year": 2019
+ },
+ {
+  "appointed": null,
+  "cast": 168422011,
+  "date": "14 February 2024",
+  "elected": null,
+  "findings": [],
+  "id": "pres2024",
+  "invalid": 4194536,
+  "kind": "presidential",
+  "label": "2024",
+  "map": true,
+  "provinces": {
+   "candidates": [
+    "Anies Baswedan Independent",
+    "Prabowo Subianto Gerindra",
+    "Ganjar Pranowo PDI-P"
+   ],
+   "rows": [
+    {
+     "id": "aceh",
+     "name": "Aceh",
+     "votes": [
+      2369534,
+      787024,
+      64677
+     ]
+    },
+    {
+     "id": "sumatera-utara",
+     "name": "North Sumatra",
+     "votes": [
+      2339620,
+      4660408,
+      999528
+     ]
+    },
+    {
+     "id": "sumatera-barat",
+     "name": "West Sumatra",
+     "votes": [
+      1744042,
+      1217314,
+      124044
+     ]
+    },
+    {
+     "id": "riau",
+     "name": "Riau",
+     "votes": [
+      1400093,
+      1931113,
+      357298
+     ]
+    },
+    {
+     "id": "jambi",
+     "name": "Jambi",
+     "votes": [
+      532605,
+      1438952,
+      234251
+     ]
+    },
+    {
+     "id": "sumatera-selatan",
+     "name": "South Sumatra",
+     "votes": [
+      997299,
+      3649651,
+      606681
+     ]
+    },
+    {
+     "id": "bengkulu",
+     "name": "Bengkulu",
+     "votes": [
+      229681,
+      893499,
+      145570
+     ]
+    },
+    {
+     "id": "lampung",
+     "name": "Lampung",
+     "votes": [
+      791892,
+      3554310,
+      764486
+     ]
+    },
+    {
+     "id": "kepulauan-bangka-belitung",
+     "name": "Bangka Belitung",
+     "votes": [
+      204348,
+      529883,
+      151109
+     ]
+    },
+    {
+     "id": "kepulauan-riau",
+     "name": "Riau Islands",
+     "votes": [
+      370671,
+      641388,
+      140733
+     ]
+    },
+    {
+     "id": "banten",
+     "name": "Banten",
+     "votes": [
+      2451383,
+      4035052,
+      720275
+     ]
+    },
+    {
+     "id": "dki-jakarta",
+     "name": "Jakarta",
+     "votes": [
+      2653762,
+      2692011,
+      1115138
+     ]
+    },
+    {
+     "id": "jawa-barat",
+     "name": "West Java",
+     "votes": [
+      9099674,
+      16805854,
+      2820995
+     ]
+    },
+    {
+     "id": "jawa-tengah",
+     "name": "Central Java",
+     "votes": [
+      2866373,
+      12096454,
+      7827335
+     ]
+    },
+    {
+     "id": "daerah-istimewa-yogyakarta",
+     "name": "Yogyakarta",
+     "votes": [
+      496280,
+      1269265,
+      741220
+     ]
+    },
+    {
+     "id": "jawa-timur",
+     "name": "East Java",
+     "votes": [
+      4492652,
+      16716603,
+      4434805
+     ]
+    },
+    {
+     "id": "kalimantan-barat",
+     "name": "West Kalimantan",
+     "votes": [
+      718641,
+      1964183,
+      534450
+     ]
+    },
+    {
+     "id": "kalimantan-tengah",
+     "name": "Central Kalimantan",
+     "votes": [
+      256811,
+      1097070,
+      158788
+     ]
+    },
+    {
+     "id": "kalimantan-selatan",
+     "name": "South Kalimantan",
+     "votes": [
+      849948,
+      1407684,
+      159950
+     ]
+    },
+    {
+     "id": "kalimantan-timur",
+     "name": "East Kalimantan",
+     "votes": [
+      448046,
+      1542346,
+      240143
+     ]
+    },
+    {
+     "id": "kalimantan-utara",
+     "name": "North Kalimantan",
+     "votes": [
+      72065,
+      284209,
+      51451
+     ]
+    },
+    {
+     "id": "bali",
+     "name": "Bali",
+     "votes": [
+      99233,
+      1454640,
+      1127134
+     ]
+    },
+    {
+     "id": "nusa-tenggara-barat",
+     "name": "West Nusa Tenggara",
+     "votes": [
+      850539,
+      2154843,
+      241106
+     ]
+    },
+    {
+     "id": "nusa-tenggara-timur",
+     "name": "East Nusa Tenggara",
+     "votes": [
+      153446,
+      1798753,
+      958505
+     ]
+    },
+    {
+     "id": "sulawesi-utara",
+     "name": "North Sulawesi",
+     "votes": [
+      119103,
+      1229069,
+      283796
+     ]
+    },
+    {
+     "id": "gorontalo",
+     "name": "Gorontalo",
+     "votes": [
+      227354,
+      504662,
+      41508
+     ]
+    },
+    {
+     "id": "sulawesi-tengah",
+     "name": "Central Sulawesi",
+     "votes": [
+      386743,
+      1251313,
+      160594
+     ]
+    },
+    {
+     "id": "sulawesi-tenggara",
+     "name": "Southeast Sulawesi",
+     "votes": [
+      361585,
+      1113344,
+      90727
+     ]
+    },
+    {
+     "id": "sulawesi-barat",
+     "name": "West Sulawesi",
+     "votes": [
+      223153,
+      533757,
+      62514
+     ]
+    },
+    {
+     "id": "sulawesi-selatan",
+     "name": "South Sulawesi",
+     "votes": [
+      2003081,
+      3010726,
+      265948
+     ]
+    },
+    {
+     "id": "maluku",
+     "name": "Maluku",
+     "votes": [
+      228557,
+      665371,
+      186395
+     ]
+    },
+    {
+     "id": "maluku-utara",
+     "name": "North Maluku",
+     "votes": [
+      200459,
+      454943,
+      91293
+     ]
+    },
+    {
+     "id": "papua",
+     "name": "Papua",
+     "votes": [
+      67592,
+      378908,
+      178534
+     ]
+    },
+    {
+     "id": "papua-barat",
+     "name": "West Papua",
+     "votes": [
+      37459,
+      172965,
+      120565
+     ]
+    },
+    {
+     "id": "papua-barat-daya",
+     "name": "Southwest Papua",
+     "votes": [
+      48405,
+      209403,
+      99899
+     ]
+    },
+    {
+     "id": "papua-tengah",
+     "name": "Central Papua",
+     "votes": [
+      128577,
+      638616,
+      335089
+     ]
+    },
+    {
+     "id": "papua-pegunungan",
+     "name": "Highland Papua",
+     "votes": [
+      284184,
+      838382,
+      175956
+     ]
+    },
+    {
+     "id": "papua-selatan",
+     "name": "South Papua",
+     "votes": [
+      41906,
+      162852,
+      110003
+     ]
+    },
+    {
+     "id": null,
+     "name": "Overseas",
+     "votes": [
+      125110,
+      427871,
+      118385
+     ]
+    }
+   ]
+  },
+  "registered": 204422181,
+  "rows": [
+   {
+    "name": "Prabowo Subianto",
+    "party": "Gerindra Party",
+    "runningMate": "Gibran Rakabuming",
+    "share": 0.5858623290652188,
+    "votes": 96214691
+   },
+   {
+    "name": "Anies Baswedan",
+    "party": "Independent",
+    "runningMate": "Muhaimin Iskandar",
+    "share": 0.249482652034929,
+    "votes": 40971906
+   },
+   {
+    "name": "Ganjar Pranowo",
+    "party": "Indonesian Democratic Party of Struggle",
+    "runningMate": "Mahfud MD",
+    "share": 0.16465501889985218,
+    "votes": 27040878
+   }
+  ],
+  "source": {
+   "title": "2024 Indonesian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?title=2024_Indonesian_presidential_election&oldid=1389207876"
+  },
+  "turnout": 0.823893034386518,
+  "valid": 164227475,
+  "year": 2024
+ }
+]

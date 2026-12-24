@@ -1,0 +1,60 @@
+[
+ {
+  "appointed": null,
+  "cast": 691,
+  "date": "20 October 1999",
+  "elected": null,
+  "id": "sel1999-president",
+  "invalid": 5,
+  "office": "President",
+  "registered": 700,
+  "rows": [
+   {
+    "name": "Abdurrahman Wahid",
+    "party": "373",
+    "runningMate": "National Awakening Party",
+    "votes": 373
+   },
+   {
+    "name": "Megawati Sukarnoputri",
+    "party": "313",
+    "runningMate": "Indonesian Democratic Party of Struggle",
+    "votes": 313
+   }
+  ],
+  "source": {
+   "title": "1999 Indonesian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1999_Indonesian_presidential_election&oldid=1367703641"
+  },
+  "valid": 686
+ },
+ {
+  "appointed": null,
+  "cast": 685,
+  "date": "21 October 1999",
+  "elected": null,
+  "id": "sel1999-vice",
+  "invalid": 5,
+  "office": "Vice-President",
+  "registered": 700,
+  "rows": [
+   {
+    "name": "Megawati Sukarnoputri",
+    "party": "396",
+    "runningMate": "Indonesian Democratic Party of Struggle",
+    "votes": 396
+   },
+   {
+    "name": "Hamzah Haz",
+    "party": "284",
+    "runningMate": "United Development Party",
+    "votes": 284
+   }
+  ],
+  "source": {
+   "title": "1999 Indonesian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?title=1999_Indonesian_presidential_election&oldid=1367703641"
+  },
+  "valid": 680
+ }
+]
