@@ -8,6 +8,7 @@ import re
 import sys
 
 from scripts.rules.allocation import eligible_parties, sainte_lague
+from scripts.site_data import search_index, summary, with_allocation
 from scripts.sources import candidate_annex, determination, kpu_2024, pdf_text, transcription
 
 ROOT = kpu_2024.ROOT
@@ -94,7 +95,10 @@ def assemble(blocks, unresolved, districts, parties, config):
                     for c in block.candidates
                 ] if block else None,
             })
-        records.append({"id": _slug(district.name), "name": district.name,
+        # The annex spelling is preferred: the determination can split words.
+        name = next((b.district for (key, _), b in by_block.items() if key == _key(district.name)),
+                    district.name)
+        records.append({"id": _slug(name), "name": name,
                         "magnitude": district.magnitude, "parties": rows})
 
         if len(totals) == len(parties):  # never allocate from a partial set of votes
@@ -158,8 +162,11 @@ def main():
     report["findings"] += first
     report["documentVersion"] = "amended: Decision 360/2024 as changed by 1060/2024"
     report["transcribedBlocks"] = sum(len(blocks) for blocks in typed.values())
+    eligible = eligible_parties(config["nationalVotes"], config["thresholdBasisPoints"])
     for record in records:
-        _write(OUTPUT / "district" / f"{record['id']}.json", record)
+        _write(OUTPUT / "district" / f"{record['id']}.json", with_allocation(record, eligible))
+    _write(OUTPUT / "summary.json", summary(records, parties, config, report))
+    _write(OUTPUT / "search.json", search_index(records))
     _write(OUTPUT / "validation-report.json", report)
     errors = sum(f["severity"] == "error" for f in report["findings"])
     print(f"districts {report['districts']}, seats {report['seats']}, allocation checked "

@@ -37,7 +37,9 @@ def parse(text):
     blocks, district, current, columns_seen = [], None, None, False
     for line in text.splitlines():
         if match := DISTRICT.search(line):
-            district = " ".join(match[1].split())
+            words = match[1].split()
+            spaced = len(words) > 2 and all(len(w) == 1 for w in words)
+            district = ("" if spaced else " ").join(words)
         elif match := PARTY.match(line):
             # An overprinted line ends in column labels, not votes.
             rest = match[2].removesuffix("PERINGKAT").rstrip()

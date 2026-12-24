@@ -96,6 +96,10 @@ class ParseTest(unittest.TestCase):
         text = "DAERAH PEMILIHAN : CONTOH I\n24.  Partai Contoh  1\n1.  CALON SATU  609  II*\nTOTAL SUARA  610\n"
         self.assertEqual(check_block(parse(text)[0]), [])
 
+    def test_a_letter_spaced_district_name_is_closed_up(self):
+        text = "DAERAH PEMILIHAN : C O N T O H\n1.  Partai Contoh  1\nTOTAL SUARA  1\n"
+        self.assertEqual(parse(text)[0].district, "CONTOH")
+
 
 OVERLAID = """
                      DAERAH PEMILIHAN                 : CONTOH I
