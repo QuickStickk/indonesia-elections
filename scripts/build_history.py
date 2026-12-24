@@ -12,6 +12,7 @@ from pathlib import Path
 from scripts.history_view import derive
 from scripts.sources import wiki_results
 from scripts.sources.html_tables import tables
+from scripts.verify import compare
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "research-cache" / "wikipedia"
@@ -62,6 +63,7 @@ def main():
         query = urllib.parse.urlencode({"title": entry["title"].replace(" ", "_"), "oldid": entry["revision"]})
         return {"title": entry["title"], "url": f"{lock['site']}/w/index.php?{query}"}
 
+    official = _load("official/figures.json")
     elections = []
     for item in config["legislative"] + config["presidential"]:
         result = wiki_results.national(rows(item["page"], item["table"]), item.get("column"))
@@ -93,6 +95,10 @@ def main():
                 if total != wiki_results.number(row[-1]):
                     record["findings"].append(f"Provincial council seats for {row[0]} add to {total}, "
                                               f"the stated total is {row[-1]}.")
+        figures = official.get(record["id"])
+        record["check"] = compare(record, figures)
+        if figures:
+            record["check"].update(documents=figures["documents"], note=figures.get("note"))
         elections.append(derive(record))
 
     selections = [{**{k: item[k] for k in ("id", "date", "office")}, "source": source(item["page"]),

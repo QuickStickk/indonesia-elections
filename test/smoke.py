@@ -32,9 +32,13 @@ def history(folder):
             "registered": None, "turnout": None, "elected": None, "appointed": None, "valid": 10}
     write(folder / "elections.json", [
         {**base, "id": "leg1971", "year": 1971, "kind": "legislative", "body": "DPR", "context": "new-order",
+         "check": {"status": "differs", "matched": 1, "unchecked": ["Invalid ballots"], "note": None,
+                   "differs": [{"item": "Partai Lama votes", "shown": 10, "official": 12}],
+                   "documents": [{"title": "Sample decision", "url": "https://example.org/d.pdf", "pages": "3"}]},
          "appointed": 1, "elected": 2,
          "rows": [{"name": "Partai Lama", "votes": 10, "share": 1.0, "seats": 2, "appointed": 1}]},
         {**base, "id": "pres2024", "year": 2024, "kind": "presidential", "label": "2024", "map": True,
+         "check": {"status": "not checked", "matched": 0, "differs": [], "unchecked": ["Valid votes"]},
          "rows": [{"name": "Ani", "runningMate": "Budi", "party": "X", "votes": 10, "share": 1.0}],
          "provinces": {"candidates": ["Ani"], "rows": [{"name": "Contoh", "id": "contoh", "votes": [10]}]}},
     ])
@@ -73,11 +77,15 @@ def check(page, base):
     expect(page.locator("#view")).to_contain_text("not freely competitive")
     expect(page.locator("#view")).to_contain_text("appointed")
     expect(page.locator("#view")).to_contain_text("Partai Lama")
+    expect(page.locator("table.differences")).to_contain_text("12")
+    expect(page.locator("#view")).to_contain_text("Sample decision")
+    expect(page.locator("#view")).to_contain_text("Not compared: Invalid ballots")
 
     page.goto(base + "#/president")
     expect(page.locator("#view")).to_contain_text("not popular votes")
     page.get_by_role("link", name="President 2024").click()
     expect(page.locator("#view")).to_contain_text("Ani and Budi")
+    expect(page.locator("#view")).to_contain_text("Not checked against an official document")
     expect(page.locator("svg.map path")).to_have_count(1)
 
     page.goto(base + "#/regional")
