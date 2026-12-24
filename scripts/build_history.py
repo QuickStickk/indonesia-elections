@@ -130,7 +130,8 @@ def main():
         figures = official.get(record["id"])
         record["check"] = compare(record, figures)
         if figures:
-            record["check"].update(documents=figures["documents"], note=figures.get("note"))
+            record["check"].update(documents=figures["documents"], note=figures.get("note"),
+                                   reports=figures.get("reports", []))
         elections.append(derive(record))
 
     selections = [{**{k: item[k] for k in ("id", "date", "office")}, "source": source(item["page"]),

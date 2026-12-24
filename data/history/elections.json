@@ -36,7 +36,12 @@
    ],
    "matched": 54,
    "note": null,
+   "reports": [],
    "status": "differs",
+   "sums": {
+    "official": false,
+    "shown": true
+   },
    "unchecked": [
     "Other parties and independents seats",
     "Registered voters"
@@ -2103,7 +2108,12 @@
    ],
    "matched": 70,
    "note": null,
-   "status": "matches",
+   "reports": [],
+   "status": "partly checked",
+   "sums": {
+    "official": true,
+    "shown": true
+   },
    "unchecked": [
     "Other parties seats"
    ]
@@ -3863,7 +3873,12 @@
    ],
    "matched": 18,
    "note": "The booklet's stated total differs from the sum of the site's party figures.",
+   "reports": [],
    "status": "differs",
+   "sums": {
+    "official": false,
+    "shown": true
+   },
    "unchecked": [
     "League of Supporters of Indonesian Independence seats",
     "Murba Party seats",
@@ -5234,7 +5249,12 @@
    ],
    "matched": 7,
    "note": null,
-   "status": "matches",
+   "reports": [],
+   "status": "partly checked",
+   "sums": {
+    "official": true,
+    "shown": true
+   },
    "unchecked": [
     "Registered voters"
    ]
@@ -6080,7 +6100,12 @@
    ],
    "matched": 7,
    "note": null,
-   "status": "matches",
+   "reports": [],
+   "status": "partly checked",
+   "sums": {
+    "official": true,
+    "shown": true
+   },
    "unchecked": [
     "Registered voters"
    ]
@@ -6923,7 +6948,12 @@
    ],
    "matched": 7,
    "note": null,
-   "status": "matches",
+   "reports": [],
+   "status": "partly checked",
+   "sums": {
+    "official": true,
+    "shown": true
+   },
    "unchecked": [
     "Registered voters"
    ]
@@ -7766,7 +7796,12 @@
    ],
    "matched": 7,
    "note": null,
-   "status": "matches",
+   "reports": [],
+   "status": "partly checked",
+   "sums": {
+    "official": true,
+    "shown": true
+   },
    "unchecked": [
     "Registered voters"
    ]
@@ -8397,7 +8432,12 @@
    ],
    "matched": 6,
    "note": null,
+   "reports": [],
    "status": "differs",
+   "sums": {
+    "official": false,
+    "shown": true
+   },
    "unchecked": [
     "Registered voters"
    ]
@@ -9053,7 +9093,12 @@
    ],
    "matched": 64,
    "note": null,
+   "reports": [],
    "status": "differs",
+   "sums": {
+    "official": false,
+    "shown": true
+   },
    "unchecked": [
     "Indonesian National Party – Supeni seats",
     "Indonesian National Christian Party seats",
@@ -11139,7 +11184,17 @@
    ],
    "matched": 24,
    "note": "Every party figure and the total differ. The booklet does not say which stage of counting it reports.",
+   "reports": [
+    {
+     "title": "detikNews, contemporary report of the announced result (5 May 2004): agrees with the figures shown",
+     "url": "https://news.detik.com/berita/d-155421/inilah-hasil-pemilu-legislatif-2004"
+    }
+   ],
    "status": "differs",
+   "sums": {
+    "official": true,
+    "shown": true
+   },
    "unchecked": [
     "Invalid ballots",
     "Registered voters"
@@ -12902,7 +12957,12 @@
    ],
    "matched": 78,
    "note": null,
-   "status": "matches",
+   "reports": [],
+   "status": "partly checked",
+   "sums": {
+    "official": true,
+    "shown": true
+   },
    "unchecked": [
     "Registered voters"
    ]
@@ -14289,7 +14349,12 @@
    ],
    "matched": 14,
    "note": "KPU's 2019 book gives different 2014 totals again: 124,972,491 valid and 14,601,436 invalid.",
+   "reports": [],
    "status": "differs",
+   "sums": {
+    "official": false,
+    "shown": true
+   },
    "unchecked": [
     "Indonesian Democratic Party of Struggle seats",
     "Golkar seats",
@@ -15660,7 +15725,12 @@
    ],
    "matched": 27,
    "note": "Page 20 of the book gives 10,876,057 for Partai Demokrat.",
+   "reports": [],
    "status": "differs",
+   "sums": {
+    "official": false,
+    "shown": true
+   },
    "unchecked": [
     "Perindo Party seats",
     "Berkarya Party seats",
@@ -17869,7 +17939,17 @@
    ],
    "matched": 0,
    "note": "The booklet does not say which count it reports. One of its percentages is misprinted (13.05% beside 3,276,001 votes, where its other figures imply 3.05%).",
+   "reports": [
+    {
+     "title": "Hukumonline, contemporary report of the announced result (27 July 2004): agrees with the figures shown, apart from one digit of Megawati's total",
+     "url": "https://www.hukumonline.com/berita/a/hasil-akhir-pilpres-ditetapkan-sbyjk-dan-megahasyim-ke-putaran-ii-hol10821/"
+    }
+   ],
    "status": "differs",
+   "sums": {
+    "official": null,
+    "shown": true
+   },
    "unchecked": [
     "Valid votes",
     "Invalid ballots",
@@ -18759,7 +18839,12 @@
    ],
    "matched": 2,
    "note": null,
-   "status": "matches",
+   "reports": [],
+   "status": "partly checked",
+   "sums": {
+    "official": null,
+    "shown": true
+   },
    "unchecked": [
     "Valid votes",
     "Invalid ballots",
@@ -19432,7 +19517,12 @@
    ],
    "matched": 5,
    "note": null,
-   "status": "matches",
+   "reports": [],
+   "status": "partly checked",
+   "sums": {
+    "official": true,
+    "shown": true
+   },
    "unchecked": [
     "Registered voters"
    ]
@@ -20189,7 +20279,12 @@
    ],
    "matched": 5,
    "note": null,
+   "reports": [],
    "status": "matches",
+   "sums": {
+    "official": true,
+    "shown": true
+   },
    "unchecked": []
   },
   "date": "9 July 2014",
@@ -20867,7 +20962,12 @@
    ],
    "matched": 5,
    "note": null,
+   "reports": [],
    "status": "matches",
+   "sums": {
+    "official": true,
+    "shown": true
+   },
    "unchecked": []
   },
   "date": "17 April 2019",
@@ -21562,7 +21662,12 @@
    ],
    "matched": 3,
    "note": null,
-   "status": "matches",
+   "reports": [],
+   "status": "partly checked",
+   "sums": {
+    "official": null,
+    "shown": true
+   },
    "unchecked": [
     "Valid votes",
     "Invalid ballots",
