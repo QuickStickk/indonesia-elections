@@ -26,6 +26,24 @@ def write(path, value):
     path.write_text(json.dumps(value), encoding="utf-8")
 
 
+def history(folder):
+    source = {"title": "Sample", "url": "https://example.org/"}
+    base = {"year": 2000, "date": "1 May 2000", "source": source, "findings": [], "invalid": None,
+            "registered": None, "turnout": None, "elected": None, "appointed": None, "valid": 10}
+    write(folder / "elections.json", [
+        {**base, "id": "leg1971", "year": 1971, "kind": "legislative", "body": "DPR", "context": "new-order",
+         "appointed": 1, "elected": 2,
+         "rows": [{"name": "Partai Lama", "votes": 10, "share": 1.0, "seats": 2, "appointed": 1}]},
+        {**base, "id": "pres2024", "year": 2024, "kind": "presidential", "label": "2024", "map": True,
+         "rows": [{"name": "Ani", "runningMate": "Budi", "party": "X", "votes": 10, "share": 1.0}],
+         "provinces": {"candidates": ["Ani"], "rows": [{"name": "Contoh", "id": "contoh", "votes": [10]}]}},
+    ])
+    write(folder / "selections.json", [{**base, "id": "sel", "office": "President", "rows": [
+        {"name": "Citra", "runningMate": "", "party": "Y", "votes": 3}]}])
+    write(folder / "regional.json", {"source": source, "mayors": [], "regents": [],
+                                     "governors": [{"region": "Contoh", "elected": "Dewi (Z)", "note": ""}]})
+
+
 def fixture(folder):
     records, report = run()
     parties = [{**p, "shortName": p["name"]} for p in PARTIES]
@@ -33,6 +51,8 @@ def fixture(folder):
     write(folder / "search.json", search_index(records))
     for record in records:
         write(folder / "district" / f"{record['id']}.json", with_allocation(record, {"satu", "dua"}))
+    write(folder / "provinces.json", {"viewBox": [0, 0, 10, 10], "districts": {
+        "contoh": {"path": "M1 1l8 0 0 8z", "box": [1, 1, 8, 8]}}})
     write(folder / "map.json", {"derivation": "C", "viewBox": [0, 0, 10, 10], "districts": {
         "contoh-i": {"path": "M1 1l8 0 0 8z", "box": [1, 1, 8, 8]}}})
 
@@ -47,6 +67,23 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
 
 def check(page, base):
     page.goto(base)
+    expect(page.locator("h1")).to_have_text("Indonesia's national elections, 1955 to 2024")
+    expect(page.locator("table.overview").first).to_contain_text("2 of 2")
+    page.get_by_role("link", name="DPR 1971").click()
+    expect(page.locator("#view")).to_contain_text("not freely competitive")
+    expect(page.locator("#view")).to_contain_text("appointed")
+    expect(page.locator("#view")).to_contain_text("Partai Lama")
+
+    page.goto(base + "#/president")
+    expect(page.locator("#view")).to_contain_text("not popular votes")
+    page.get_by_role("link", name="President 2024").click()
+    expect(page.locator("#view")).to_contain_text("Ani and Budi")
+    expect(page.locator("svg.map path")).to_have_count(1)
+
+    page.goto(base + "#/regional")
+    expect(page.locator("#view")).to_contain_text("Dewi (Z)")
+
+    page.goto(base + "#/dpr-2024")
     expect(page.locator("h1")).to_have_text("DPR election, 14 February 2024")
     expect(page.locator("#view")).to_contain_text("2 seats")
     expect(page.locator(".hemicycle circle")).to_have_count(2)
@@ -70,20 +107,21 @@ def check(page, base):
     shape.press("Enter")
     expect(page.locator("h1")).to_contain_text("CONTOH I")
 
-    page.get_by_role("link", name="Search").click()
+    page.get_by_role("link", name="Candidates").click()
     page.get_by_label("Candidate name").fill("c")
     expect(page.locator("#results li")).to_have_count(1)
 
     page.get_by_role("link", name="About").click()
     expect(page.locator("#view")).to_contain_text("not affiliated")
     expect(page.locator("#view")).to_contain_text("has not approved")
+    expect(page.locator("#view")).to_contain_text("CC BY-SA 4.0")
 
     before = page.evaluate("document.documentElement.dataset.theme || ''")
     page.get_by_role("button", name="Switch colour theme").click()
     assert page.evaluate("document.documentElement.dataset.theme") != before
 
     page.set_viewport_size({"width": 360, "height": 740})
-    for route in ("", "#/map", "#/districts", "#/district/contoh-i"):
+    for route in ("", "#/president", "#/regional", "#/election/leg1971", "#/election/pres2024", "#/dpr-2024", "#/map", "#/districts", "#/district/contoh-i"):
         page.goto(base + route)
         expect(page.locator("h1")).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth") <= 360, route
@@ -96,7 +134,8 @@ def main():
     with tempfile.TemporaryDirectory() as folder:
         root = Path(folder)
         fixture(root / "data")
-        assemble_site(root / "data", root / "www" / "indonesia-elections")
+        history(root / "history")
+        assemble_site(root / "data", root / "www" / "indonesia-elections", root / "history")
         handler = functools.partial(Quiet, directory=str(root / "www"))
         server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
         threading.Thread(target=server.serve_forever, daemon=True).start()

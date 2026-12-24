@@ -1,0 +1,263 @@
+{
+ "legislative": [
+  {
+   "id": "leg1955",
+   "kind": "legislative",
+   "year": 1955,
+   "date": "29 September 1955",
+   "page": "leg1955",
+   "table": 3,
+   "body": "DPR"
+  },
+  {
+   "id": "kon1955",
+   "kind": "legislative",
+   "year": 1955,
+   "date": "15 December 1955",
+   "page": "kon1955",
+   "table": 4,
+   "body": "Konstituante"
+  },
+  {
+   "id": "leg1971",
+   "kind": "legislative",
+   "year": 1971,
+   "date": "3 July 1971",
+   "page": "leg1971",
+   "table": 4,
+   "body": "DPR",
+   "context": "new-order"
+  },
+  {
+   "id": "leg1977",
+   "kind": "legislative",
+   "year": 1977,
+   "date": "2 May 1977",
+   "page": "leg1977",
+   "table": 4,
+   "body": "DPR",
+   "context": "new-order"
+  },
+  {
+   "id": "leg1982",
+   "kind": "legislative",
+   "year": 1982,
+   "date": "4 May 1982",
+   "page": "leg1982",
+   "table": 4,
+   "body": "DPR",
+   "context": "new-order"
+  },
+  {
+   "id": "leg1987",
+   "kind": "legislative",
+   "year": 1987,
+   "date": "23 April 1987",
+   "page": "leg1987",
+   "table": 7,
+   "body": "DPR",
+   "context": "new-order"
+  },
+  {
+   "id": "leg1992",
+   "kind": "legislative",
+   "year": 1992,
+   "date": "9 June 1992",
+   "page": "leg1992",
+   "table": 3,
+   "body": "DPR",
+   "context": "new-order"
+  },
+  {
+   "id": "leg1997",
+   "kind": "legislative",
+   "year": 1997,
+   "date": "29 May 1997",
+   "page": "leg1997",
+   "table": 5,
+   "body": "DPR",
+   "context": "new-order"
+  },
+  {
+   "id": "leg1999",
+   "kind": "legislative",
+   "year": 1999,
+   "date": "7 June 1999",
+   "page": "leg1999",
+   "table": 5,
+   "body": "DPR"
+  },
+  {
+   "id": "leg2004",
+   "kind": "legislative",
+   "year": 2004,
+   "date": "5 April 2004",
+   "page": "leg2004",
+   "table": 5,
+   "body": "DPR"
+  },
+  {
+   "id": "leg2009",
+   "kind": "legislative",
+   "year": 2009,
+   "date": "9 April 2009",
+   "page": "leg2009",
+   "table": 6,
+   "body": "DPR"
+  },
+  {
+   "id": "leg2014",
+   "kind": "legislative",
+   "year": 2014,
+   "date": "9 April 2014",
+   "page": "leg2014",
+   "table": 10,
+   "body": "DPR"
+  },
+  {
+   "id": "leg2019",
+   "kind": "legislative",
+   "year": 2019,
+   "date": "17 April 2019",
+   "page": "leg2019",
+   "table": 23,
+   "body": "DPR",
+   "provinceSeats": 24,
+   "councilSeats": 25
+  }
+ ],
+ "presidential": [
+  {
+   "id": "pres2004-1",
+   "page": "pres2004",
+   "year": 2004,
+   "date": "5 July 2004",
+   "table": 9,
+   "column": 4,
+   "provinces": 10,
+   "label": "2004, first round"
+  },
+  {
+   "id": "pres2004-2",
+   "page": "pres2004",
+   "year": 2004,
+   "date": "20 September 2004",
+   "table": 9,
+   "column": 6,
+   "provinces": 11,
+   "label": "2004, second round"
+  },
+  {
+   "id": "pres2009",
+   "page": "pres2009",
+   "year": 2009,
+   "date": "8 July 2009",
+   "table": 7,
+   "provinces": 8,
+   "label": "2009"
+  },
+  {
+   "id": "pres2014",
+   "page": "pres2014",
+   "year": 2014,
+   "date": "9 July 2014",
+   "table": 11,
+   "provinces": 12,
+   "overseas": 13,
+   "label": "2014"
+  },
+  {
+   "id": "pres2019",
+   "page": "pres2019",
+   "year": 2019,
+   "date": "17 April 2019",
+   "table": 19,
+   "provinces": 20,
+   "label": "2019"
+  },
+  {
+   "id": "pres2024",
+   "page": "pres2024",
+   "year": 2024,
+   "date": "14 February 2024",
+   "table": 9,
+   "provinces": 10,
+   "label": "2024",
+   "map": true
+  }
+ ],
+ "selections": [
+  {
+   "id": "sel1999-president",
+   "page": "pres1999",
+   "date": "20 October 1999",
+   "table": 7,
+   "office": "President"
+  },
+  {
+   "id": "sel1999-vice",
+   "page": "pres1999",
+   "date": "21 October 1999",
+   "table": 8,
+   "office": "Vice-President"
+  }
+ ],
+ "regional": {
+  "page": "gov2024",
+  "governors": [
+   4
+  ],
+  "mayors": [
+   5
+  ],
+  "regents": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "provinceIds2024": {
+  "Aceh": "aceh",
+  "North Sumatra": "sumatera-utara",
+  "West Sumatra": "sumatera-barat",
+  "Riau": "riau",
+  "Jambi": "jambi",
+  "South Sumatra": "sumatera-selatan",
+  "Bengkulu": "bengkulu",
+  "Lampung": "lampung",
+  "Bangka Belitung": "kepulauan-bangka-belitung",
+  "Riau Islands": "kepulauan-riau",
+  "Banten": "banten",
+  "Jakarta": "dki-jakarta",
+  "West Java": "jawa-barat",
+  "Central Java": "jawa-tengah",
+  "Yogyakarta": "daerah-istimewa-yogyakarta",
+  "East Java": "jawa-timur",
+  "West Kalimantan": "kalimantan-barat",
+  "Central Kalimantan": "kalimantan-tengah",
+  "South Kalimantan": "kalimantan-selatan",
+  "East Kalimantan": "kalimantan-timur",
+  "North Kalimantan": "kalimantan-utara",
+  "Bali": "bali",
+  "West Nusa Tenggara": "nusa-tenggara-barat",
+  "East Nusa Tenggara": "nusa-tenggara-timur",
+  "North Sulawesi": "sulawesi-utara",
+  "Gorontalo": "gorontalo",
+  "Central Sulawesi": "sulawesi-tengah",
+  "Southeast Sulawesi": "sulawesi-tenggara",
+  "West Sulawesi": "sulawesi-barat",
+  "South Sulawesi": "sulawesi-selatan",
+  "Maluku": "maluku",
+  "North Maluku": "maluku-utara",
+  "Papua": "papua",
+  "West Papua": "papua-barat",
+  "Southwest Papua": "papua-barat-daya",
+  "Central Papua": "papua-tengah",
+  "Highland Papua": "papua-pegunungan",
+  "South Papua": "papua-selatan"
+ }
+}

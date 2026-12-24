@@ -1,13 +1,14 @@
 import { el } from "./dom.js";
 import * as views from "./views.js";
 import { map } from "./map.js";
+import * as history from "./history.js";
 
 const view = document.getElementById("view");
 const cache = new Map();
 
 function load(path) {
   if (!cache.has(path)) {
-    cache.set(path, fetch(`data/dpr-2024/${path}`).then((response) => {
+    cache.set(path, fetch(`data/${path}`).then((response) => {
       if (!response.ok) throw new Error(`${response.status} ${path}`);
       return response.json();
     }).catch((error) => { cache.delete(path); throw error; }));
@@ -16,13 +17,21 @@ function load(path) {
 }
 
 async function content(route) {
-  const summary = await load("summary.json");
-  const names = Object.fromEntries(summary.parties.map((p) => [p.id, p]));
   const [page, id] = route;
-  if (page === "map") return map(await load("map.json"), summary, names);
+  if (!page) return history.overview(await load("history/elections.json"), await load("dpr-2024/summary.json"));
+  if (page === "president") return history.president(await load("history/elections.json"), await load("history/selections.json"));
+  if (page === "regional") return history.regional(await load("history/regional.json"));
+  if (page === "election") {
+    const record = (await load("history/elections.json")).find((e) => e.id === id);
+    if (!record) throw new Error(`unknown election ${id}`);
+    return history.election(record, record.map ? await load("dpr-2024/provinces.json") : null);
+  }
+  const summary = await load("dpr-2024/summary.json");
+  const names = Object.fromEntries(summary.parties.map((p) => [p.id, p]));
+  if (page === "map") return map(await load("dpr-2024/map.json"), summary, names);
   if (page === "districts") return views.districtList(summary, names);
-  if (page === "district" && /^[a-z0-9-]+$/.test(id ?? "")) return views.district(await load(`district/${id}.json`), names);
-  if (page === "search") return views.search(await load("search.json"), summary, names);
+  if (page === "district" && /^[a-z0-9-]+$/.test(id ?? "")) return views.district(await load(`dpr-2024/district/${id}.json`), names);
+  if (page === "search") return views.search(await load("dpr-2024/search.json"), summary, names);
   if (page === "about") return views.about(summary);
   return views.national(summary);
 }

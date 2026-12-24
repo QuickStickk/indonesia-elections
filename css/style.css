@@ -35,6 +35,7 @@ button, input, select { font: inherit; color: inherit; background: var(--surface
 button, select { cursor: pointer; }
 input { width: 100%; max-width: 28rem; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+main:focus-visible { outline: none; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: 0.5rem; background: var(--surface); padding: 0.5rem; }
 footer { color: var(--muted); font-size: 0.875rem; border-top: 1px solid var(--line); }
@@ -72,4 +73,6 @@ summary { cursor: pointer; }
 .map path { stroke: var(--surface); stroke-width: 0.75; }
 .map a:hover path, .map a:focus path { stroke: var(--text); stroke-width: 2; }
 .readout { font-weight: 600; min-height: 1.5rem; margin: 0.5rem 0; text-align: center; }
+.bar.accent { background: var(--accent); }
+.warning { border-left: 4px solid var(--series-2); }
 @media (max-width: 30rem) { .hide-narrow { display: none; } }
