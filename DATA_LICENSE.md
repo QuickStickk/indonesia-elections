@@ -60,6 +60,10 @@ On 24 December 2026 the repository owner decided to publish the DPR 2024 figures
 
 `data/official/figures.json` holds vote, seat and ballot figures typed or parsed from S172-S176, with page references and file hashes. The documents themselves are not committed, and no reuse licence for them has been found. The G040 decision of 24 December 2026 named DPR 2024 only. Later the same day the owner left the decision on these figures to the coding agent, which chose to publish the figures, with citations, but not the documents. KPU has not approved this.
 
+## Province vote shares typed from pemilu.asia
+
+`data/transcriptions/pemilu-asia.json`, and the province figures for the elections of 1955 and 1971 to 1987 in `data/history/elections.json`, are typed from chart images at S177. The site shows a copyright notice and no reuse licence was found. These figures are not covered by the MIT licence or by CC BY-SA 4.0. The chart images are not copied. Publishing them is a risk the project has chosen to take (G061).
+
 ## Historical data from Wikipedia
 
 `data/history/` is extracted from English Wikipedia articles at fixed revisions (S171) and is licensed CC BY-SA 4.0, with attribution and a link on each page and the changes stated. Facts were not copied into the DPR 2024 data, and no ODbL material is combined with it. This covers the earlier instruction not to import tables without an attribution and share-alike review.

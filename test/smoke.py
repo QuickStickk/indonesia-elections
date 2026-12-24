@@ -40,6 +40,12 @@ def history(folder):
          "provinces": {"measure": "seats", "candidates": ["PL", "PB"], "parties": ["Golkar", "United Development Party"],
                        "rows": [{"name": "Contoh", "id": "contoh", "ids": ["contoh"], "votes": [1, 1], "share": [0.5, 0.5], "lead": [0, 1]},
                                 {"name": "Jauh", "ids": [], "votes": [2, 0], "share": [1.0, 0.0], "lead": [0]}]}},
+        {**base, "id": "leg1977", "year": 1977, "kind": "legislative", "body": "DPR", "rows": [
+            {"name": "Golkar", "votes": 10, "share": 1.0, "seats": 1}],
+         "provinces": {"measure": "percent", "candidates": ["Golkar"], "parties": ["Golkar"],
+                       "source": {"title": "Sample charts", "url": "https://example.org/c"},
+                       "rows": [{"name": "Contoh", "id": "contoh", "ids": ["contoh"], "votes": [66], "share": [0.66],
+                                 "lead": [0], "includes": "Tetangga"}]}},
         {**base, "id": "pres2024", "year": 2024, "kind": "presidential", "label": "2024",
          "check": {"status": "not checked", "matched": 0, "differs": [], "unchecked": ["Valid votes"]},
          "rows": [{"name": "Ani", "runningMate": "Budi", "party": "X", "votes": 10, "share": 1.0}],
@@ -77,6 +83,12 @@ def check(page, base):
     page.goto(base)
     expect(page.locator("h1")).to_have_text("Indonesia's national elections, 1955 to 2024")
     expect(page.locator("table.overview").first).to_contain_text("2 of 2")
+    page.goto(f"{base}#/election/leg1977")
+    page.locator("svg.map a").press("Enter")
+    expect(page.locator("aside.card")).to_contain_text("66%")
+    expect(page.locator("aside.card")).to_contain_text("still include Tetangga")
+    expect(page.locator("aside.card")).to_contain_text("Sample charts")
+    page.goto(base)
     page.get_by_role("link", name="DPR 1971").click()
     expect(page.locator("#view")).to_contain_text("not freely competitive")
     expect(page.locator("#view")).to_contain_text("appointed")

@@ -9,7 +9,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from scripts.history_view import areas_to_current, derive, leaders
+from scripts.history_view import areas_to_current, derive, leaders, percentage_areas
 from scripts.sources import wiki_results
 from scripts.sources.html_tables import tables
 from scripts.verify import compare
@@ -93,8 +93,15 @@ def main():
         query = urllib.parse.urlencode({"title": entry["title"].replace(" ", "_"), "oldid": entry["revision"]})
         return {"title": entry["title"], "url": f"{lock['site']}/w/index.php?{query}"}
 
-    official = _load("official/figures.json")
     shapes = _load("dpr-2024/provinces.json")["districts"]
+    shapes_slugs = sorted(shapes)
+    official = _load("official/figures.json")
+    charts = _load("transcriptions/pemilu-asia.json")
+    province_names = {}
+    for name, slug in config["provinceIds"].items():
+        province_names.setdefault(slug, name)
+    for slug in shapes_slugs:
+        province_names.setdefault(slug, slug.replace("-", " ").title())
     elections = []
     for item in config["legislative"] + config["presidential"]:
         result = wiki_results.national(rows(item["page"], item["table"]), item.get("column"))
@@ -105,6 +112,9 @@ def main():
         record.update(kind=item.get("kind", "presidential"), source=source(item["page"]), **result)
         if "provinces" in item:
             record["provinces"] = _provinces(item, rows, config, shapes, result, findings)
+        elif any(item["id"] in chart["results"] for chart in charts["provinces"].values()):
+            record["provinces"] = {**percentage_areas(charts["provinces"], item["id"], province_names),
+                                   "source": charts["source"]}
         for field in ("councilSeats",):
             if field in item:
                 grid = rows(item["page"], item[field])
