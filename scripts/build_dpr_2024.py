@@ -5,11 +5,10 @@ Output goes to research-cache/, which is ignored, while reuse of KPU figures is 
 """
 import json
 import re
-import subprocess
 import sys
 
 from scripts.rules.allocation import eligible_parties, sainte_lague
-from scripts.sources import candidate_annex, determination, kpu_2024
+from scripts.sources import candidate_annex, determination, kpu_2024, pdf_text, transcription
 
 ROOT = kpu_2024.ROOT
 OUTPUT = ROOT / "research-cache" / "build" / "dpr-2024"
@@ -21,6 +20,17 @@ def _key(district):
 
 def _slug(district):
     return re.sub(r"[^a-z0-9]+", "-", district.lower()).strip("-")
+
+
+def national_findings(blocks, parties, expected, code):
+    """Compare each party's district totals with a published national figure."""
+    findings = []
+    for party in parties:
+        found = sum(b.total for b in blocks if b.party_number == party["number"])
+        if found != expected[party["id"]]:
+            findings.append({"code": code, "severity": "warning", "target": party["id"],
+                             "detail": f"districts sum to {found}, national figure {expected[party['id']]}"})
+    return findings
 
 
 def assemble(blocks, unresolved, districts, parties, config):
@@ -95,21 +105,29 @@ def assemble(blocks, unresolved, districts, parties, config):
             elif {p: n for p, n in result.seats.items() if n} != seats:
                 flag("E03", "warning", district.name, f"calculated {result.seats}, determined {seats}")
 
-    for party_id, expected in config["nationalVotes"].items():
-        found = sum(row["partyTotalVotes"] or 0 for r in records for row in r["parties"]
-                    if row["party"] == party_id)
-        if found != expected:
-            flag("V04", "warning", party_id, f"districts sum to {found}, national figure {expected}")
+    findings += national_findings(blocks, parties, config["nationalVotes"], "V04")
 
     report = {"documentVersion": "first determination", "districts": len(records),
               "seats": total_seats, "allocationChecked": checked, "findings": findings}
     return records, report
 
 
-def extract_text(pdf, mode):
-    result = subprocess.run(["pdftotext", mode, "-enc", "UTF-8", str(pdf), "-"],
-                            capture_output=True, check=True)
-    return result.stdout.decode("utf-8")
+def apply_amendment(original, amended):
+    """Replace whole districts with their amended tables; refuse a partial district."""
+    changed = {}
+    for block in amended:
+        changed.setdefault(_key(block.district), set()).add(block.party_number)
+    for district, parties in changed.items():
+        expected = {b.party_number for b in original if _key(b.district) == district}
+        if parties != expected:
+            raise ValueError(f"amended {district} has {len(parties)} parties, original {len(expected)}")
+    return [b for b in original if _key(b.district) not in changed] + list(amended)
+
+
+def read_tables(path, transcribed):
+    """Blocks from the text layer plus transcribed scan pages, then reconciled."""
+    text, blank = pdf_text.read(path)
+    return (*candidate_annex.reconcile(candidate_annex.parse(text) + transcribed), blank)
 
 
 def _write(path, value):
@@ -121,21 +139,32 @@ def _write(path, value):
 def main():
     parties = json.loads((ROOT / "data/mappings/parties-2024.json").read_text(encoding="utf-8"))
     config = json.loads((ROOT / "data/mappings/dpr-2024-checks.json").read_text(encoding="utf-8"))
+    lock = json.loads(kpu_2024.LOCK.read_text(encoding="utf-8"))
     files = kpu_2024.fetch()
+    typed = transcription.load(kpu_2024.CACHE / "transcribed.json",
+                               {f["name"]: f["sha256"] for f in lock["files"]})
 
-    annex = files["2024kpt360_L3.pdf"]
-    readings = [candidate_annex.parse(extract_text(annex, mode))
-                for mode in ("-layout", "-table", "-simple")]
-    blocks, unresolved = candidate_annex.merge([b for r in readings for b in r], [])
-    districts = determination.parse(extract_text(files["2024kpt1206.pdf"], "-table"))
+    original, unresolved, _ = read_tables(files["2024kpt360_L3.pdf"],
+                                          typed.get("2024kpt360_L3.pdf", []))
+    amended, amended_unresolved, _ = read_tables(files["2024kpt1060.pdf"],
+                                                 typed.get("2024kpt1060.pdf", []))
+    text, _ = pdf_text.read(files["2024kpt1206.pdf"])
+    districts = determination.parse(text)
 
-    records, report = assemble(blocks, unresolved, districts, parties, config)
+    first = national_findings(original, parties, config["nationalVotesFirst"],
+                              "V04-first-determination")
+    current = apply_amendment(original, amended)
+    records, report = assemble(current, unresolved + amended_unresolved, districts, parties, config)
+    report["findings"] += first
+    report["documentVersion"] = "amended: Decision 360/2024 as changed by 1060/2024"
+    report["transcribedBlocks"] = sum(len(blocks) for blocks in typed.values())
     for record in records:
         _write(OUTPUT / "district" / f"{record['id']}.json", record)
     _write(OUTPUT / "validation-report.json", report)
     errors = sum(f["severity"] == "error" for f in report["findings"])
     print(f"districts {report['districts']}, seats {report['seats']}, allocation checked "
-          f"{report['allocationChecked']}, findings {len(report['findings'])}, errors {errors}")
+          f"{report['allocationChecked']}, transcribed blocks {report['transcribedBlocks']}, "
+          f"findings {len(report['findings'])}, errors {errors}")
     return 1 if errors else 0
 
 

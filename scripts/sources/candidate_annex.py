@@ -7,7 +7,7 @@ DISTRICT = re.compile(r"DAERAH PEMILIHAN\s*:\s*(.+?)\s*$")
 # Every party name in the annex starts with "Partai"; some pages overprint the column header on it.
 PARTY = re.compile(r"^\s{0,2}(\d{1,2})\.\s+(?i:Partai)\s+(.*)$")
 TRAILING = re.compile(r"\s{2,}" + NUMBER + r"\s*$")
-CANDIDATE = re.compile(r"^\s*(\d{1,2})[. ]\s*(\S.*?)\s{2,}" + NUMBER + r"(?:\s+[IVXL]+)?\s*$")
+CANDIDATE = re.compile(r"^\s*(\d{1,2})[. ]\s*(\S.*?)\s{2,}" + NUMBER + r"(?:\s+[IVXL]+\*?)?\s*$")
 ALONE = re.compile(r"^\s*" + NUMBER + r"\s*$")
 COLUMNS = "NOMOR, NAMA PARTAI"
 TOTAL = re.compile(r"TOTAL SUARA\s+" + NUMBER + r"(?![\d.,])")
@@ -40,7 +40,8 @@ def parse(text):
             district = " ".join(match[1].split())
         elif match := PARTY.match(line):
             # An overprinted line ends in column labels, not votes.
-            value = None if "SUARA" in match[2] else TRAILING.search(match[2])
+            rest = match[2].removesuffix("PERINGKAT").rstrip()
+            value = None if "SUARA" in rest else TRAILING.search(rest)
             current = Block(district, int(match[1]), _integer(value[1]) if value else None)
             columns_seen = False
             blocks.append(current)
@@ -74,14 +75,14 @@ def check_block(block):
     return problems
 
 
-def merge(primary, secondary):
-    """Combine two extractions. Returns (reconciled blocks, unresolved list).
+def reconcile(blocks):
+    """Return (blocks that add up, unresolved list).
 
-    A block is accepted only if a reading of it adds up and no other reading
-    that adds up disagrees. The district name is taken from `primary`.
+    Repeated blocks for one district and party are accepted only if every one
+    that adds up shows the same figures.
     """
     readings = {}
-    for item in [*primary, *secondary]:
+    for item in blocks:
         key = ("".join(item.district.split()), item.party_number)
         readings.setdefault(key, []).append(item)
     good, unresolved = [], []

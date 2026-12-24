@@ -78,7 +78,7 @@ test/  docs/
 ## Data ingestion
 
 1. **Acquire**: a script downloads each official file to an ignored cache and records URL, date, size and SHA-256. Raw files are not committed while their reuse position is unresolved.
-2. **Extract**: text layers with `pdftotext`; scans need OCR or manual transcription. The output is a reviewed table with page locators.
+2. **Extract**: text layers with a positional PDF reader; scans need OCR or manual transcription. The output is a reviewed table with page locators.
 3. **Reconcile**: rows, columns and carried totals must add (check `V09`) before a table is accepted.
 4. **Normalise**: map labels to party, region and district IDs through reviewed tables.
 5. **Validate and build**: as in [06-data-validation.md](06-data-validation.md).
@@ -104,8 +104,8 @@ Dissolve and topology-preserving simplification are needed. The standard library
 | Need | Recommendation |
 |---|---|
 | Browser | none |
-| Data build | Python 3.12 standard library |
-| PDF text | `pdftotext` from Xpdf 4.06. Its `-table` and `-simple` modes read annex pages that `-layout` misses or clips, and Poppler does not provide them |
+| Data build | Python 3.12 standard library, plus the PDF reader below |
+| PDF text | `pypdfium2` 5.16.0 (BSD-3-Clause and Apache-2.0), pinned in `requirements.txt`, build time only. Text is rebuilt into table rows from its position. It replaced `pdftotext`, whose layout output split or clipped table cells and whose usable modes differ between Xpdf and Poppler |
 | OCR | only if needed, with mandatory reconciliation |
 | Geometry | one of the two options above, build-time only |
 | Tests | `unittest`, `node --test`, Playwright |

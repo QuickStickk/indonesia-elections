@@ -12,7 +12,7 @@ Research cut-off: 24 December 2026. This is the reference case for the first pip
 | Seats | 580 | Verified (sum of district magnitudes and of listed members) | S103 |
 | National parties | 18 | Verified | S102 |
 | National valid votes, as first determined | 151,796,631 | Verified and reconciled | S102 |
-| National valid votes, after court-ordered recapitulation | 151,793,293 | Secondary report of Decision 1050/2024; party figures sum to it | S105 |
+| National valid votes, after court-ordered recapitulation | 151,793,293 | Secondary report of Decision 1050/2024, reconciled with district tables of Decision 1060/2024 | S105 |
 | Parties at or above 4% | 8 | Verified on both versions | S102, S105 |
 | Aceh local parties | 6 expected; they contest only Aceh's regional legislatures | Not verified (G013) | |
 | Registered voters (DPT) | 204,807,222 reported, including overseas | Secondary; Decision 857/2023 not read | S107 |
@@ -90,13 +90,16 @@ Limits: the text layer on pages 1 to 6 is itself derived from scans, so matching
 
 ## Pipeline results
 
-`python -m scripts.build_dpr_2024`, run on 24 December 2026, reading Annex III (S116) three ways and Decision 1206/2024 (S103):
+`python -m scripts.build_dpr_2024`, run on 24 December 2026 with Annex III of Decision 360/2024 (S116), Decision 1060/2024 (S104) and Decision 1206/2024 (S103). The second amendment replaces the candidate tables of Banten II, Jawa Timur IV and Kalimantan Timur.
 
-- 1,501 of the 1,512 party-and-district blocks reconcile: party-only plus candidate votes equals the printed total, and no two readings disagree.
-- 8 blocks do not reconcile and 3 were not found. All 8 are PPP; the 3 are Perindo, PPP and Ummat in Papua Barat Daya.
-- 15 of 18 parties' district totals add exactly to the national figures of the first determination. Perindo, PPP and Ummat fall short by the missing blocks.
-- The determination yields 84 districts, 580 seats and 580 members. Allocation matched in all 75 districts where every party block was available; the other 9 were not checked by the pipeline.
-- 21 elected members' votes differ between the determination and the annex, all in Banten II, Jawa Timur IV and Kalimantan Timur. The determination therefore carries figures from after the court-ordered recapitulation, while the annex holds the first determination.
+- All 1,512 party-and-district blocks reconcile: party-only plus candidate votes equals the printed total. 1,507 are read from the text layer; 5 are on two scanned pages and were transcribed by hand.
+- Before the amendment, all 18 parties' district totals equal the national figures of the first determination (151,796,631).
+- After it, all 18 equal the post-ruling figures (151,793,293). This confirms the figures first taken from S105.
+- 84 districts, 580 seats and 580 elected members. Every member's votes equal the amended candidate table.
+- Sainte-Lague allocation matches the determined party seats in all 84 districts, with no tie.
+- 9,917 candidate records.
+
+The build reported no findings. Limits: the five transcribed blocks depend on one reading of the page images, though each adds to its printed total and the national totals close. Candidate names were not compared letter by letter between documents. Decisions 1050 and 1192 were not parsed.
 
 ## Source files examined
 
@@ -114,7 +117,5 @@ Downloaded from `https://jdih.kpu.go.id/data/data_kepkpu/<file>` on 24 December 
 
 ## Required before publishing DPR 2024
 
-- Obtain district-level party and candidate votes for the amended versions and reconcile them (G010).
-- Extract candidate and party-only votes from the candidate annex (G011).
 - Obtain voter and ballot statistics (G012).
 - Resolve the reuse position for KPU documents (G040).

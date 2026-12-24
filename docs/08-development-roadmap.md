@@ -50,7 +50,7 @@ The requested order is kept with one change: **presidential and DPD 2024 move di
 
 ### Phase 2: DPR 2024 data
 
-Status: started 24 December 2026. First-determination extraction and checks run; 11 party blocks, the amendments and voter statistics remain. Figures stay local pending G040.
+Status: started 24 December 2026. Party, candidate and seat data reconcile for the amended results. Voter and ballot statistics, the region register and published output remain. Figures stay local pending G040.
 
 - **Objective**: a reproducible, validated DPR 2024 dataset.
 - **Dependencies**: owner decision on publishing figures from KPU documents (G040).

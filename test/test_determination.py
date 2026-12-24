@@ -33,6 +33,17 @@ class DeterminationTest(unittest.TestCase):
             ],
         )
 
+    def test_a_name_wrapped_above_and_below_its_row_is_joined(self):
+        text = (
+            "DAERAH PEMILIHAN : CONTOH I\n10  ALOKASI KURSI : 1\n"
+            "Dr. CALON DENGAN NAMA PANJANG, S.H.,\n7.  83.045  1  Partai Contoh\nM.Sc.\n"
+        )
+        (member,) = parse(text)[0].members
+        self.assertEqual(
+            (member.order, member.name, member.votes),
+            (7, "Dr. CALON DENGAN NAMA PANJANG, S.H., M.Sc.", 83045),
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

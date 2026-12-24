@@ -12,14 +12,15 @@ DPR, presidential, DPD, regional head and regional council elections, from 1955 
 
 ## Running the DPR 2024 build
 
-Needs Python 3.12 and `pdftotext` from Xpdf (not Poppler).
+Needs Python 3.12. Use a virtual environment.
 
 ```
+pip install -r requirements.txt
 python -m unittest discover -s test
 python -m scripts.build_dpr_2024
 ```
 
-The build downloads two KPU files, checks them against recorded hashes and writes results and a validation report to `research-cache/`, which Git ignores. Results are not committed because permission to reuse KPU figures is unconfirmed ([draft request](docs/11-kpu-reuse-request.md)).
+The build downloads three KPU files, checks them against recorded hashes and writes results and a validation report to `research-cache/`, which Git ignores. Two scanned pages hold five party blocks with no text layer; they are typed into a local file that is also ignored, so a fresh clone reports those blocks as missing. Results are not committed because permission to reuse KPU figures is unconfirmed ([draft request](docs/11-kpu-reuse-request.md)).
 
 ## Documentation
 

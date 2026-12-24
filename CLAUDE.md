@@ -75,11 +75,12 @@ British English; keep official Indonesian terms with a short gloss at first use.
 ## Testing
 
 ```
+pip install -r requirements.txt         # in a virtual environment
 python -m unittest discover -s test     # unit tests, synthetic inputs, no network
 python -m scripts.build_dpr_2024        # downloads locked KPU files, builds into research-cache/
 ```
 
-The build needs `pdftotext` from **Xpdf** (tested with 4.06) on PATH; Poppler's version lacks the `-table` and `-simple` modes. Keep extracted KPU figures and candidate names out of Git until G040 is closed. Add tests with new code (planned later: `node --test`, a Playwright smoke test). Do not claim a check passed unless it was run. Do not add empty suites, placeholder workflows or badges.
+Scanned pages are typed into `research-cache/kpu-2024/transcribed.json`; without it the build reports the missing blocks. Keep extracted KPU figures and candidate names out of Git until G040 is closed. Add tests with new code (planned later: `node --test`, a Playwright smoke test). Do not claim a check passed unless it was run. Do not add empty suites, placeholder workflows or badges.
 
 ## Git
 

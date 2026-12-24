@@ -54,12 +54,12 @@ Key: **A** available in an official document examined; **X** extracted and recon
 
 | Data | DPR 2024 | DPR 2019 | DPR 2014 | DPR 2009 | DPR 2004 | DPR 1999 | DPR 1971-1997 | 1955 |
 |---|---|---|---|---|---|---|---|---|
-| Candidate names | A | ? | ? | ? | ? | ? | ? | ? |
-| Party-only votes | A | ? | ? | ? | ? | - to check | - to check | ? |
-| Candidate votes | A | ? | ? | ? | ? | - to check | - | ? |
-| Party totals by district | X (first determination) | ? | ? | ? | ? | ? | ? | ? |
+| Candidate names | X | ? | ? | ? | ? | ? | ? | ? |
+| Party-only votes | X | ? | ? | ? | ? | - to check | - to check | ? |
+| Candidate votes | X | ? | ? | ? | ? | - to check | - | ? |
+| Party totals by district | X | ? | ? | ? | ? | ? | ? | ? |
 | National party totals | X | R | R | R | R | R | R | R |
-| Elected members | A | ? | ? | ? | ? | ? | ? | ? |
+| Elected members | X | ? | ? | ? | ? | ? | ? | ? |
 | Registered voters | R | ? | ? | ? | ? | ? | ? | ? |
 | Turnout | R | ? | ? | ? | ? | ? | R | R |
 | Invalid ballots | ? | ? | ? | ? | ? | ? | ? | ? |

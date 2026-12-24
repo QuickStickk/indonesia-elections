@@ -88,6 +88,14 @@ class ParseTest(unittest.TestCase):
             block = parse(OVERLAID.replace("13.300", clipped))[0]
             self.assertIsNone(block.total, clipped)
 
+    def test_a_repeated_column_label_after_the_party_figure_is_ignored(self):
+        text = "DAERAH PEMILIHAN : CONTOH I\n17.  Partai Contoh  13,420  PERINGKAT\nTOTAL SUARA  13,420\n"
+        self.assertEqual(parse(text)[0].party_only, 13420)
+
+    def test_a_rank_marked_as_tied_is_still_a_candidate_line(self):
+        text = "DAERAH PEMILIHAN : CONTOH I\n24.  Partai Contoh  1\n1.  CALON SATU  609  II*\nTOTAL SUARA  610\n"
+        self.assertEqual(check_block(parse(text)[0]), [])
+
 
 OVERLAID = """
                      DAERAH PEMILIHAN                 : CONTOH I

@@ -10,8 +10,8 @@ Position at 24 December 2026. IDs are permanent; numbering has gaps by subject. 
 
 | ID | Gap | Affects | Evidence so far | Missing | Impact | Pri | Resolution | Status |
 |---|---|---|---|---|---|---|---|---|
-| G010 | District votes after amendments | 2024 results | Elected members' votes in Decision 1206 are post-ruling; they differ from the annex for 21 members in three districts | Full amended district and candidate figures | Published votes would be superseded | 1 | Extract Decisions 1050, 1060, 1192 and compare | partly resolved |
-| G011 | Candidate and party-only votes not extracted | 2024 results | 1,501 of 1,512 party blocks extracted and reconciled (S116) | 8 unreconciled and 3 missing blocks | No candidate results | 1 | Write a parser with carried-total checks | partly resolved |
+| G010 | District votes after amendments | 2024 results | Decision 1060 tables for the three recounted districts reconcile to the post-ruling national figures and to member votes in Decision 1206 | None for DPR district results | Published votes would be superseded | 1 | Extract Decisions 1050, 1060, 1192 and compare | closed |
+| G011 | Candidate and party-only votes not extracted | 2024 results | All 1,512 blocks reconciled; 5 transcribed from two scanned pages (S116, S104) | None | No candidate results | 1 | Write a parser with carried-total checks | closed |
 | G012 | Voter and ballot statistics | Turnout, validity | DPT 204,807,222 and turnout from news (S107, S109); two turnout figures | DPT, DPTb, DPK, ballots used, invalid | No turnout can be shown | 1 | Read Decision 857/2023 and district forms | open |
 | G013 | Aceh local parties | Party register | Six expected | Official list | DPRD Aceh coverage | 3 | KPU party determination | open |
 | G014 | Overseas votes not separated | District figures, map notes | DKI Jakarta II confirmed (S140) | Overseas figures | Cannot show overseas component | 2 | Overseas recapitulation annex | open |
@@ -25,7 +25,7 @@ Position at 24 December 2026. IDs are permanent; numbering has gaps by subject. 
 |---|---|---|---|---|---|---|---|---|
 | G021 | MK 80/PUU-XX/2022 on who fixes districts | Legal basis | Search result only | Ruling text | Citation of district authority | 2 | Read the ruling | open |
 | G041 | Statutes read as transcriptions | All rules | pasal.id and similar; some text truncated; amendment items 10-11 of the 2022 regulation missing (S012) | Gazetted texts | A rule could be wrong | 1 | Check each coded rule against official PDFs | open |
-| G042 | Party-total composition and ballot validity rules | Schema, validation | Party-only plus candidate votes equals the total in 1,501 blocks | KPU counting regulation | Wrong handling of marks | 1 | Read the KPU vote-counting regulation | partly resolved |
+| G042 | Party-total composition and ballot validity rules | Schema, validation | Party-only plus candidate votes equals the total in all 1,512 blocks | KPU counting regulation | Wrong handling of marks | 1 | Read the KPU vote-counting regulation | partly resolved |
 | G043 | 2014 threshold and regional councils | 2014 DPRD | Search results on MK 52/PUU-X/2012 (S039) | Ruling text | Wrong DPRD rule | 2 | Read the ruling | open |
 | G044 | Tie-break rules | Allocation checks | None in the statute | Regulation text | Unresolvable tie | 3 | Search KPU regulations | open |
 | G045 | Jakarta city and regency heads; current Jakarta law changes | Pilkada | Art 10 of Law 2/2024, noisy | Law 2/2024 in full, Law 151/2024, Law 29/2007 | "Not elected" status | 2 | Read the texts | open |
