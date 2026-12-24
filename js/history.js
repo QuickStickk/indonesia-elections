@@ -11,7 +11,7 @@ const top = (record, key) => [...record.rows].sort((a, b) => (b[key] ?? 0) - (a[
 const title = (e) => (e.kind === "presidential" ? `President ${e.label}` : `${e.body} ${e.year}`);
 const link = (e) => el("a", { href: `#/election/${e.id}` }, title(e));
 const pair = (r) => (r.runningMate ? `${r.name} and ${r.runningMate}` : r.name);
-const CHECKS = { matches: "Matches", differs: "Differs", "not checked": "Not checked" };
+const CHECKS = { matches: "Matches", "partly checked": "Partly checked", differs: "Differs", "not checked": "Not checked" };
 
 function checkPanel(check) {
   if (!check || check.status === "not checked") {
@@ -20,10 +20,14 @@ function checkPanel(check) {
   return el("div", { class: check.status === "differs" ? "panel warning" : "panel" },
     el("strong", null, "Compared with KPU documents"),
     el("p", null, `${count(check.matched)} figures match; ${count(check.differs.length)} do not.`,
+      check.unchecked.length > 0 && ` ${count(check.unchecked.length)} could not be compared.`,
       check.differs.length > 0 && " The tables on this page show Wikipedia's figures."),
     check.differs.length > 0 && table("differences", ["Figure", "Wikipedia", "KPU document"],
       check.differs.map((d) => cells([d.item, count(d.shown), count(d.official)]))),
+    check.differs.length > 0 && check.sums?.shown === true && check.sums.official === false && el("p", null,
+      "The party or candidate figures shown here add up to their total. Those in the official publication do not add up to its own total, so it contains at least one error."),
     check.note && el("p", null, check.note),
+    check.reports?.length > 0 && el("ul", null, check.reports.map((r) => el("li", null, el("a", { href: r.url }, r.title)))),
     check.unchecked.length > 0 && el("details", null,
       el("summary", null, `Not compared: ${check.unchecked.length} of the figures above`),
       el("p", null, `Not compared: ${check.unchecked.join(", ")}.`)),

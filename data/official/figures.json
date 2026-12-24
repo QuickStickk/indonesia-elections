@@ -684,6 +684,7 @@
   }
  },
  "leg2004": {
+  "reports": [{"title": "detikNews, contemporary report of the announced result (5 May 2004): agrees with the figures shown", "url": "https://news.detik.com/berita/d-155421/inilah-hasil-pemilu-legislatif-2004"}],
   "documents": [
    {
     "pages": "2-14",
@@ -1118,6 +1119,7 @@
   }
  },
  "pres2004-1": {
+  "reports": [{"title": "Hukumonline, contemporary report of the announced result (27 July 2004): agrees with the figures shown, apart from one digit of Megawati's total", "url": "https://www.hukumonline.com/berita/a/hasil-akhir-pilpres-ditetapkan-sbyjk-dan-megahasyim-ke-putaran-ii-hol10821/"}],
   "documents": [
    {
     "pages": "2-14",

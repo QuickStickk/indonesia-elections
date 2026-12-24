@@ -114,7 +114,7 @@ Dissolve and topology-preserving simplification are needed. The standard library
 
 ## Testing and CI
 
-Unit tests for rules and parsers; data reconciliation; join coverage; a browser smoke test of the staged site served under `/indonesia-elections/`. CI runs on pull requests. Deployment runs only from `main`, using the tested artefact. No workflow is added until there is something to test.
+Unit tests for rules and parsers; data reconciliation; join coverage; a browser smoke test of the staged site served under `/indonesia-elections/`. CI runs on pull requests. Deployment runs only from `main`, using the tested artefact. No workflow is added until there is something to test. A separate workflow (`rebuild.yml`) rebuilds the committed data from its pinned sources each week and fails if anything differs; it is not part of deployment, so an unreachable source cannot block a release.
 
 ## Performance and size
 

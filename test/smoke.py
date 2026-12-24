@@ -33,6 +33,8 @@ def history(folder):
     write(folder / "elections.json", [
         {**base, "id": "leg1971", "year": 1971, "kind": "legislative", "body": "DPR", "context": "new-order",
          "check": {"status": "differs", "matched": 1, "unchecked": ["Invalid ballots"], "note": None,
+                   "sums": {"shown": True, "official": False},
+                   "reports": [{"title": "Sample report", "url": "https://example.org/r"}],
                    "differs": [{"item": "Partai Lama votes", "shown": 10, "official": 12}],
                    "documents": [{"title": "Sample decision", "url": "https://example.org/d.pdf", "pages": "3"}]},
          "appointed": 1, "elected": 2,
@@ -40,7 +42,10 @@ def history(folder):
          "provinces": {"measure": "seats", "candidates": ["PL", "PB"], "parties": ["Golkar", "United Development Party"],
                        "rows": [{"name": "Contoh", "id": "contoh", "ids": ["contoh"], "votes": [1, 1], "share": [0.5, 0.5], "lead": [0, 1]},
                                 {"name": "Jauh", "ids": [], "votes": [2, 0], "share": [1.0, 0.0], "lead": [0]}]}},
-        {**base, "id": "leg1977", "year": 1977, "kind": "legislative", "body": "DPR", "rows": [
+        {**base, "id": "leg1977", "year": 1977, "kind": "legislative", "body": "DPR",
+         "check": {"status": "partly checked", "matched": 1, "differs": [], "unchecked": ["Golkar seats"], "note": None,
+                   "documents": [{"title": "Sample book", "url": "https://example.org/b.pdf", "pages": "4"}]},
+         "rows": [
             {"name": "Golkar", "votes": 10, "share": 1.0, "seats": 1}],
          "provinces": {"measure": "percent", "candidates": ["Golkar"], "parties": ["Golkar"],
                        "source": {"title": "Sample charts", "url": "https://example.org/c"},
@@ -83,7 +88,10 @@ def check(page, base):
     page.goto(base)
     expect(page.locator("h1")).to_have_text("Indonesia's national elections, 1955 to 2024")
     expect(page.locator("table.overview").first).to_contain_text("2 of 2")
+    page.goto(base)
+    expect(page.locator("table.overview").first).to_contain_text("Partly checked")
     page.goto(f"{base}#/election/leg1977")
+    expect(page.locator("#view")).to_contain_text("1 could not be compared")
     page.locator("svg.map a").press("Enter")
     expect(page.locator("aside.card")).to_contain_text("66%")
     expect(page.locator("aside.card")).to_contain_text("still include Tetangga")
@@ -94,6 +102,8 @@ def check(page, base):
     expect(page.locator("#view")).to_contain_text("appointed")
     expect(page.locator("#view")).to_contain_text("Partai Lama")
     expect(page.locator("table.differences")).to_contain_text("12")
+    expect(page.locator("#view")).to_contain_text("do not add up to its own total")
+    expect(page.get_by_role("link", name="Sample report")).to_be_visible()
     expect(page.locator("svg.map a")).to_have_attribute("aria-label", "Contoh: tied, PL 1, PB 1")
     expect(page.locator(".legend")).to_contain_text("Tied")
     expect(page.locator("#view")).to_contain_text("Not drawn: Jauh")

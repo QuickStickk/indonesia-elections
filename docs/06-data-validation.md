@@ -70,6 +70,10 @@ Each equation applies only where the source defines the terms that way and all t
 3. A court ruling that orders a change not yet reflected in any published recapitulation is a quality flag, not an edit.
 4. Where two official bodies publish different figures for the same stage, the electoral commission's decision is shown, the other is recorded, and the difference is listed.
 
+## Comparison status
+
+A national record compared with an official publication is "matches" only if every item compared had an official figure and all are equal, "partly checked" if none differ but some had no official figure, "differs" if any differ, and "not checked" otherwise. Where possible the comparison also records whether each side's party or candidate votes add to its own total. A total that does not add up shows that a publication has an error; it does not show which figure is right, and no value is replaced.
+
 ## Corrections
 
 Corrections are overlays applied at build time, following the pattern proven in Malaysia Election Atlas: stable ID, target, field, expected original value, replacement, evidence links, evidence level, visible note. If the original value no longer matches, the build fails. Source files are never edited to make a check pass.
