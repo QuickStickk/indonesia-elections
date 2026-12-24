@@ -3,6 +3,45 @@
   "appointed": null,
   "body": "DPR",
   "cast": null,
+  "check": {
+   "differs": [
+    {
+     "item": "Communist Party of Indonesia votes",
+     "official": 6179914,
+     "shown": 6176914
+    },
+    {
+     "item": "Indonesian Christian Party votes",
+     "official": 1003326,
+     "shown": 1003325
+    },
+    {
+     "item": "Indonesia People's Party votes",
+     "official": 206161,
+     "shown": 206261
+    },
+    {
+     "item": "R. Soejono Prawirosoedarso & Associates votes",
+     "official": 53306,
+     "shown": 53305
+    }
+   ],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 54,
+   "note": null,
+   "status": "differs",
+   "unchecked": [
+    "Other parties and independents seats",
+    "Registered voters"
+   ]
+  },
   "date": "29 September 1955",
   "elected": 257,
   "findings": [],
@@ -198,6 +237,23 @@
   "appointed": null,
   "body": "Konstituante",
   "cast": null,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 70,
+   "note": null,
+   "status": "matches",
+   "unchecked": [
+    "Other parties seats"
+   ]
+  },
   "date": "15 December 1955",
   "elected": 514,
   "findings": [],
@@ -429,6 +485,31 @@
   "appointed": 100,
   "body": "DPR",
   "cast": null,
+  "check": {
+   "differs": [
+    {
+     "item": "Valid votes",
+     "official": 54669509,
+     "shown": 54699509
+    }
+   ],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 18,
+   "note": "The booklet's stated total differs from the sum of the site's party figures.",
+   "status": "differs",
+   "unchecked": [
+    "League of Supporters of Indonesian Independence seats",
+    "Murba Party seats",
+    "Registered voters"
+   ]
+  },
   "context": "new-order",
   "date": "3 July 1971",
   "elected": 360,
@@ -521,6 +602,23 @@
   "appointed": 100,
   "body": "DPR",
   "cast": null,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 7,
+   "note": null,
+   "status": "matches",
+   "unchecked": [
+    "Registered voters"
+   ]
+  },
   "context": "new-order",
   "date": "2 May 1977",
   "elected": 360,
@@ -564,6 +662,23 @@
   "appointed": 100,
   "body": "DPR",
   "cast": null,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 7,
+   "note": null,
+   "status": "matches",
+   "unchecked": [
+    "Registered voters"
+   ]
+  },
   "context": "new-order",
   "date": "4 May 1982",
   "elected": 360,
@@ -604,6 +719,23 @@
   "appointed": 100,
   "body": "DPR",
   "cast": null,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 7,
+   "note": null,
+   "status": "matches",
+   "unchecked": [
+    "Registered voters"
+   ]
+  },
   "context": "new-order",
   "date": "23 April 1987",
   "elected": 400,
@@ -644,6 +776,23 @@
   "appointed": 100,
   "body": "DPR",
   "cast": null,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 7,
+   "note": null,
+   "status": "matches",
+   "unchecked": [
+    "Registered voters"
+   ]
+  },
   "context": "new-order",
   "date": "9 June 1992",
   "elected": 400,
@@ -684,6 +833,29 @@
   "appointed": 75,
   "body": "DPR",
   "cast": null,
+  "check": {
+   "differs": [
+    {
+     "item": "Valid votes",
+     "official": 112991150,
+     "shown": 112991160
+    }
+   ],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 6,
+   "note": null,
+   "status": "differs",
+   "unchecked": [
+    "Registered voters"
+   ]
+  },
   "context": "new-order",
   "date": "29 May 1997",
   "elected": 425,
@@ -724,6 +896,80 @@
   "appointed": 38,
   "body": "DPR",
   "cast": null,
+  "check": {
+   "differs": [
+    {
+     "item": "Indonesian Democratic Party votes",
+     "official": 345720,
+     "shown": 655052
+    },
+    {
+     "item": "United Party [id] votes",
+     "official": 655052,
+     "shown": 551028
+    },
+    {
+     "item": "Indonesian National Party – Marhaen Masses votes",
+     "official": 345629,
+     "shown": 345720
+    },
+    {
+     "item": "League of Supporters of Indonesian Independence votes",
+     "official": 328654,
+     "shown": 328564
+    },
+    {
+     "item": "Republican Party votes",
+     "official": 328564,
+     "shown": 208157
+    },
+    {
+     "item": "National Labor Party votes",
+     "official": 140980,
+     "shown": 111629
+    }
+   ],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 64,
+   "note": null,
+   "status": "differs",
+   "unchecked": [
+    "Indonesian National Party – Supeni seats",
+    "Indonesian National Christian Party seats",
+    "Indonesian Muslim Awakening Party [id] seats",
+    "Islamic Community Party [id] seats",
+    "Aceh Orphans' Foundation Party [id] seats",
+    "Republican Party seats",
+    "Familial Consultative Party of Mutual Assistance [id] seats",
+    "New Indonesia Party [id] seats",
+    "Indonesian National Solidarity Party [id] seats",
+    "Love and Peace Party [id] seats",
+    "Indonesian Islamic Union Party – 1905 [id] seats",
+    "New Masyumi Party [id] seats",
+    "National Party of the Indonesian Nation [id] seats",
+    "Indonesian Democratic Union Party seats",
+    "National Labor Party seats",
+    "National Freedom Party [id] seats",
+    "Democratic National Party [id] seats",
+    "Indonesian Democratic Alliance Party [id] seats",
+    "People's Democratic Party seats",
+    "Indonesian Workers' Party [id] seats",
+    "Democratic Islamic Party [id] seats",
+    "Great People's Consultative Party seats",
+    "All-Indonesia Workers' Solidarity Party [id] seats",
+    "Indonesian People's Party [id] seats",
+    "Indonesian Muslim Community [id] seats",
+    "Workers' Solidarity Party [id] seats",
+    "People's Choice Party [id] seats"
+   ]
+  },
   "date": "7 June 1999",
   "elected": 462,
   "findings": [],
@@ -1033,6 +1279,150 @@
   "appointed": null,
   "body": "DPR",
   "cast": 124420339,
+  "check": {
+   "differs": [
+    {
+     "item": "Golkar votes",
+     "official": 24461104,
+     "shown": 24480757
+    },
+    {
+     "item": "Indonesian Democratic Party of Struggle votes",
+     "official": 20710006,
+     "shown": 21026629
+    },
+    {
+     "item": "National Awakening Party votes",
+     "official": 12002885,
+     "shown": 11989564
+    },
+    {
+     "item": "United Development Party votes",
+     "official": 9226444,
+     "shown": 9248764
+    },
+    {
+     "item": "Democratic Party votes",
+     "official": 8437868,
+     "shown": 8455225
+    },
+    {
+     "item": "Prosperous Justice Party votes",
+     "official": 8149457,
+     "shown": 8325020
+    },
+    {
+     "item": "National Mandate Party votes",
+     "official": 7255331,
+     "shown": 7303324
+    },
+    {
+     "item": "Crescent Star Party votes",
+     "official": 2965040,
+     "shown": 2970487
+    },
+    {
+     "item": "Reform Star Party votes",
+     "official": 2944529,
+     "shown": 2764998
+    },
+    {
+     "item": "Prosperous Peace Party votes",
+     "official": 2424319,
+     "shown": 2414254
+    },
+    {
+     "item": "Concern for the Nation Functional Party votes",
+     "official": 2394651,
+     "shown": 2399290
+    },
+    {
+     "item": "Indonesian Justice and Unity Party votes",
+     "official": 1420085,
+     "shown": 1424240
+    },
+    {
+     "item": "United Democratic Nationhood Party votes",
+     "official": 1310207,
+     "shown": 1313654
+    },
+    {
+     "item": "Freedom Bull National Party votes",
+     "official": 1228497,
+     "shown": 1230455
+    },
+    {
+     "item": "Pancasila Patriots' Party votes",
+     "official": 1178738,
+     "shown": 1073139
+    },
+    {
+     "item": "Indonesian National Party Marhaenism votes",
+     "official": 906739,
+     "shown": 923159
+    },
+    {
+     "item": "Indonesian Nahdlatul Community Party votes",
+     "official": 890980,
+     "shown": 895610
+    },
+    {
+     "item": "Pioneers' Party votes",
+     "official": 896603,
+     "shown": 878932
+    },
+    {
+     "item": "Indonesian Democratic Vanguard Party votes",
+     "official": 844480,
+     "shown": 855811
+    },
+    {
+     "item": "Freedom Party votes",
+     "official": 839705,
+     "shown": 842541
+    },
+    {
+     "item": "Indonesian Unity Party votes",
+     "official": 677259,
+     "shown": 679296
+    },
+    {
+     "item": "New Indonesia Alliance Party votes",
+     "official": 669835,
+     "shown": 672952
+    },
+    {
+     "item": "Regional Unity Party votes",
+     "official": 656473,
+     "shown": 657916
+    },
+    {
+     "item": "Social Democrat Labor Party votes",
+     "official": 634515,
+     "shown": 636397
+    },
+    {
+     "item": "Valid votes",
+     "official": 113125750,
+     "shown": 113462414
+    }
+   ],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 24,
+   "note": "Every party figure and the total differ. The booklet does not say which stage of counting it reports.",
+   "status": "differs",
+   "unchecked": [
+    "Invalid ballots",
+    "Registered voters"
+   ]
+  },
   "date": "5 April 2004",
   "elected": 550,
   "findings": [],
@@ -1198,6 +1588,29 @@
   "appointed": null,
   "body": "DPR",
   "cast": 121588366,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    },
+    {
+     "pages": "10, 20, 410, 513",
+     "sha256": "222cdd328b4d15347e5383fbe990bfa438da50dfa9e78a0f255d7e83a6331e89",
+     "title": "KPU, Penyelenggaraan Pemilu Serentak 2019",
+     "url": "https://drive.google.com/file/d/1dc9-tJOguMhFu4slXCT137o78tKxrRS8/view"
+    }
+   ],
+   "matched": 78,
+   "note": null,
+   "status": "matches",
+   "unchecked": [
+    "Registered voters"
+   ]
+  },
   "date": "9 April 2009",
   "elected": 560,
   "findings": [],
@@ -1447,6 +1860,40 @@
   "appointed": null,
   "body": "DPR",
   "cast": 140016815,
+  "check": {
+   "differs": [
+    {
+     "item": "Valid votes",
+     "official": 124973474,
+     "shown": 124983474
+    }
+   ],
+   "documents": [
+    {
+     "pages": "37-41",
+     "sha256": "8d49783a4923edeada481fa0de3547e4ecfa3f61801fe1e344d7ccbc0fe22367",
+     "title": "KPU, Buku Data dan Infografik Pemilu Anggota DPR dan DPD 2014",
+     "url": "https://drive.google.com/file/d/1wx04HuCWiWmo1R0dtSShyiWjxMb98d2i/view"
+    }
+   ],
+   "matched": 14,
+   "note": "KPU's 2019 book gives different 2014 totals again: 124,972,491 valid and 14,601,436 invalid.",
+   "status": "differs",
+   "unchecked": [
+    "Indonesian Democratic Party of Struggle seats",
+    "Golkar seats",
+    "Gerindra Party seats",
+    "Democratic Party seats",
+    "National Awakening Party seats",
+    "National Mandate Party seats",
+    "Prosperous Justice Party seats",
+    "NasDem Party seats",
+    "United Development Party seats",
+    "People's Conscience Party seats",
+    "Crescent Star Party seats",
+    "Indonesian Justice and Unity Party seats"
+   ]
+  },
   "date": "9 April 2014",
   "elected": 560,
   "findings": [],
@@ -1540,6 +1987,35 @@
   "appointed": null,
   "body": "DPR",
   "cast": 157475213,
+  "check": {
+   "differs": [
+    {
+     "item": "Democratic Party votes",
+     "official": 10876057,
+     "shown": 10876507
+    }
+   ],
+   "documents": [
+    {
+     "pages": "10, 20, 410, 513",
+     "sha256": "222cdd328b4d15347e5383fbe990bfa438da50dfa9e78a0f255d7e83a6331e89",
+     "title": "KPU, Penyelenggaraan Pemilu Serentak 2019",
+     "url": "https://drive.google.com/file/d/1dc9-tJOguMhFu4slXCT137o78tKxrRS8/view"
+    }
+   ],
+   "matched": 27,
+   "note": "Page 20 of the book gives 10,876,057 for Partai Demokrat.",
+   "status": "differs",
+   "unchecked": [
+    "Perindo Party seats",
+    "Berkarya Party seats",
+    "Indonesian Solidarity Party seats",
+    "People's Conscience Party seats",
+    "Crescent Star Party seats",
+    "Garuda Party seats",
+    "Indonesian Justice and Unity Party seats"
+   ]
+  },
   "councilSeats": [
    [
     "Province",
@@ -2981,6 +3457,51 @@
  {
   "appointed": null,
   "cast": 121293844,
+  "check": {
+   "differs": [
+    {
+     "item": "Susilo Bambang Yudhoyono votes",
+     "official": 36070622,
+     "shown": 39838184
+    },
+    {
+     "item": "Megawati Sukarnoputri votes",
+     "official": 28186780,
+     "shown": 31569104
+    },
+    {
+     "item": "Wiranto votes",
+     "official": 23827512,
+     "shown": 26286788
+    },
+    {
+     "item": "Amien Rais votes",
+     "official": 16042105,
+     "shown": 17392931
+    },
+    {
+     "item": "Hamzah Haz votes",
+     "official": 3276001,
+     "shown": 3569861
+    }
+   ],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 0,
+   "note": "The booklet does not say which count it reports. One of its percentages is misprinted (13.05% beside 3,276,001 votes, where its other figures imply 3.05%).",
+   "status": "differs",
+   "unchecked": [
+    "Valid votes",
+    "Invalid ballots",
+    "Registered voters"
+   ]
+  },
   "date": "5 July 2004",
   "elected": null,
   "findings": [],
@@ -3378,6 +3899,25 @@
  {
   "appointed": null,
   "cast": 116662700,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    }
+   ],
+   "matched": 2,
+   "note": null,
+   "status": "matches",
+   "unchecked": [
+    "Valid votes",
+    "Invalid ballots",
+    "Registered voters"
+   ]
+  },
   "date": "20 September 2004",
   "elected": null,
   "findings": [
@@ -3654,6 +4194,29 @@
  {
   "appointed": null,
   "cast": 127983655,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "2-14",
+     "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+     "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+     "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+    },
+    {
+     "pages": "10, 20, 410, 513",
+     "sha256": "222cdd328b4d15347e5383fbe990bfa438da50dfa9e78a0f255d7e83a6331e89",
+     "title": "KPU, Penyelenggaraan Pemilu Serentak 2019",
+     "url": "https://drive.google.com/file/d/1dc9-tJOguMhFu4slXCT137o78tKxrRS8/view"
+    }
+   ],
+   "matched": 5,
+   "note": null,
+   "status": "matches",
+   "unchecked": [
+    "Registered voters"
+   ]
+  },
   "date": "8 July 2009",
   "elected": null,
   "findings": [],
@@ -3977,6 +4540,21 @@
  {
   "appointed": null,
   "cast": 134953967,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "1-28",
+     "sha256": "4759c73852109262b5014387826b0dcfa1eac7016673433b109802fc0820b816",
+     "title": "KPU, national recapitulation by province, presidential election 2014",
+     "url": "https://web.archive.org/web/2015id_/http://kpu.go.id/koleksigambar/PPWP_-_Nasional_Rekapitulasi_2014_-_New_-_Final_2014_07_22.pdf"
+    }
+   ],
+   "matched": 5,
+   "note": null,
+   "status": "matches",
+   "unchecked": []
+  },
   "date": "9 July 2014",
   "elected": null,
   "findings": [],
@@ -4258,6 +4836,21 @@
  {
   "appointed": null,
   "cast": 158012506,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "10, 20, 410, 513",
+     "sha256": "222cdd328b4d15347e5383fbe990bfa438da50dfa9e78a0f255d7e83a6331e89",
+     "title": "KPU, Penyelenggaraan Pemilu Serentak 2019",
+     "url": "https://drive.google.com/file/d/1dc9-tJOguMhFu4slXCT137o78tKxrRS8/view"
+    }
+   ],
+   "matched": 5,
+   "note": null,
+   "status": "matches",
+   "unchecked": []
+  },
   "date": "17 April 2019",
   "elected": null,
   "findings": [],
@@ -4546,6 +5139,25 @@
  {
   "appointed": null,
   "cast": 168422011,
+  "check": {
+   "differs": [],
+   "documents": [
+    {
+     "pages": "3",
+     "sha256": "ef75cc6840d9b172dccd7a02b646ff485d5305c2e6ef3700b9e410d0ecc2d0d1",
+     "title": "KPU Decision 360/2024",
+     "url": "https://jdih.kpu.go.id/data/data_kepkpu/2024kpt360.pdf"
+    }
+   ],
+   "matched": 3,
+   "note": null,
+   "status": "matches",
+   "unchecked": [
+    "Valid votes",
+    "Invalid ballots",
+    "Registered voters"
+   ]
+  },
   "date": "14 February 2024",
   "elected": null,
   "findings": [],

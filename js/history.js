@@ -10,6 +10,27 @@ const top = (record, key) => [...record.rows].sort((a, b) => (b[key] ?? 0) - (a[
 const title = (e) => (e.kind === "presidential" ? `President ${e.label}` : `${e.body} ${e.year}`);
 const link = (e) => el("a", { href: `#/election/${e.id}` }, title(e));
 const pair = (r) => (r.runningMate ? `${r.name} and ${r.runningMate}` : r.name);
+const CHECKS = { matches: "Matches", differs: "Differs", "not checked": "Not checked" };
+
+function checkPanel(check) {
+  if (!check || check.status === "not checked") {
+    return el("p", { class: "panel" }, "Not checked against an official document. The figures are Wikipedia's.");
+  }
+  return el("div", { class: check.status === "differs" ? "panel warning" : "panel" },
+    el("strong", null, "Compared with KPU documents"),
+    el("p", null, `${count(check.matched)} figures match; ${count(check.differs.length)} do not.`,
+      check.differs.length > 0 && " The tables on this page show Wikipedia's figures."),
+    check.differs.length > 0 && table("differences", ["Figure", "Wikipedia", "KPU document"],
+      check.differs.map((d) => cells([d.item, count(d.shown), count(d.official)]))),
+    check.note && el("p", null, check.note),
+    check.unchecked.length > 0 && el("details", null,
+      el("summary", null, `Not compared: ${check.unchecked.length} of the figures above`),
+      el("p", null, `Not compared: ${check.unchecked.join(", ")}.`)),
+    el("p", { class: "muted" }, "Province figures, appointed seats and seat grids were not compared."),
+    el("ul", null, check.documents.map((d) =>
+      el("li", null, el("a", { href: d.url }, d.title), `, page(s) ${d.pages}`))));
+}
+
 const sourceLine = (source) =>
   el("p", { class: "muted" }, "Source: Wikipedia, ", el("a", { href: source.url }, source.title),
     " (revision as linked), CC BY-SA 4.0. A secondary source: check official records before relying on a figure.");
@@ -29,26 +50,27 @@ export function overview(elections, latest) {
     el("p", { class: "muted" },
       "DPR 2024 is shown in full from official decisions: ",
       el("a", { href: "#/dpr-2024" }, "results"), ", ", el("a", { href: "#/map" }, "district map"), " and ",
-      el("a", { href: "#/search" }, "candidates"), ". Earlier elections are national figures from a secondary source."),
+      el("a", { href: "#/search" }, "candidates"), ". Earlier elections are national figures from Wikipedia, compared with KPU documents where possible."),
     el("h2", null, "Legislature"),
-    table("overview", ["Election", "Largest by votes", "Share", "Seats", "Turnout"], [
+    table("overview", ["Election", "Largest by votes", "Share", "Seats", "Turnout", "KPU check"], [
       ...legislative.map((e) => {
         const first = top(e, "votes");
         return el("tr", null,
           el("td", null, link(e), e.context && el("span", { class: "badge" }, "New Order")),
           el("td", null, first.name), el("td", null, percent(first.share)),
-          el("td", null, `${count(first.seats)} of ${count(e.elected)}`), el("td", null, percent(e.turnout)));
+          el("td", null, `${count(first.seats)} of ${count(e.elected)}`), el("td", null, percent(e.turnout)), el("td", null, CHECKS[e.check?.status ?? "not checked"]));
       }),
       el("tr", null, el("td", null, el("a", { href: "#/dpr-2024" }, "DPR 2024")), el("td", null, lead.shortName),
         el("td", null, percent(lead.share)), el("td", null, `${count(lead.seats)} of ${count(latest.seats)}`),
-        el("td", null, percent(null))),
+        el("td", null, percent(null)), el("td", null, "Official source")),
     ]),
     el("p", { class: "muted" }, "Turnout is not available where ballots cast or registered voters are not recorded here."),
     el("h2", null, "President, by popular vote"),
-    table("overview", ["Election", "Most votes", "Share", "Turnout"], presidential.map((e) => {
+    table("overview", ["Election", "Most votes", "Share", "Turnout", "KPU check"], presidential.map((e) => {
       const first = top(e, "votes");
       return el("tr", null, el("td", null, link(e)), el("td", null, pair(first)),
-        el("td", null, percent(first.share)), el("td", null, percent(e.turnout)));
+        el("td", null, percent(first.share)), el("td", null, percent(e.turnout)),
+        el("td", null, CHECKS[e.check?.status ?? "not checked"]));
     })),
     el("h2", null, "Not yet covered"),
     el("p", null, "DPD (regional senators), provincial and city councils beyond 2019 provincial seat counts, ",
@@ -120,6 +142,7 @@ export function election(record, shapes) {
     el("h1", null, `${title(record)}, ${record.date}`),
     record.body === "Konstituante" && el("p", null, "Election of the Constituent Assembly, which was to draft a constitution."),
     record.context === "new-order" && NEW_ORDER(),
+    checkPanel(record.check),
     el("div", { class: "stats" },
       stat("valid votes", count(record.valid)),
       !presidential && stat("elected seats", count(record.elected)),

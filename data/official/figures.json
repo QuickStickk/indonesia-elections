@@ -1,0 +1,1284 @@
+{
+ "kon1955": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "rows": {
+   "Acoma Party": {
+    "seats": 1,
+    "votes": 55844
+   },
+   "Catholic Party": {
+    "seats": 10,
+    "votes": 748591
+   },
+   "Communist Party of Indonesia": {
+    "seats": 80,
+    "votes": 6232512
+   },
+   "Consultative Council for Indonesian Citizenship": {
+    "seats": 2,
+    "votes": 160456
+   },
+   "Dayak Unity Party": {
+    "seats": 3,
+    "votes": 169222
+   },
+   "Gerakan Pilihan Sunda": {
+    "seats": 1,
+    "votes": 35035
+   },
+   "Gerekan Banteng RI": {
+    "seats": 1,
+    "votes": 39874
+   },
+   "Great Indonesia Unity Party–Hazairin": {
+    "seats": 2,
+    "votes": 101509
+   },
+   "Great Indonesia Unity Party–Nusa Tenggara": {
+    "seats": 1,
+    "votes": 33823
+   },
+   "Great Indonesia Unity Party–Wongsonegoro": {
+    "seats": 2,
+    "votes": 162420
+   },
+   "Indonesia People's Party": {
+    "seats": 2,
+    "votes": 134011
+   },
+   "Indonesian Christian Party": {
+    "seats": 16,
+    "votes": 988810
+   },
+   "Indonesian Islamic Union Party": {
+    "seats": 16,
+    "votes": 1059922
+   },
+   "Indonesian Movement": {
+    "seats": 2,
+    "votes": 157976
+   },
+   "Indonesian National Party": {
+    "seats": 119,
+    "votes": 9070218
+   },
+   "Islamic Education Movement": {
+    "seats": 7,
+    "votes": 465359
+   },
+   "Islamic Tharikah Unity Party": {
+    "seats": 1,
+    "votes": 74913
+   },
+   "Islamic Victory Force": {
+    "seats": 1,
+    "votes": 84862
+   },
+   "L.M. Idrus Effendi": {
+    "seats": 1,
+    "votes": 31988
+   },
+   "Labour Party": {
+    "seats": 5,
+    "votes": 332047
+   },
+   "League of Supporters of Indonesian Independence": {
+    "seats": 8,
+    "votes": 544803
+   },
+   "Masyumi Party": {
+    "seats": 112,
+    "votes": 7789619
+   },
+   "Movement to Defend the Pancasila": {
+    "seats": 2,
+    "votes": 152892
+   },
+   "Murba Party": {
+    "seats": 4,
+    "votes": 248633
+   },
+   "Nahdlatul Ulama": {
+    "seats": 91,
+    "votes": 6989333
+   },
+   "National People's Party": {
+    "seats": 3,
+    "votes": 220652
+   },
+   "Other parties": {
+    "seats": null,
+    "votes": 426856
+   },
+   "Partai Tani Indonesia": {
+    "seats": 1,
+    "votes": 30060
+   },
+   "Party of the People of Free Indonesia": {
+    "seats": 2,
+    "votes": 143907
+   },
+   "Permai": {
+    "seats": 2,
+    "votes": 164386
+   },
+   "Police Employee's Association of the Republic of Indonesia": {
+    "seats": 3,
+    "votes": 179346
+   },
+   "R. Soedjono Prawirosoedarso & Associates": {
+    "seats": 1,
+    "votes": 38356
+   },
+   "Raja Keprabon and Associates": {
+    "seats": 1,
+    "votes": 33660
+   },
+   "Socialist Party of Indonesia": {
+    "seats": 10,
+    "votes": 695932
+   },
+   "Village People's Party": {
+    "seats": 1,
+    "votes": 39278
+   }
+  },
+  "totals": {
+   "valid": 37837105
+  }
+ },
+ "leg1955": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "rows": {
+   "Acoma Party": {
+    "seats": 1,
+    "votes": 64514
+   },
+   "Catholic Party": {
+    "seats": 6,
+    "votes": 770740
+   },
+   "Communist Party of Indonesia": {
+    "seats": 39,
+    "votes": 6179914
+   },
+   "Consultative Council for Indonesian Citizenship": {
+    "seats": 1,
+    "votes": 178887
+   },
+   "Dayak Unity Party": {
+    "seats": 1,
+    "votes": 146054
+   },
+   "Great Indonesia Unity Party–Hazairin": {
+    "seats": 1,
+    "votes": 114644
+   },
+   "Great Indonesia Unity Party–Wongsonegoro": {
+    "seats": 1,
+    "votes": 178481
+   },
+   "Indonesia People's Party": {
+    "seats": 2,
+    "votes": 206161
+   },
+   "Indonesian Christian Party": {
+    "seats": 8,
+    "votes": 1003326
+   },
+   "Indonesian Islamic Union Party": {
+    "seats": 8,
+    "votes": 1091160
+   },
+   "Indonesian Marhaen People's Union": {
+    "seats": 1,
+    "votes": 149287
+   },
+   "Indonesian Movement": {
+    "seats": 1,
+    "votes": 154792
+   },
+   "Indonesian National Party": {
+    "seats": 57,
+    "votes": 8434653
+   },
+   "Islamic Education Movement": {
+    "seats": 4,
+    "votes": 483014
+   },
+   "Islamic Tharikah Unity Party": {
+    "seats": 1,
+    "votes": 85131
+   },
+   "Islamic Victory Force": {
+    "seats": 1,
+    "votes": 81454
+   },
+   "Labour Party": {
+    "seats": 2,
+    "votes": 224167
+   },
+   "League of Supporters of Indonesian Independence": {
+    "seats": 4,
+    "votes": 541306
+   },
+   "Masyumi Party": {
+    "seats": 57,
+    "votes": 7903886
+   },
+   "Movement to Defend the Pancasila": {
+    "seats": 2,
+    "votes": 219985
+   },
+   "Murba Party": {
+    "seats": 2,
+    "votes": 199588
+   },
+   "Nahdlatul Ulama": {
+    "seats": 45,
+    "votes": 6955141
+   },
+   "National People's Party": {
+    "seats": 2,
+    "votes": 242125
+   },
+   "Other parties and independents": {
+    "seats": null,
+    "votes": 1022433
+   },
+   "Party of the People of Free Indonesia": {
+    "seats": 1,
+    "votes": 72523
+   },
+   "Police Employee's Association of the Republic of Indonesia": {
+    "seats": 2,
+    "votes": 200419
+   },
+   "R. Soejono Prawirosoedarso & Associates": {
+    "seats": 1,
+    "votes": 53306
+   },
+   "Socialist Party of Indonesia": {
+    "seats": 5,
+    "votes": 753191
+   },
+   "Village People's Union": {
+    "seats": 1,
+    "votes": 77919
+   }
+  },
+  "totals": {
+   "valid": 37785299
+  }
+ },
+ "leg1971": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "note": "The booklet's stated total differs from the sum of the site's party figures.",
+  "rows": {
+   "Catholic Party": {
+    "seats": 3,
+    "votes": 603740
+   },
+   "Golkar": {
+    "seats": 236,
+    "votes": 34348673
+   },
+   "Indonesian Christian Party": {
+    "seats": 7,
+    "votes": 733359
+   },
+   "Indonesian Islamic Union Party": {
+    "seats": 10,
+    "votes": 1308237
+   },
+   "Indonesian National Party": {
+    "seats": 20,
+    "votes": 3793266
+   },
+   "Islamic Education Movement": {
+    "seats": 2,
+    "votes": 381309
+   },
+   "League of Supporters of Indonesian Independence": {
+    "seats": null,
+    "votes": 338403
+   },
+   "Murba Party": {
+    "seats": null,
+    "votes": 48126
+   },
+   "Nahdlatul Ulama": {
+    "seats": 58,
+    "votes": 10213650
+   },
+   "Parmusi": {
+    "seats": 24,
+    "votes": 2930746
+   }
+  },
+  "totals": {
+   "valid": 54669509
+  }
+ },
+ "leg1977": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "rows": {
+   "Golkar": {
+    "seats": 232,
+    "votes": 39750096
+   },
+   "Indonesian Democratic Party": {
+    "seats": 29,
+    "votes": 5504757
+   },
+   "United Development Party": {
+    "seats": 99,
+    "votes": 18743491
+   }
+  },
+  "totals": {
+   "valid": 63998344
+  }
+ },
+ "leg1982": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "rows": {
+   "Golkar": {
+    "seats": 242,
+    "votes": 48334724
+   },
+   "Indonesian Democratic Party": {
+    "seats": 24,
+    "votes": 5919702
+   },
+   "United Development Party": {
+    "seats": 94,
+    "votes": 20871880
+   }
+  },
+  "totals": {
+   "valid": 75126306
+  }
+ },
+ "leg1987": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "rows": {
+   "Golkar": {
+    "seats": 299,
+    "votes": 62783680
+   },
+   "Indonesian Democratic Party": {
+    "seats": 40,
+    "votes": 9384708
+   },
+   "United Development Party": {
+    "seats": 61,
+    "votes": 13701428
+   }
+  },
+  "totals": {
+   "valid": 85869816
+  }
+ },
+ "leg1992": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "rows": {
+   "Golkar": {
+    "seats": 282,
+    "votes": 66599331
+   },
+   "Indonesian Democratic Party": {
+    "seats": 56,
+    "votes": 14565556
+   },
+   "United Development Party": {
+    "seats": 62,
+    "votes": 16624647
+   }
+  },
+  "totals": {
+   "valid": 97789534
+  }
+ },
+ "leg1997": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "rows": {
+   "Golkar": {
+    "seats": 325,
+    "votes": 84187907
+   },
+   "Indonesian Democratic Party": {
+    "seats": 11,
+    "votes": 3463225
+   },
+   "United Development Party": {
+    "seats": 89,
+    "votes": 25340028
+   }
+  },
+  "totals": {
+   "valid": 112991150
+  }
+ },
+ "leg1999": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "rows": {
+   "Aceh Orphans' Foundation Party [id]": {
+    "seats": null,
+    "votes": 213979
+   },
+   "All-Indonesia Workers' Solidarity Party [id]": {
+    "seats": null,
+    "votes": 61105
+   },
+   "Catholic Democratic Party": {
+    "seats": 1,
+    "votes": 216675
+   },
+   "Community Awakening Party [id]": {
+    "seats": 1,
+    "votes": 300064
+   },
+   "Crescent Star Party": {
+    "seats": 13,
+    "votes": 2049708
+   },
+   "Democratic Islamic Party [id]": {
+    "seats": null,
+    "votes": 62901
+   },
+   "Democratic National Party [id]": {
+    "seats": null,
+    "votes": 96984
+   },
+   "Familial Consultative Party of Mutual Assistance [id]": {
+    "seats": null,
+    "votes": 204204
+   },
+   "Golkar": {
+    "seats": 120,
+    "votes": 23741749
+   },
+   "Great People's Consultative Party": {
+    "seats": null,
+    "votes": 62006
+   },
+   "Indonesian Democratic Alliance Party [id]": {
+    "seats": null,
+    "votes": 85838
+   },
+   "Indonesian Democratic Party": {
+    "seats": 2,
+    "votes": 345720
+   },
+   "Indonesian Democratic Party of Struggle": {
+    "seats": 153,
+    "votes": 35689073
+   },
+   "Indonesian Democratic Union Party": {
+    "seats": null,
+    "votes": 140980
+   },
+   "Indonesian Islamic Union Party": {
+    "seats": 1,
+    "votes": 375920
+   },
+   "Indonesian Islamic Union Party – 1905 [id]": {
+    "seats": null,
+    "votes": 152820
+   },
+   "Indonesian Justice and Unity Party": {
+    "seats": 4,
+    "votes": 1065686
+   },
+   "Indonesian Masyumi Islamic Political Party": {
+    "seats": 1,
+    "votes": 456718
+   },
+   "Indonesian Muslim Awakening Party [id]": {
+    "seats": null,
+    "votes": 289489
+   },
+   "Indonesian Muslim Community [id]": {
+    "seats": null,
+    "votes": 49839
+   },
+   "Indonesian National Christian Party": {
+    "seats": null,
+    "votes": 369719
+   },
+   "Indonesian National Party – Marhaen Masses": {
+    "seats": 1,
+    "votes": 345629
+   },
+   "Indonesian National Party – Marhaenist Front": {
+    "seats": 1,
+    "votes": 365176
+   },
+   "Indonesian National Party – Supeni": {
+    "seats": null,
+    "votes": 377137
+   },
+   "Indonesian National Solidarity Party [id]": {
+    "seats": null,
+    "votes": 180167
+   },
+   "Indonesian People's Party [id]": {
+    "seats": null,
+    "votes": 54790
+   },
+   "Indonesian Unity in Diversity Party [id]": {
+    "seats": 1,
+    "votes": 364291
+   },
+   "Indonesian Workers' Party [id]": {
+    "seats": null,
+    "votes": 63934
+   },
+   "Islamic Community Party [id]": {
+    "seats": null,
+    "votes": 269309
+   },
+   "Justice Party": {
+    "seats": 7,
+    "votes": 1436565
+   },
+   "League of Supporters of Indonesian Independence": {
+    "seats": 1,
+    "votes": 328654
+   },
+   "Love and Peace Party [id]": {
+    "seats": null,
+    "votes": 168087
+   },
+   "Love the Nation Democratic Party [id]": {
+    "seats": 5,
+    "votes": 550846
+   },
+   "Nahdlatul Ummat Party": {
+    "seats": 5,
+    "votes": 679179
+   },
+   "National Awakening Party": {
+    "seats": 51,
+    "votes": 13336982
+   },
+   "National Freedom Party [id]": {
+    "seats": null,
+    "votes": 104385
+   },
+   "National Labor Party": {
+    "seats": null,
+    "votes": 140980
+   },
+   "National Mandate Party": {
+    "seats": 34,
+    "votes": 7528956
+   },
+   "National Party of the Indonesian Nation [id]": {
+    "seats": null,
+    "votes": 149136
+   },
+   "New Indonesia Party [id]": {
+    "seats": null,
+    "votes": 192712
+   },
+   "New Masyumi Party [id]": {
+    "seats": null,
+    "votes": 152589
+   },
+   "People's Choice Party [id]": {
+    "seats": null,
+    "votes": 40517
+   },
+   "People's Democratic Party": {
+    "seats": null,
+    "votes": 78730
+   },
+   "People's Sovereignty Party": {
+    "seats": 1,
+    "votes": 427854
+   },
+   "Republican Party": {
+    "seats": null,
+    "votes": 328564
+   },
+   "United Development Party": {
+    "seats": 58,
+    "votes": 11329905
+   },
+   "United Party [id]": {
+    "seats": 1,
+    "votes": 655052
+   },
+   "Workers' Solidarity Party [id]": {
+    "seats": null,
+    "votes": 49807
+   }
+  },
+  "totals": {
+   "valid": 105786661
+  }
+ },
+ "leg2004": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "note": "Every party figure and the total differ. The booklet does not say which stage of counting it reports.",
+  "rows": {
+   "Concern for the Nation Functional Party": {
+    "seats": 2,
+    "votes": 2394651
+   },
+   "Crescent Star Party": {
+    "seats": 11,
+    "votes": 2965040
+   },
+   "Democratic Party": {
+    "seats": 55,
+    "votes": 8437868
+   },
+   "Freedom Bull National Party": {
+    "seats": 0,
+    "votes": 1228497
+   },
+   "Freedom Party": {
+    "seats": 0,
+    "votes": 839705
+   },
+   "Golkar": {
+    "seats": 128,
+    "votes": 24461104
+   },
+   "Indonesian Democratic Party of Struggle": {
+    "seats": 109,
+    "votes": 20710006
+   },
+   "Indonesian Democratic Vanguard Party": {
+    "seats": 1,
+    "votes": 844480
+   },
+   "Indonesian Justice and Unity Party": {
+    "seats": 1,
+    "votes": 1420085
+   },
+   "Indonesian Nahdlatul Community Party": {
+    "seats": 0,
+    "votes": 890980
+   },
+   "Indonesian National Party Marhaenism": {
+    "seats": 1,
+    "votes": 906739
+   },
+   "Indonesian Unity Party": {
+    "seats": 0,
+    "votes": 677259
+   },
+   "National Awakening Party": {
+    "seats": 52,
+    "votes": 12002885
+   },
+   "National Mandate Party": {
+    "seats": 53,
+    "votes": 7255331
+   },
+   "New Indonesia Alliance Party": {
+    "seats": 0,
+    "votes": 669835
+   },
+   "Pancasila Patriots' Party": {
+    "seats": 0,
+    "votes": 1178738
+   },
+   "Pioneers' Party": {
+    "seats": 3,
+    "votes": 896603
+   },
+   "Prosperous Justice Party": {
+    "seats": 45,
+    "votes": 8149457
+   },
+   "Prosperous Peace Party": {
+    "seats": 13,
+    "votes": 2424319
+   },
+   "Reform Star Party": {
+    "seats": 14,
+    "votes": 2944529
+   },
+   "Regional Unity Party": {
+    "seats": 0,
+    "votes": 656473
+   },
+   "Social Democrat Labor Party": {
+    "seats": 0,
+    "votes": 634515
+   },
+   "United Democratic Nationhood Party": {
+    "seats": 4,
+    "votes": 1310207
+   },
+   "United Development Party": {
+    "seats": 58,
+    "votes": 9226444
+   }
+  },
+  "totals": {
+   "valid": 113125750
+  }
+ },
+ "leg2009": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   },
+   {
+    "pages": "10, 20, 410, 513",
+    "sha256": "222cdd328b4d15347e5383fbe990bfa438da50dfa9e78a0f255d7e83a6331e89",
+    "title": "KPU, Penyelenggaraan Pemilu Serentak 2019",
+    "url": "https://drive.google.com/file/d/1dc9-tJOguMhFu4slXCT137o78tKxrRS8/view"
+   }
+  ],
+  "rows": {
+   "Archipelago Republic Party": {
+    "seats": 0,
+    "votes": 631814
+   },
+   "Concern for the Nation Functional Party": {
+    "seats": 0,
+    "votes": 1461375
+   },
+   "Crescent Star Party": {
+    "seats": 0,
+    "votes": 1864642
+   },
+   "Democratic Nationhood Party": {
+    "seats": 0,
+    "votes": 671356
+   },
+   "Democratic Party": {
+    "seats": 148,
+    "votes": 21655295
+   },
+   "Democratic Renewal Party": {
+    "seats": 0,
+    "votes": 896959
+   },
+   "Freedom Party": {
+    "seats": 0,
+    "votes": 111609
+   },
+   "Functional Party of Struggle": {
+    "seats": 0,
+    "votes": 351571
+   },
+   "Gerindra Party": {
+    "seats": 26,
+    "votes": 4642795
+   },
+   "Golkar": {
+    "seats": 106,
+    "votes": 15031497
+   },
+   "Indonesian Democratic Party of Devotion": {
+    "seats": 0,
+    "votes": 325771
+   },
+   "Indonesian Democratic Party of Struggle": {
+    "seats": 94,
+    "votes": 14576388
+   },
+   "Indonesian Democratic Vanguard Party": {
+    "seats": 0,
+    "votes": 139988
+   },
+   "Indonesian Justice and Unity Party": {
+    "seats": 0,
+    "votes": 936133
+   },
+   "Indonesian Nahdlatul Community Party": {
+    "seats": 0,
+    "votes": 146831
+   },
+   "Indonesian National Party Marhaenism": {
+    "seats": 0,
+    "votes": 317433
+   },
+   "Indonesian National Populist Fortress Party": {
+    "seats": 0,
+    "votes": 468856
+   },
+   "Indonesian Unity Party": {
+    "seats": 0,
+    "votes": 141558
+   },
+   "Indonesian Workers and Employers Party": {
+    "seats": 0,
+    "votes": 745965
+   },
+   "Indonesian Youth Party": {
+    "seats": 0,
+    "votes": 415563
+   },
+   "Labour Party": {
+    "seats": 0,
+    "votes": 265369
+   },
+   "National Awakening Party": {
+    "seats": 28,
+    "votes": 5146302
+   },
+   "National Front Party": {
+    "seats": 0,
+    "votes": 760712
+   },
+   "National Mandate Party": {
+    "seats": 46,
+    "votes": 6273462
+   },
+   "National People's Concern Party": {
+    "seats": 0,
+    "votes": 1260950
+   },
+   "National Sun Party": {
+    "seats": 0,
+    "votes": 415294
+   },
+   "New Indonesia Party of Struggle": {
+    "seats": 0,
+    "votes": 198803
+   },
+   "Patriot Party": {
+    "seats": 0,
+    "votes": 547798
+   },
+   "People's Conscience Party": {
+    "seats": 17,
+    "votes": 3925620
+   },
+   "Pioneers' Party": {
+    "seats": 0,
+    "votes": 345092
+   },
+   "Prosperous Indonesia Party": {
+    "seats": 0,
+    "votes": 321019
+   },
+   "Prosperous Justice Party": {
+    "seats": 57,
+    "votes": 8204946
+   },
+   "Prosperous Peace Party": {
+    "seats": 0,
+    "votes": 1522032
+   },
+   "Reform Star Party": {
+    "seats": 0,
+    "votes": 1264150
+   },
+   "Regional Unity Party": {
+    "seats": 0,
+    "votes": 553299
+   },
+   "Sovereignty Party": {
+    "seats": 0,
+    "votes": 438030
+   },
+   "Ulema National Awakening Party": {
+    "seats": 0,
+    "votes": 1527509
+   },
+   "United Development Party": {
+    "seats": 38,
+    "votes": 5544332
+   }
+  },
+  "totals": {
+   "invalid": 17540248,
+   "valid": 104048118
+  }
+ },
+ "leg2014": {
+  "documents": [
+   {
+    "pages": "37-41",
+    "sha256": "8d49783a4923edeada481fa0de3547e4ecfa3f61801fe1e344d7ccbc0fe22367",
+    "title": "KPU, Buku Data dan Infografik Pemilu Anggota DPR dan DPD 2014",
+    "url": "https://drive.google.com/file/d/1wx04HuCWiWmo1R0dtSShyiWjxMb98d2i/view"
+   }
+  ],
+  "note": "KPU's 2019 book gives different 2014 totals again: 124,972,491 valid and 14,601,436 invalid.",
+  "rows": {
+   "Crescent Star Party": {
+    "seats": null,
+    "votes": 1826057
+   },
+   "Democratic Party": {
+    "seats": null,
+    "votes": 12728950
+   },
+   "Gerindra Party": {
+    "seats": null,
+    "votes": 14760090
+   },
+   "Golkar": {
+    "seats": null,
+    "votes": 18432216
+   },
+   "Indonesian Democratic Party of Struggle": {
+    "seats": null,
+    "votes": 23681233
+   },
+   "Indonesian Justice and Unity Party": {
+    "seats": null,
+    "votes": 1143138
+   },
+   "NasDem Party": {
+    "seats": null,
+    "votes": 8402894
+   },
+   "National Awakening Party": {
+    "seats": null,
+    "votes": 11299017
+   },
+   "National Mandate Party": {
+    "seats": null,
+    "votes": 9481395
+   },
+   "People's Conscience Party": {
+    "seats": null,
+    "votes": 6590804
+   },
+   "Prosperous Justice Party": {
+    "seats": null,
+    "votes": 8480158
+   },
+   "United Development Party": {
+    "seats": null,
+    "votes": 8157522
+   }
+  },
+  "totals": {
+   "invalid": 15033341,
+   "registered": 187866698,
+   "valid": 124973474
+  }
+ },
+ "leg2019": {
+  "documents": [
+   {
+    "pages": "10, 20, 410, 513",
+    "sha256": "222cdd328b4d15347e5383fbe990bfa438da50dfa9e78a0f255d7e83a6331e89",
+    "title": "KPU, Penyelenggaraan Pemilu Serentak 2019",
+    "url": "https://drive.google.com/file/d/1dc9-tJOguMhFu4slXCT137o78tKxrRS8/view"
+   }
+  ],
+  "note": "Page 20 of the book gives 10,876,057 for Partai Demokrat.",
+  "rows": {
+   "Berkarya Party": {
+    "seats": null,
+    "votes": 2929495
+   },
+   "Crescent Star Party": {
+    "seats": null,
+    "votes": 1099848
+   },
+   "Democratic Party": {
+    "seats": 54,
+    "votes": 10876057
+   },
+   "Garuda Party": {
+    "seats": null,
+    "votes": 702536
+   },
+   "Gerindra Party": {
+    "seats": 78,
+    "votes": 17594839
+   },
+   "Golkar": {
+    "seats": 85,
+    "votes": 17229789
+   },
+   "Indonesian Democratic Party of Struggle": {
+    "seats": 128,
+    "votes": 27053961
+   },
+   "Indonesian Justice and Unity Party": {
+    "seats": null,
+    "votes": 312775
+   },
+   "Indonesian Solidarity Party": {
+    "seats": null,
+    "votes": 2650361
+   },
+   "NasDem Party": {
+    "seats": 59,
+    "votes": 12661792
+   },
+   "National Awakening Party": {
+    "seats": 58,
+    "votes": 13570097
+   },
+   "National Mandate Party": {
+    "seats": 44,
+    "votes": 9572623
+   },
+   "People's Conscience Party": {
+    "seats": null,
+    "votes": 2161507
+   },
+   "Perindo Party": {
+    "seats": null,
+    "votes": 3738320
+   },
+   "Prosperous Justice Party": {
+    "seats": 50,
+    "votes": 11493663
+   },
+   "United Development Party": {
+    "seats": 19,
+    "votes": 6323147
+   }
+  },
+  "totals": {
+   "invalid": 17503953,
+   "registered": 192770611,
+   "valid": 139971260
+  }
+ },
+ "pres2004-1": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "note": "The booklet does not say which count it reports. One of its percentages is misprinted (13.05% beside 3,276,001 votes, where its other figures imply 3.05%).",
+  "rows": {
+   "Amien Rais": {
+    "seats": null,
+    "votes": 16042105
+   },
+   "Hamzah Haz": {
+    "seats": null,
+    "votes": 3276001
+   },
+   "Megawati Sukarnoputri": {
+    "seats": null,
+    "votes": 28186780
+   },
+   "Susilo Bambang Yudhoyono": {
+    "seats": null,
+    "votes": 36070622
+   },
+   "Wiranto": {
+    "seats": null,
+    "votes": 23827512
+   }
+  },
+  "totals": {}
+ },
+ "pres2004-2": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   }
+  ],
+  "rows": {
+   "Megawati Sukarnoputri": {
+    "seats": null,
+    "votes": 44990704
+   },
+   "Susilo Bambang Yudhoyono": {
+    "seats": null,
+    "votes": 69266350
+   }
+  },
+  "totals": {}
+ },
+ "pres2009": {
+  "documents": [
+   {
+    "pages": "2-14",
+    "sha256": "23a624832869a4b457eddb756d8a8a45627e88de5bc9eb1bd3d882d07007fa2b",
+    "title": "KPU, Modul 1: Pemilih untuk Pemula (voter education booklet with results 1955-2009)",
+    "url": "https://www.kpu.go.id/dmdocuments/modul_1d.pdf"
+   },
+   {
+    "pages": "10, 20, 410, 513",
+    "sha256": "222cdd328b4d15347e5383fbe990bfa438da50dfa9e78a0f255d7e83a6331e89",
+    "title": "KPU, Penyelenggaraan Pemilu Serentak 2019",
+    "url": "https://drive.google.com/file/d/1dc9-tJOguMhFu4slXCT137o78tKxrRS8/view"
+   }
+  ],
+  "rows": {
+   "Jusuf Kalla": {
+    "seats": null,
+    "votes": 15081814
+   },
+   "Megawati Sukarnoputri": {
+    "seats": null,
+    "votes": 32548105
+   },
+   "Susilo Bambang Yudhoyono": {
+    "seats": null,
+    "votes": 73874562
+   }
+  },
+  "totals": {
+   "invalid": 6479174,
+   "valid": 121504481
+  }
+ },
+ "pres2014": {
+  "documents": [
+   {
+    "pages": "1-28",
+    "sha256": "4759c73852109262b5014387826b0dcfa1eac7016673433b109802fc0820b816",
+    "title": "KPU, national recapitulation by province, presidential election 2014",
+    "url": "https://web.archive.org/web/2015id_/http://kpu.go.id/koleksigambar/PPWP_-_Nasional_Rekapitulasi_2014_-_New_-_Final_2014_07_22.pdf"
+   }
+  ],
+  "rows": {
+   "Joko Widodo": {
+    "seats": null,
+    "votes": 70997833
+   },
+   "Prabowo Subianto": {
+    "seats": null,
+    "votes": 62576444
+   }
+  },
+  "totals": {
+   "invalid": 1379690,
+   "registered": 193944150,
+   "valid": 133574277
+  }
+ },
+ "pres2019": {
+  "documents": [
+   {
+    "pages": "10, 20, 410, 513",
+    "sha256": "222cdd328b4d15347e5383fbe990bfa438da50dfa9e78a0f255d7e83a6331e89",
+    "title": "KPU, Penyelenggaraan Pemilu Serentak 2019",
+    "url": "https://drive.google.com/file/d/1dc9-tJOguMhFu4slXCT137o78tKxrRS8/view"
+   }
+  ],
+  "rows": {
+   "Joko Widodo": {
+    "seats": null,
+    "votes": 85607362
+   },
+   "Prabowo Subianto": {
+    "seats": null,
+    "votes": 68650239
+   }
+  },
+  "totals": {
+   "invalid": 3754905,
+   "registered": 192770611,
+   "valid": 154257601
+  }
+ },
+ "pres2024": {
+  "documents": [
+   {
+    "pages": "3",
+    "sha256": "ef75cc6840d9b172dccd7a02b646ff485d5305c2e6ef3700b9e410d0ecc2d0d1",
+    "title": "KPU Decision 360/2024",
+    "url": "https://jdih.kpu.go.id/data/data_kepkpu/2024kpt360.pdf"
+   }
+  ],
+  "rows": {
+   "Anies Baswedan": {
+    "seats": null,
+    "votes": 40971906
+   },
+   "Ganjar Pranowo": {
+    "seats": null,
+    "votes": 27040878
+   },
+   "Prabowo Subianto": {
+    "seats": null,
+    "votes": 96214691
+   }
+  },
+  "totals": {}
+ }
+}
