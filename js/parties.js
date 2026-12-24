@@ -8,6 +8,8 @@ const HISTORY = {
   "Golkar": 7, "Indonesian Democratic Party of Struggle": 8, "Gerindra Party": 6, "NasDem Party": 5,
   "National Awakening Party": 4, "Prosperous Justice Party": 3, "National Mandate Party": 2, "Democratic Party": 1,
   "Susilo Bambang Yudhoyono": 1, "Megawati Sukarnoputri": 8, "Joko Widodo": 8, "Prabowo Subianto": 6,
+  "Indonesian National Party (PNI)": 8, "Masyumi": 3, "Nahdlatul Ulama (NU)": 6, "Communist Party (PKI)": "pki",
+  "PPP": "ppp", "Christian parties": 7, "Catholic Party": 1, "PSII": 2, "Perti": 4, "Dayak Unity Party": 5,
   "Wiranto": 7, "Jusuf Kalla": 7, "Amien Rais": 2, "Hamzah Haz": 3, "Anies Baswedan": 5, "Ganjar Pranowo": 8,
 };
 export const historyColour = (name) => (name === "United Development Party" ? "var(--series-ppp)"

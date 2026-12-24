@@ -48,6 +48,1860 @@
   "id": "leg1955",
   "invalid": null,
   "kind": "legislative",
+  "provinces": {
+   "candidates": [
+    "Baperki",
+    "Catholic Party",
+    "Christian parties",
+    "Communist Party (PKI)",
+    "Dayak Unity Party",
+    "Gerinda",
+    "IPKI",
+    "Indonesian National Party (PNI)",
+    "Labour Party",
+    "List of La Ode Ida Effendi",
+    "List of Laode Hadi",
+    "Masyumi",
+    "Murba",
+    "Nahdlatul Ulama (NU)",
+    "Other Islamic parties",
+    "Other nationalist parties",
+    "Others",
+    "PSII",
+    "Parkindo",
+    "Perti",
+    "Socialist Party (PSI)"
+   ],
+   "measure": "percent",
+   "parties": [
+    "Baperki",
+    "Catholic Party",
+    "Christian parties",
+    "Communist Party (PKI)",
+    "Dayak Unity Party",
+    "Gerinda",
+    "IPKI",
+    "Indonesian National Party (PNI)",
+    "Labour Party",
+    "List of La Ode Ida Effendi",
+    "List of Laode Hadi",
+    "Masyumi",
+    "Murba",
+    "Nahdlatul Ulama (NU)",
+    "Other Islamic parties",
+    "Other nationalist parties",
+    "Others",
+    "PSII",
+    "Parkindo",
+    "Perti",
+    "Socialist Party (PSI)"
+   ],
+   "rows": [
+    {
+     "id": "aceh",
+     "ids": [
+      "aceh"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Aceh",
+     "share": [
+      null,
+      null,
+      null,
+      0.01,
+      null,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      null,
+      0.76,
+      null,
+      0.01,
+      null,
+      null,
+      0.05,
+      null,
+      null,
+      0.14,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      1,
+      null,
+      null,
+      null,
+      3,
+      null,
+      null,
+      null,
+      76,
+      null,
+      1,
+      null,
+      null,
+      5,
+      null,
+      null,
+      14,
+      null
+     ]
+    },
+    {
+     "id": "bali",
+     "ids": [
+      "bali"
+     ],
+     "lead": [
+      7
+     ],
+     "name": "Bali",
+     "share": [
+      null,
+      null,
+      null,
+      0.08,
+      null,
+      null,
+      null,
+      0.51,
+      null,
+      null,
+      null,
+      0.02,
+      null,
+      null,
+      null,
+      null,
+      0.07,
+      null,
+      null,
+      null,
+      0.31
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      8,
+      null,
+      null,
+      null,
+      51,
+      null,
+      null,
+      null,
+      2,
+      null,
+      null,
+      null,
+      null,
+      7,
+      null,
+      null,
+      null,
+      31
+     ]
+    },
+    {
+     "id": "kepulauan-bangka-belitung",
+     "ids": [
+      "kepulauan-bangka-belitung"
+     ],
+     "lead": [
+      7
+     ],
+     "name": "Bangka Belitung",
+     "share": [
+      0.06,
+      null,
+      null,
+      0.06,
+      null,
+      null,
+      null,
+      0.41,
+      0.08,
+      null,
+      null,
+      0.19,
+      null,
+      0.07,
+      null,
+      null,
+      0.14,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      6,
+      null,
+      null,
+      6,
+      null,
+      null,
+      null,
+      41,
+      8,
+      null,
+      null,
+      19,
+      null,
+      7,
+      null,
+      null,
+      14,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "banten",
+     "ids": [
+      "banten"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Banten",
+     "share": [
+      null,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      null,
+      0.17,
+      null,
+      null,
+      null,
+      0.36,
+      null,
+      0.1,
+      null,
+      null,
+      0.14,
+      0.2,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      3,
+      null,
+      null,
+      null,
+      17,
+      null,
+      null,
+      null,
+      36,
+      null,
+      10,
+      null,
+      null,
+      14,
+      20,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "bengkulu",
+     "ids": [
+      "bengkulu"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Bengkulu",
+     "share": [
+      null,
+      null,
+      null,
+      0.11,
+      null,
+      null,
+      null,
+      0.04,
+      null,
+      null,
+      null,
+      0.41,
+      null,
+      0.04,
+      null,
+      null,
+      0.07,
+      0.12,
+      null,
+      0.21,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      11,
+      null,
+      null,
+      null,
+      4,
+      null,
+      null,
+      null,
+      41,
+      null,
+      4,
+      null,
+      null,
+      7,
+      12,
+      null,
+      21,
+      null
+     ]
+    },
+    {
+     "id": "jawa-tengah",
+     "ids": [
+      "jawa-tengah"
+     ],
+     "lead": [
+      7
+     ],
+     "name": "Central Java",
+     "share": [
+      null,
+      null,
+      null,
+      0.26,
+      null,
+      null,
+      null,
+      0.35,
+      null,
+      null,
+      null,
+      0.1,
+      null,
+      0.21,
+      null,
+      null,
+      0.09,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      null,
+      35,
+      null,
+      null,
+      null,
+      10,
+      null,
+      21,
+      null,
+      null,
+      9,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-tengah",
+     "ids": [
+      "kalimantan-tengah"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Central Kalimantan",
+     "share": [
+      null,
+      null,
+      null,
+      0.04,
+      null,
+      null,
+      0.1,
+      0.16,
+      null,
+      null,
+      null,
+      0.23,
+      null,
+      0.22,
+      null,
+      null,
+      0.21,
+      null,
+      0.05,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      4,
+      null,
+      null,
+      10,
+      16,
+      null,
+      null,
+      null,
+      23,
+      null,
+      22,
+      null,
+      null,
+      21,
+      null,
+      5,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-tengah",
+     "ids": [
+      "sulawesi-tengah"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Central Sulawesi",
+     "share": [
+      null,
+      null,
+      0.15,
+      0.01,
+      null,
+      null,
+      null,
+      0.08,
+      null,
+      null,
+      null,
+      0.39,
+      null,
+      0.02,
+      null,
+      null,
+      0.02,
+      0.32,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      15,
+      1,
+      null,
+      null,
+      null,
+      8,
+      null,
+      null,
+      null,
+      39,
+      null,
+      2,
+      null,
+      null,
+      2,
+      32,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "jawa-timur",
+     "ids": [
+      "jawa-timur"
+     ],
+     "lead": [
+      13
+     ],
+     "name": "East Java",
+     "share": [
+      null,
+      null,
+      null,
+      0.23,
+      null,
+      null,
+      null,
+      0.23,
+      null,
+      null,
+      null,
+      0.11,
+      null,
+      0.34,
+      null,
+      null,
+      0.09,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      23,
+      null,
+      null,
+      null,
+      23,
+      null,
+      null,
+      null,
+      11,
+      null,
+      34,
+      null,
+      null,
+      9,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-timur",
+     "ids": [
+      "kalimantan-timur"
+     ],
+     "includes": "North Kalimantan",
+     "lead": [
+      11
+     ],
+     "name": "East Kalimantan",
+     "share": [
+      null,
+      0.03,
+      null,
+      0.05,
+      null,
+      null,
+      null,
+      0.19,
+      null,
+      null,
+      null,
+      0.28,
+      null,
+      0.17,
+      null,
+      null,
+      0.19,
+      null,
+      0.01,
+      null,
+      0.08
+     ],
+     "votes": [
+      null,
+      3,
+      null,
+      5,
+      null,
+      null,
+      null,
+      19,
+      null,
+      null,
+      null,
+      28,
+      null,
+      17,
+      null,
+      null,
+      19,
+      null,
+      1,
+      null,
+      8
+     ]
+    },
+    {
+     "id": "nusa-tenggara-timur",
+     "ids": [
+      "nusa-tenggara-timur"
+     ],
+     "lead": [
+      1
+     ],
+     "name": "East Nusa Tenggara",
+     "share": [
+      null,
+      0.49,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.04,
+      null,
+      null,
+      null,
+      0.1,
+      null,
+      null,
+      null,
+      null,
+      0.15,
+      null,
+      0.22,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      49,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4,
+      null,
+      null,
+      null,
+      10,
+      null,
+      null,
+      null,
+      null,
+      15,
+      null,
+      22,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "gorontalo",
+     "ids": [
+      "gorontalo"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Gorontalo",
+     "share": [
+      null,
+      null,
+      null,
+      0.01,
+      null,
+      null,
+      null,
+      0.12,
+      null,
+      null,
+      null,
+      0.37,
+      null,
+      0.11,
+      null,
+      null,
+      0.02,
+      0.36,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      1,
+      null,
+      null,
+      null,
+      12,
+      null,
+      null,
+      null,
+      37,
+      null,
+      11,
+      null,
+      null,
+      2,
+      36,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "dki-jakarta",
+     "ids": [
+      "dki-jakarta"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Jakarta",
+     "share": [
+      null,
+      null,
+      null,
+      0.13,
+      null,
+      null,
+      null,
+      0.2,
+      null,
+      null,
+      null,
+      0.26,
+      null,
+      0.16,
+      0.03,
+      0.21,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      13,
+      null,
+      null,
+      null,
+      20,
+      null,
+      null,
+      null,
+      26,
+      null,
+      16,
+      3,
+      21,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "jambi",
+     "ids": [
+      "jambi"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Jambi",
+     "share": [
+      null,
+      null,
+      null,
+      0.05,
+      null,
+      null,
+      null,
+      0.04,
+      null,
+      null,
+      null,
+      0.53,
+      null,
+      0.12,
+      null,
+      null,
+      0.1,
+      null,
+      null,
+      0.16,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      5,
+      null,
+      null,
+      null,
+      4,
+      null,
+      null,
+      null,
+      53,
+      null,
+      12,
+      null,
+      null,
+      10,
+      null,
+      null,
+      16,
+      null
+     ]
+    },
+    {
+     "id": "lampung",
+     "ids": [
+      "lampung"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Lampung",
+     "share": [
+      null,
+      null,
+      null,
+      0.14,
+      null,
+      null,
+      null,
+      0.19,
+      null,
+      null,
+      null,
+      0.39,
+      null,
+      0.08,
+      null,
+      null,
+      0.09,
+      0.11,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      14,
+      null,
+      null,
+      null,
+      19,
+      null,
+      null,
+      null,
+      39,
+      null,
+      8,
+      null,
+      null,
+      9,
+      11,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "maluku",
+     "ids": [
+      "maluku"
+     ],
+     "includes": "North Maluku",
+     "lead": [
+      2
+     ],
+     "name": "Maluku",
+     "share": [
+      null,
+      null,
+      0.47,
+      0.01,
+      null,
+      null,
+      null,
+      0.07,
+      null,
+      null,
+      null,
+      0.3,
+      null,
+      null,
+      null,
+      null,
+      0.1,
+      0.05,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      47,
+      1,
+      null,
+      null,
+      null,
+      7,
+      null,
+      null,
+      null,
+      30,
+      null,
+      null,
+      null,
+      null,
+      10,
+      5,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-utara",
+     "ids": [
+      "kalimantan-utara"
+     ],
+     "lead": [
+      7
+     ],
+     "name": "North Kalimantan",
+     "share": [
+      null,
+      null,
+      null,
+      0.02,
+      null,
+      null,
+      null,
+      0.46,
+      null,
+      null,
+      null,
+      0.21,
+      0.02,
+      0.03,
+      null,
+      null,
+      0.2,
+      null,
+      0.03,
+      null,
+      0.03
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      2,
+      null,
+      null,
+      null,
+      46,
+      null,
+      null,
+      null,
+      21,
+      2,
+      3,
+      null,
+      null,
+      20,
+      null,
+      3,
+      null,
+      3
+     ]
+    },
+    {
+     "id": "maluku-utara",
+     "ids": [
+      "maluku-utara"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "North Maluku",
+     "share": [
+      null,
+      null,
+      0.22,
+      0.02,
+      null,
+      null,
+      null,
+      0.13,
+      null,
+      null,
+      null,
+      0.45,
+      null,
+      null,
+      null,
+      null,
+      0.18,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      22,
+      2,
+      null,
+      null,
+      null,
+      13,
+      null,
+      null,
+      null,
+      45,
+      null,
+      null,
+      null,
+      null,
+      18,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-utara",
+     "ids": [
+      "sulawesi-utara"
+     ],
+     "includes": "Gorontalo",
+     "lead": [
+      2
+     ],
+     "name": "North Sulawesi",
+     "share": [
+      null,
+      null,
+      0.38,
+      0.1,
+      null,
+      null,
+      null,
+      0.21,
+      null,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      null,
+      null,
+      0.22,
+      0.06,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      38,
+      10,
+      null,
+      null,
+      null,
+      21,
+      null,
+      null,
+      null,
+      3,
+      null,
+      null,
+      null,
+      null,
+      22,
+      6,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sumatera-utara",
+     "ids": [
+      "sumatera-utara"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "North Sumatra",
+     "share": [
+      null,
+      null,
+      0.18,
+      0.16,
+      null,
+      null,
+      null,
+      0.2,
+      null,
+      null,
+      null,
+      0.24,
+      null,
+      0.05,
+      null,
+      null,
+      0.17,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      18,
+      16,
+      null,
+      null,
+      null,
+      20,
+      null,
+      null,
+      null,
+      24,
+      null,
+      5,
+      null,
+      null,
+      17,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "riau",
+     "ids": [
+      "riau"
+     ],
+     "includes": "Kepulauan Riau",
+     "lead": [
+      11
+     ],
+     "name": "Riau",
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.5276,
+      null,
+      null,
+      null,
+      null,
+      0.1141,
+      null,
+      null,
+      0.2026,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      52.76,
+      null,
+      null,
+      null,
+      null,
+      11.41,
+      null,
+      null,
+      20.26,
+      null
+     ]
+    },
+    {
+     "id": "kepulauan-riau",
+     "ids": [
+      "kepulauan-riau"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Riau Islands",
+     "share": [
+      null,
+      null,
+      null,
+      0.09,
+      null,
+      null,
+      null,
+      0.19,
+      null,
+      null,
+      null,
+      0.53,
+      null,
+      0.04,
+      null,
+      null,
+      0.13,
+      null,
+      null,
+      null,
+      0.02
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      9,
+      null,
+      null,
+      null,
+      19,
+      null,
+      null,
+      null,
+      53,
+      null,
+      4,
+      null,
+      null,
+      13,
+      null,
+      null,
+      null,
+      2
+     ]
+    },
+    {
+     "id": "kalimantan-selatan",
+     "ids": [
+      "kalimantan-selatan"
+     ],
+     "lead": [
+      13
+     ],
+     "name": "South Kalimantan",
+     "share": [
+      null,
+      null,
+      null,
+      0.04,
+      null,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      null,
+      0.3,
+      null,
+      0.52,
+      null,
+      null,
+      0.11,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      4,
+      null,
+      null,
+      null,
+      3,
+      null,
+      null,
+      null,
+      30,
+      null,
+      52,
+      null,
+      null,
+      11,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-selatan",
+     "ids": [
+      "sulawesi-selatan"
+     ],
+     "includes": "West Sulawesi",
+     "lead": [
+      11
+     ],
+     "name": "South Sulawesi",
+     "share": [
+      null,
+      null,
+      0.13,
+      0.02,
+      null,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      null,
+      0.38,
+      null,
+      0.17,
+      null,
+      null,
+      0.12,
+      0.13,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      13,
+      2,
+      null,
+      null,
+      null,
+      3,
+      null,
+      null,
+      null,
+      38,
+      null,
+      17,
+      null,
+      null,
+      12,
+      13,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sumatera-selatan",
+     "ids": [
+      "sumatera-selatan"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "South Sumatra",
+     "share": [
+      null,
+      null,
+      null,
+      0.12,
+      null,
+      null,
+      null,
+      0.11,
+      null,
+      null,
+      null,
+      0.49,
+      null,
+      0.09,
+      null,
+      0.06,
+      null,
+      0.1,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      12,
+      null,
+      null,
+      null,
+      11,
+      null,
+      null,
+      null,
+      49,
+      null,
+      9,
+      null,
+      6,
+      null,
+      10,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-tenggara",
+     "ids": [
+      "sulawesi-tenggara"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "Southeast Sulawesi",
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.08,
+      null,
+      0.23,
+      0.17,
+      0.41,
+      null,
+      null,
+      null,
+      null,
+      0.1,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      8,
+      null,
+      23,
+      17,
+      41,
+      null,
+      null,
+      null,
+      null,
+      10,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "jawa-barat",
+     "ids": [
+      "jawa-barat"
+     ],
+     "includes": "Banten",
+     "lead": [
+      11
+     ],
+     "name": "West Java",
+     "share": [
+      null,
+      null,
+      null,
+      0.11,
+      null,
+      null,
+      0.07,
+      0.22,
+      null,
+      null,
+      null,
+      0.26,
+      null,
+      0.1,
+      null,
+      null,
+      0.19,
+      0.06,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      11,
+      null,
+      null,
+      7,
+      22,
+      null,
+      null,
+      null,
+      26,
+      null,
+      10,
+      null,
+      null,
+      19,
+      6,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-barat",
+     "ids": [
+      "kalimantan-barat"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "West Kalimantan",
+     "share": [
+      null,
+      null,
+      null,
+      0.02,
+      0.31,
+      null,
+      null,
+      0.14,
+      null,
+      null,
+      null,
+      0.33,
+      null,
+      0.08,
+      null,
+      null,
+      0.08,
+      null,
+      null,
+      null,
+      0.03
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      2,
+      31,
+      null,
+      null,
+      14,
+      null,
+      null,
+      null,
+      33,
+      null,
+      8,
+      null,
+      null,
+      8,
+      null,
+      null,
+      null,
+      3
+     ]
+    },
+    {
+     "id": "nusa-tenggara-barat",
+     "ids": [
+      "nusa-tenggara-barat"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "West Nusa Tenggara",
+     "share": [
+      null,
+      null,
+      null,
+      0.01,
+      null,
+      null,
+      null,
+      0.15,
+      null,
+      null,
+      null,
+      0.48,
+      null,
+      0.16,
+      null,
+      null,
+      0.2,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      1,
+      null,
+      null,
+      null,
+      15,
+      null,
+      null,
+      null,
+      48,
+      null,
+      16,
+      null,
+      null,
+      20,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-barat",
+     "ids": [
+      "sulawesi-barat"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "West Sulawesi",
+     "share": [
+      null,
+      null,
+      0.16,
+      0.02,
+      null,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      null,
+      0.51,
+      null,
+      0.15,
+      null,
+      null,
+      0.09,
+      0.04,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      16,
+      2,
+      null,
+      null,
+      null,
+      3,
+      null,
+      null,
+      null,
+      51,
+      null,
+      15,
+      null,
+      null,
+      9,
+      4,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sumatera-barat",
+     "ids": [
+      "sumatera-barat"
+     ],
+     "lead": [
+      11
+     ],
+     "name": "West Sumatra",
+     "share": [
+      null,
+      null,
+      null,
+      0.07,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.49,
+      null,
+      null,
+      0.02,
+      0.09,
+      null,
+      null,
+      null,
+      0.28,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      7,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      49,
+      null,
+      null,
+      2,
+      9,
+      null,
+      null,
+      null,
+      28,
+      null
+     ]
+    },
+    {
+     "id": "daerah-istimewa-yogyakarta",
+     "ids": [
+      "daerah-istimewa-yogyakarta"
+     ],
+     "lead": [
+      3
+     ],
+     "name": "Yogyakarta",
+     "share": [
+      null,
+      null,
+      null,
+      0.25,
+      null,
+      0.14,
+      null,
+      0.2,
+      null,
+      null,
+      null,
+      0.14,
+      null,
+      0.1,
+      null,
+      null,
+      0.16,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      25,
+      null,
+      14,
+      null,
+      20,
+      null,
+      null,
+      null,
+      14,
+      null,
+      10,
+      null,
+      null,
+      16,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ],
+   "source": {
+    "accessed": "2026-12-24",
+    "title": "pemilu.asia, election history by province",
+    "url": "http://www.pemilu.asia/?lang=ind&c=54&opt=5&s=143"
+   }
+  },
   "registered": 43104464,
   "rows": [
    {
@@ -260,6 +2114,1512 @@
   "id": "kon1955",
   "invalid": null,
   "kind": "legislative",
+  "provinces": {
+   "candidates": [
+    "Baperki",
+    "Catholic Party",
+    "Christian parties",
+    "Communist Party (PKI)",
+    "Dayak Unity Party",
+    "Gerinda",
+    "IPKI",
+    "Indonesian National Party (PNI)",
+    "Labour Party",
+    "List of La Ode Ida Effendi",
+    "Masyumi",
+    "Murba",
+    "Nahdlatul Ulama (NU)",
+    "Others",
+    "PSII",
+    "Parkindo",
+    "Perti",
+    "Socialist Party (PSI)"
+   ],
+   "measure": "percent",
+   "parties": [
+    "Baperki",
+    "Catholic Party",
+    "Christian parties",
+    "Communist Party (PKI)",
+    "Dayak Unity Party",
+    "Gerinda",
+    "IPKI",
+    "Indonesian National Party (PNI)",
+    "Labour Party",
+    "List of La Ode Ida Effendi",
+    "Masyumi",
+    "Murba",
+    "Nahdlatul Ulama (NU)",
+    "Others",
+    "PSII",
+    "Parkindo",
+    "Perti",
+    "Socialist Party (PSI)"
+   ],
+   "rows": [
+    {
+     "id": "aceh",
+     "ids": [
+      "aceh"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "Aceh",
+     "share": [
+      null,
+      null,
+      null,
+      0.01,
+      null,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      0.76,
+      null,
+      0.02,
+      0.04,
+      null,
+      null,
+      0.13,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      1,
+      null,
+      null,
+      null,
+      3,
+      null,
+      null,
+      76,
+      null,
+      2,
+      4,
+      null,
+      null,
+      13,
+      null
+     ]
+    },
+    {
+     "id": "bali",
+     "ids": [
+      "bali"
+     ],
+     "lead": [
+      7
+     ],
+     "name": "Bali",
+     "share": [
+      null,
+      null,
+      null,
+      0.09,
+      null,
+      null,
+      null,
+      0.56,
+      null,
+      null,
+      0.02,
+      null,
+      null,
+      0.06,
+      null,
+      null,
+      null,
+      0.25
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      9,
+      null,
+      null,
+      null,
+      56,
+      null,
+      null,
+      2,
+      null,
+      null,
+      6,
+      null,
+      null,
+      null,
+      25
+     ]
+    },
+    {
+     "id": "kepulauan-bangka-belitung",
+     "ids": [
+      "kepulauan-bangka-belitung"
+     ],
+     "lead": [
+      7
+     ],
+     "name": "Bangka Belitung",
+     "share": [
+      0.05,
+      null,
+      null,
+      0.08,
+      null,
+      null,
+      null,
+      0.42,
+      0.06,
+      null,
+      0.19,
+      null,
+      0.09,
+      0.12,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      5,
+      null,
+      null,
+      8,
+      null,
+      null,
+      null,
+      42,
+      6,
+      null,
+      19,
+      null,
+      9,
+      12,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "banten",
+     "ids": [
+      "banten"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "Banten",
+     "share": [
+      null,
+      null,
+      null,
+      0.02,
+      null,
+      null,
+      null,
+      0.16,
+      null,
+      null,
+      0.35,
+      null,
+      0.14,
+      0.12,
+      0.21,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      2,
+      null,
+      null,
+      null,
+      16,
+      null,
+      null,
+      35,
+      null,
+      14,
+      12,
+      21,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "bengkulu",
+     "ids": [
+      "bengkulu"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "Bengkulu",
+     "share": [
+      null,
+      null,
+      null,
+      0.11,
+      null,
+      null,
+      null,
+      0.05,
+      null,
+      null,
+      0.41,
+      null,
+      0.04,
+      0.07,
+      0.11,
+      null,
+      0.2,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      11,
+      null,
+      null,
+      null,
+      5,
+      null,
+      null,
+      41,
+      null,
+      4,
+      7,
+      11,
+      null,
+      20,
+      null
+     ]
+    },
+    {
+     "id": "jawa-tengah",
+     "ids": [
+      "jawa-tengah"
+     ],
+     "lead": [
+      7
+     ],
+     "name": "Central Java",
+     "share": [
+      null,
+      null,
+      null,
+      0.26,
+      null,
+      null,
+      null,
+      0.36,
+      null,
+      null,
+      0.09,
+      null,
+      0.21,
+      0.08,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      null,
+      36,
+      null,
+      null,
+      9,
+      null,
+      21,
+      8,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-tengah",
+     "ids": [
+      "kalimantan-tengah"
+     ],
+     "lead": [
+      12
+     ],
+     "name": "Central Kalimantan",
+     "share": [
+      null,
+      null,
+      null,
+      0.06,
+      0.06,
+      null,
+      0.07,
+      0.2,
+      null,
+      null,
+      0.21,
+      null,
+      0.24,
+      0.11,
+      null,
+      0.06,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      6,
+      6,
+      null,
+      7,
+      20,
+      null,
+      null,
+      21,
+      null,
+      24,
+      11,
+      null,
+      6,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-tengah",
+     "ids": [
+      "sulawesi-tengah"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "Central Sulawesi",
+     "share": [
+      null,
+      null,
+      0.22,
+      0.01,
+      null,
+      null,
+      null,
+      0.08,
+      null,
+      null,
+      0.37,
+      null,
+      0.02,
+      0.02,
+      0.28,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      22,
+      1,
+      null,
+      null,
+      null,
+      8,
+      null,
+      null,
+      37,
+      null,
+      2,
+      2,
+      28,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "jawa-timur",
+     "ids": [
+      "jawa-timur"
+     ],
+     "lead": [
+      12
+     ],
+     "name": "East Java",
+     "share": [
+      null,
+      null,
+      null,
+      0.23,
+      null,
+      null,
+      null,
+      0.24,
+      null,
+      null,
+      0.11,
+      null,
+      0.33,
+      0.08,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      23,
+      null,
+      null,
+      null,
+      24,
+      null,
+      null,
+      11,
+      null,
+      33,
+      8,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-timur",
+     "ids": [
+      "kalimantan-timur"
+     ],
+     "includes": "North Kalimantan",
+     "lead": [
+      10
+     ],
+     "name": "East Kalimantan",
+     "share": [
+      null,
+      0.03,
+      null,
+      0.05,
+      null,
+      null,
+      null,
+      0.24,
+      null,
+      null,
+      0.25,
+      null,
+      0.2,
+      0.15,
+      null,
+      0.01,
+      null,
+      0.08
+     ],
+     "votes": [
+      null,
+      3,
+      null,
+      5,
+      null,
+      null,
+      null,
+      24,
+      null,
+      null,
+      25,
+      null,
+      20,
+      15,
+      null,
+      1,
+      null,
+      8
+     ]
+    },
+    {
+     "id": "nusa-tenggara-timur",
+     "ids": [
+      "nusa-tenggara-timur"
+     ],
+     "lead": [
+      1
+     ],
+     "name": "East Nusa Tenggara",
+     "share": [
+      null,
+      0.53,
+      null,
+      0.01,
+      null,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      0.07,
+      null,
+      null,
+      0.16,
+      null,
+      0.2,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      53,
+      null,
+      1,
+      null,
+      null,
+      null,
+      3,
+      null,
+      null,
+      7,
+      null,
+      null,
+      16,
+      null,
+      20,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "gorontalo",
+     "ids": [
+      "gorontalo"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "Gorontalo",
+     "share": [
+      null,
+      null,
+      null,
+      0.01,
+      null,
+      null,
+      null,
+      0.13,
+      null,
+      null,
+      0.37,
+      null,
+      0.12,
+      0.03,
+      0.34,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      1,
+      null,
+      null,
+      null,
+      13,
+      null,
+      null,
+      37,
+      null,
+      12,
+      3,
+      34,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "jambi",
+     "ids": [
+      "jambi"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "Jambi",
+     "share": [
+      null,
+      null,
+      null,
+      0.05,
+      null,
+      null,
+      null,
+      0.05,
+      null,
+      null,
+      0.55,
+      null,
+      0.15,
+      0.1,
+      null,
+      null,
+      0.09,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      5,
+      null,
+      null,
+      null,
+      5,
+      null,
+      null,
+      55,
+      null,
+      15,
+      10,
+      null,
+      null,
+      9,
+      null
+     ]
+    },
+    {
+     "id": "lampung",
+     "ids": [
+      "lampung"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "Lampung",
+     "share": [
+      null,
+      null,
+      null,
+      0.14,
+      null,
+      null,
+      null,
+      0.21,
+      null,
+      null,
+      0.37,
+      null,
+      0.09,
+      0.08,
+      0.1,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      14,
+      null,
+      null,
+      null,
+      21,
+      null,
+      null,
+      37,
+      null,
+      9,
+      8,
+      10,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "maluku",
+     "ids": [
+      "maluku"
+     ],
+     "includes": "North Maluku",
+     "lead": [
+      2
+     ],
+     "name": "Maluku",
+     "share": [
+      null,
+      null,
+      0.47,
+      0.01,
+      null,
+      null,
+      null,
+      0.1,
+      null,
+      null,
+      0.32,
+      null,
+      null,
+      0.07,
+      0.04,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      47,
+      1,
+      null,
+      null,
+      null,
+      10,
+      null,
+      null,
+      32,
+      null,
+      null,
+      7,
+      4,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-utara",
+     "ids": [
+      "kalimantan-utara"
+     ],
+     "lead": [
+      7
+     ],
+     "name": "North Kalimantan",
+     "share": [
+      null,
+      null,
+      null,
+      0.02,
+      null,
+      null,
+      null,
+      0.53,
+      null,
+      null,
+      0.2,
+      0.03,
+      0.04,
+      0.07,
+      null,
+      0.09,
+      null,
+      0.02
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      2,
+      null,
+      null,
+      null,
+      53,
+      null,
+      null,
+      20,
+      3,
+      4,
+      7,
+      null,
+      9,
+      null,
+      2
+     ]
+    },
+    {
+     "id": "maluku-utara",
+     "ids": [
+      "maluku-utara"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "North Maluku",
+     "share": [
+      null,
+      null,
+      0.21,
+      0.02,
+      null,
+      null,
+      null,
+      0.13,
+      null,
+      null,
+      0.44,
+      null,
+      null,
+      0.2,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      21,
+      2,
+      null,
+      null,
+      null,
+      13,
+      null,
+      null,
+      44,
+      null,
+      null,
+      20,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-utara",
+     "ids": [
+      "sulawesi-utara"
+     ],
+     "includes": "Gorontalo",
+     "lead": [
+      2
+     ],
+     "name": "North Sulawesi",
+     "share": [
+      null,
+      null,
+      0.28,
+      0.11,
+      null,
+      null,
+      null,
+      0.26,
+      null,
+      null,
+      0.1,
+      null,
+      null,
+      0.14,
+      0.11,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      28,
+      11,
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      10,
+      null,
+      null,
+      14,
+      11,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sumatera-utara",
+     "ids": [
+      "sumatera-utara"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "North Sumatra",
+     "share": [
+      null,
+      null,
+      0.2,
+      0.18,
+      null,
+      null,
+      null,
+      0.2,
+      null,
+      null,
+      0.23,
+      null,
+      0.06,
+      0.13,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      20,
+      18,
+      null,
+      null,
+      null,
+      20,
+      null,
+      null,
+      23,
+      null,
+      6,
+      13,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "riau",
+     "ids": [
+      "riau"
+     ],
+     "includes": "Kepulauan Riau",
+     "lead": [
+      10
+     ],
+     "name": "Riau",
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.5171,
+      null,
+      null,
+      0.1135,
+      null,
+      null,
+      0.1977,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      51.71,
+      null,
+      null,
+      11.35,
+      null,
+      null,
+      19.77,
+      null
+     ]
+    },
+    {
+     "id": "kepulauan-riau",
+     "ids": [
+      "kepulauan-riau"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "Riau Islands",
+     "share": [
+      null,
+      null,
+      null,
+      0.08,
+      null,
+      null,
+      null,
+      0.24,
+      null,
+      null,
+      0.48,
+      null,
+      0.04,
+      0.14,
+      null,
+      null,
+      null,
+      0.02
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      8,
+      null,
+      null,
+      null,
+      24,
+      null,
+      null,
+      48,
+      null,
+      4,
+      14,
+      null,
+      null,
+      null,
+      2
+     ]
+    },
+    {
+     "id": "kalimantan-selatan",
+     "ids": [
+      "kalimantan-selatan"
+     ],
+     "lead": [
+      12
+     ],
+     "name": "South Kalimantan",
+     "share": [
+      null,
+      null,
+      null,
+      0.04,
+      null,
+      null,
+      null,
+      0.05,
+      null,
+      null,
+      0.29,
+      null,
+      0.53,
+      0.09,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      4,
+      null,
+      null,
+      null,
+      5,
+      null,
+      null,
+      29,
+      null,
+      53,
+      9,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-selatan",
+     "ids": [
+      "sulawesi-selatan"
+     ],
+     "includes": "West Sulawesi",
+     "lead": [
+      10
+     ],
+     "name": "South Sulawesi",
+     "share": [
+      null,
+      null,
+      0.12,
+      0.02,
+      null,
+      null,
+      null,
+      0.04,
+      null,
+      null,
+      0.39,
+      null,
+      0.17,
+      0.15,
+      0.11,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      12,
+      2,
+      null,
+      null,
+      null,
+      4,
+      null,
+      null,
+      39,
+      null,
+      17,
+      15,
+      11,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-tenggara",
+     "ids": [
+      "sulawesi-tenggara"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "Southeast Sulawesi",
+     "share": [
+      null,
+      null,
+      null,
+      0.01,
+      null,
+      null,
+      null,
+      0.2,
+      null,
+      0.16,
+      0.46,
+      null,
+      null,
+      0.16,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      1,
+      null,
+      null,
+      null,
+      20,
+      null,
+      16,
+      46,
+      null,
+      null,
+      16,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "jawa-barat",
+     "ids": [
+      "jawa-barat"
+     ],
+     "includes": "Banten",
+     "lead": [
+      10
+     ],
+     "name": "West Java",
+     "share": [
+      null,
+      null,
+      null,
+      0.13,
+      null,
+      null,
+      0.07,
+      0.23,
+      null,
+      null,
+      0.24,
+      null,
+      0.1,
+      0.19,
+      0.04,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      13,
+      null,
+      null,
+      7,
+      23,
+      null,
+      null,
+      24,
+      null,
+      10,
+      19,
+      4,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-barat",
+     "ids": [
+      "kalimantan-barat"
+     ],
+     "lead": [
+      4
+     ],
+     "name": "West Kalimantan",
+     "share": [
+      null,
+      null,
+      null,
+      0.02,
+      0.33,
+      null,
+      null,
+      0.16,
+      null,
+      null,
+      0.32,
+      null,
+      0.07,
+      0.06,
+      null,
+      null,
+      null,
+      0.03
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      2,
+      33,
+      null,
+      null,
+      16,
+      null,
+      null,
+      32,
+      null,
+      7,
+      6,
+      null,
+      null,
+      null,
+      3
+     ]
+    },
+    {
+     "id": "nusa-tenggara-barat",
+     "ids": [
+      "nusa-tenggara-barat"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "West Nusa Tenggara",
+     "share": [
+      null,
+      null,
+      null,
+      0.01,
+      null,
+      null,
+      null,
+      0.17,
+      null,
+      null,
+      0.47,
+      null,
+      0.16,
+      0.18,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      1,
+      null,
+      null,
+      null,
+      17,
+      null,
+      null,
+      47,
+      null,
+      16,
+      18,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-barat",
+     "ids": [
+      "sulawesi-barat"
+     ],
+     "lead": [
+      10
+     ],
+     "name": "West Sulawesi",
+     "share": [
+      null,
+      null,
+      0.15,
+      0.01,
+      null,
+      null,
+      null,
+      0.05,
+      null,
+      null,
+      0.55,
+      null,
+      0.14,
+      0.06,
+      0.04,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      15,
+      1,
+      null,
+      null,
+      null,
+      5,
+      null,
+      null,
+      55,
+      null,
+      14,
+      6,
+      4,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "daerah-istimewa-yogyakarta",
+     "ids": [
+      "daerah-istimewa-yogyakarta"
+     ],
+     "lead": [
+      7
+     ],
+     "name": "Yogyakarta",
+     "share": [
+      null,
+      null,
+      null,
+      0.23,
+      null,
+      0.15,
+      null,
+      0.24,
+      null,
+      null,
+      0.13,
+      null,
+      0.11,
+      0.14,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      null,
+      23,
+      null,
+      15,
+      null,
+      24,
+      null,
+      null,
+      13,
+      null,
+      11,
+      14,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ],
+   "source": {
+    "accessed": "2026-12-24",
+    "title": "pemilu.asia, election history by province",
+    "url": "http://www.pemilu.asia/?lang=ind&c=54&opt=5&s=143"
+   }
+  },
   "registered": null,
   "rows": [
    {
@@ -517,6 +3877,1266 @@
   "id": "leg1971",
   "invalid": null,
   "kind": "legislative",
+  "provinces": {
+   "candidates": [
+    "Catholic Party",
+    "Christian parties",
+    "Golkar",
+    "Indonesian National Party (PNI)",
+    "Nahdlatul Ulama (NU)",
+    "Other Islamic parties",
+    "Other nationalist parties",
+    "Others",
+    "PSII",
+    "Parkindo",
+    "Parmusi",
+    "Perti"
+   ],
+   "measure": "percent",
+   "parties": [
+    "Catholic Party",
+    "Christian parties",
+    "Golkar",
+    "Indonesian National Party (PNI)",
+    "Nahdlatul Ulama (NU)",
+    "Other Islamic parties",
+    "Other nationalist parties",
+    "Others",
+    "PSII",
+    "Parkindo",
+    "Parmusi",
+    "Perti"
+   ],
+   "rows": [
+    {
+     "id": "aceh",
+     "ids": [
+      "aceh"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Aceh",
+     "share": [
+      null,
+      null,
+      0.5,
+      null,
+      0.09,
+      null,
+      null,
+      null,
+      0.08,
+      null,
+      null,
+      0.13
+     ],
+     "votes": [
+      null,
+      null,
+      50,
+      null,
+      9,
+      null,
+      null,
+      null,
+      8,
+      null,
+      null,
+      13
+     ]
+    },
+    {
+     "id": "bali",
+     "ids": [
+      "bali"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Bali",
+     "share": [
+      null,
+      null,
+      0.83,
+      0.12,
+      0.02,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      0.01,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      83,
+      12,
+      2,
+      null,
+      null,
+      3,
+      null,
+      null,
+      1,
+      null
+     ]
+    },
+    {
+     "id": "kepulauan-bangka-belitung",
+     "ids": [
+      "kepulauan-bangka-belitung"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Bangka Belitung",
+     "share": [
+      null,
+      null,
+      0.66,
+      0.11,
+      0.11,
+      null,
+      null,
+      0.08,
+      null,
+      null,
+      0.05,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      66,
+      11,
+      11,
+      null,
+      null,
+      8,
+      null,
+      null,
+      5,
+      null
+     ]
+    },
+    {
+     "id": "banten",
+     "ids": [
+      "banten"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Banten",
+     "share": [
+      null,
+      null,
+      0.66,
+      0.02,
+      0.16,
+      null,
+      null,
+      0.02,
+      0.08,
+      null,
+      0.07,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      66,
+      2,
+      16,
+      null,
+      null,
+      2,
+      8,
+      null,
+      7,
+      null
+     ]
+    },
+    {
+     "id": "bengkulu",
+     "ids": [
+      "bengkulu"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Bengkulu",
+     "share": [
+      null,
+      null,
+      0.83,
+      null,
+      0.03,
+      null,
+      null,
+      0.01,
+      0.02,
+      null,
+      0.09,
+      0.02
+     ],
+     "votes": [
+      null,
+      null,
+      83,
+      null,
+      3,
+      null,
+      null,
+      1,
+      2,
+      null,
+      9,
+      2
+     ]
+    },
+    {
+     "id": "jawa-tengah",
+     "ids": [
+      "jawa-tengah"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Central Java",
+     "share": [
+      null,
+      null,
+      0.5,
+      0.19,
+      0.23,
+      null,
+      null,
+      0.02,
+      null,
+      null,
+      0.05,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      50,
+      19,
+      23,
+      null,
+      null,
+      2,
+      null,
+      null,
+      5,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-tengah",
+     "ids": [
+      "kalimantan-tengah"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Central Kalimantan",
+     "share": [
+      null,
+      null,
+      0.81,
+      null,
+      0.12,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      0.03,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      81,
+      null,
+      12,
+      null,
+      null,
+      3,
+      null,
+      null,
+      3,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-tengah",
+     "ids": [
+      "sulawesi-tengah"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Central Sulawesi",
+     "share": [
+      null,
+      0.03,
+      0.77,
+      0.01,
+      0.04,
+      null,
+      null,
+      null,
+      0.11,
+      null,
+      0.03,
+      null
+     ],
+     "votes": [
+      null,
+      3,
+      77,
+      1,
+      4,
+      null,
+      null,
+      null,
+      11,
+      null,
+      3,
+      null
+     ]
+    },
+    {
+     "id": "jawa-timur",
+     "ids": [
+      "jawa-timur"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "East Java",
+     "share": [
+      null,
+      null,
+      0.55,
+      0.05,
+      0.35,
+      null,
+      null,
+      0.02,
+      null,
+      null,
+      0.03,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      55,
+      5,
+      35,
+      null,
+      null,
+      2,
+      null,
+      null,
+      3,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-timur",
+     "ids": [
+      "kalimantan-timur"
+     ],
+     "includes": "North Kalimantan",
+     "lead": [
+      2
+     ],
+     "name": "East Kalimantan",
+     "share": [
+      0.03,
+      null,
+      0.55,
+      0.06,
+      0.23,
+      null,
+      null,
+      0.05,
+      null,
+      0.02,
+      0.06,
+      null
+     ],
+     "votes": [
+      3,
+      null,
+      55,
+      6,
+      23,
+      null,
+      null,
+      5,
+      null,
+      2,
+      6,
+      null
+     ]
+    },
+    {
+     "id": "nusa-tenggara-timur",
+     "ids": [
+      "nusa-tenggara-timur"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "East Nusa Tenggara",
+     "share": [
+      0.19,
+      null,
+      0.6,
+      0.03,
+      null,
+      null,
+      null,
+      0.02,
+      null,
+      0.14,
+      null,
+      null
+     ],
+     "votes": [
+      19,
+      null,
+      60,
+      3,
+      null,
+      null,
+      null,
+      2,
+      null,
+      14,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "gorontalo",
+     "ids": [
+      "gorontalo"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Gorontalo",
+     "share": [
+      null,
+      null,
+      0.39,
+      0.09,
+      0.14,
+      null,
+      null,
+      null,
+      0.24,
+      null,
+      0.14,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      39,
+      9,
+      14,
+      null,
+      null,
+      null,
+      24,
+      null,
+      14,
+      null
+     ]
+    },
+    {
+     "id": "dki-jakarta",
+     "ids": [
+      "dki-jakarta"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Jakarta",
+     "share": [
+      null,
+      null,
+      0.46,
+      0.11,
+      0.23,
+      0.05,
+      0.06,
+      null,
+      null,
+      null,
+      0.08,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      46,
+      11,
+      23,
+      5,
+      6,
+      null,
+      null,
+      null,
+      8,
+      null
+     ]
+    },
+    {
+     "id": "jambi",
+     "ids": [
+      "jambi"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Jambi",
+     "share": [
+      null,
+      null,
+      0.88,
+      0.01,
+      0.05,
+      null,
+      null,
+      0.02,
+      null,
+      null,
+      0.04,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      88,
+      1,
+      5,
+      null,
+      null,
+      2,
+      null,
+      null,
+      4,
+      null
+     ]
+    },
+    {
+     "id": "lampung",
+     "ids": [
+      "lampung"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Lampung",
+     "share": [
+      null,
+      null,
+      0.72,
+      0.04,
+      0.11,
+      null,
+      null,
+      0.02,
+      0.04,
+      null,
+      0.07,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      72,
+      4,
+      11,
+      null,
+      null,
+      2,
+      4,
+      null,
+      7,
+      null
+     ]
+    },
+    {
+     "id": "maluku",
+     "ids": [
+      "maluku"
+     ],
+     "includes": "North Maluku",
+     "lead": [
+      2
+     ],
+     "name": "Maluku",
+     "share": [
+      null,
+      0.22,
+      0.48,
+      0.04,
+      0.07,
+      null,
+      null,
+      0.01,
+      0.03,
+      null,
+      0.15,
+      null
+     ],
+     "votes": [
+      null,
+      22,
+      48,
+      4,
+      7,
+      null,
+      null,
+      1,
+      3,
+      null,
+      15,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-utara",
+     "ids": [
+      "kalimantan-utara"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "North Kalimantan",
+     "share": [
+      null,
+      null,
+      0.56,
+      0.02,
+      0.08,
+      null,
+      null,
+      0.07,
+      null,
+      0.24,
+      0.02,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      56,
+      2,
+      8,
+      null,
+      null,
+      7,
+      null,
+      24,
+      2,
+      null
+     ]
+    },
+    {
+     "id": "maluku-utara",
+     "ids": [
+      "maluku-utara"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "North Maluku",
+     "share": [
+      null,
+      0.16,
+      0.43,
+      0.06,
+      0.08,
+      null,
+      null,
+      0.04,
+      null,
+      null,
+      0.24,
+      null
+     ],
+     "votes": [
+      null,
+      16,
+      43,
+      6,
+      8,
+      null,
+      null,
+      4,
+      null,
+      null,
+      24,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-utara",
+     "ids": [
+      "sulawesi-utara"
+     ],
+     "includes": "Gorontalo",
+     "lead": [
+      2
+     ],
+     "name": "North Sulawesi",
+     "share": [
+      null,
+      0.12,
+      0.69,
+      0.05,
+      0.02,
+      null,
+      null,
+      0.02,
+      0.08,
+      null,
+      0.02,
+      null
+     ],
+     "votes": [
+      null,
+      12,
+      69,
+      5,
+      2,
+      null,
+      null,
+      2,
+      8,
+      null,
+      2,
+      null
+     ]
+    },
+    {
+     "id": "sumatera-utara",
+     "ids": [
+      "sumatera-utara"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "North Sumatra",
+     "share": [
+      null,
+      0.06,
+      0.7,
+      0.07,
+      0.05,
+      null,
+      null,
+      0.05,
+      null,
+      null,
+      0.07,
+      null
+     ],
+     "votes": [
+      null,
+      6,
+      70,
+      7,
+      5,
+      null,
+      null,
+      5,
+      null,
+      null,
+      7,
+      null
+     ]
+    },
+    {
+     "id": "riau",
+     "ids": [
+      "riau"
+     ],
+     "includes": "Kepulauan Riau",
+     "lead": [
+      2
+     ],
+     "name": "Riau",
+     "share": [
+      null,
+      null,
+      0.7568,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      75.68,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "kepulauan-riau",
+     "ids": [
+      "kepulauan-riau"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Riau Islands",
+     "share": [
+      null,
+      null,
+      0.81,
+      0.02,
+      0.09,
+      null,
+      null,
+      0.04,
+      null,
+      null,
+      0.04,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      81,
+      2,
+      9,
+      null,
+      null,
+      4,
+      null,
+      null,
+      4,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-selatan",
+     "ids": [
+      "kalimantan-selatan"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "South Kalimantan",
+     "share": [
+      null,
+      null,
+      0.65,
+      null,
+      0.26,
+      null,
+      null,
+      0.02,
+      null,
+      null,
+      0.07,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      65,
+      null,
+      26,
+      null,
+      null,
+      2,
+      null,
+      null,
+      7,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-selatan",
+     "ids": [
+      "sulawesi-selatan"
+     ],
+     "includes": "West Sulawesi",
+     "lead": [
+      2
+     ],
+     "name": "South Sulawesi",
+     "share": [
+      null,
+      0.02,
+      0.79,
+      null,
+      0.09,
+      null,
+      null,
+      0.01,
+      0.04,
+      null,
+      0.05,
+      null
+     ],
+     "votes": [
+      null,
+      2,
+      79,
+      null,
+      9,
+      null,
+      null,
+      1,
+      4,
+      null,
+      5,
+      null
+     ]
+    },
+    {
+     "id": "sumatera-selatan",
+     "ids": [
+      "sumatera-selatan"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "South Sumatra",
+     "share": [
+      null,
+      null,
+      0.62,
+      0.04,
+      0.11,
+      null,
+      null,
+      null,
+      0.07,
+      null,
+      0.13,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      62,
+      4,
+      11,
+      null,
+      null,
+      null,
+      7,
+      null,
+      13,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-tenggara",
+     "ids": [
+      "sulawesi-tenggara"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Southeast Sulawesi",
+     "share": [
+      null,
+      null,
+      0.93,
+      null,
+      0.02,
+      null,
+      null,
+      0.03,
+      null,
+      null,
+      0.02,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      93,
+      null,
+      2,
+      null,
+      null,
+      3,
+      null,
+      null,
+      2,
+      null
+     ]
+    },
+    {
+     "id": "jawa-barat",
+     "ids": [
+      "jawa-barat"
+     ],
+     "includes": "Banten",
+     "lead": [
+      2
+     ],
+     "name": "West Java",
+     "share": [
+      null,
+      null,
+      0.78,
+      0.02,
+      0.13,
+      null,
+      null,
+      0.01,
+      0.02,
+      null,
+      0.04,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      78,
+      2,
+      13,
+      null,
+      null,
+      1,
+      2,
+      null,
+      4,
+      null
+     ]
+    },
+    {
+     "id": "kalimantan-barat",
+     "ids": [
+      "kalimantan-barat"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "West Kalimantan",
+     "share": [
+      0.07,
+      null,
+      0.67,
+      0.03,
+      0.11,
+      null,
+      null,
+      0.06,
+      null,
+      null,
+      0.07,
+      null
+     ],
+     "votes": [
+      7,
+      null,
+      67,
+      3,
+      11,
+      null,
+      null,
+      6,
+      null,
+      null,
+      7,
+      null
+     ]
+    },
+    {
+     "id": "nusa-tenggara-barat",
+     "ids": [
+      "nusa-tenggara-barat"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "West Nusa Tenggara",
+     "share": [
+      null,
+      null,
+      0.7,
+      0.05,
+      0.14,
+      null,
+      null,
+      0.06,
+      null,
+      null,
+      0.05,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      70,
+      5,
+      14,
+      null,
+      null,
+      6,
+      null,
+      null,
+      5,
+      null
+     ]
+    },
+    {
+     "id": "sulawesi-barat",
+     "ids": [
+      "sulawesi-barat"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "West Sulawesi",
+     "share": [
+      null,
+      0.01,
+      0.75,
+      0.01,
+      0.14,
+      null,
+      null,
+      0.02,
+      0.05,
+      null,
+      0.03,
+      null
+     ],
+     "votes": [
+      null,
+      1,
+      75,
+      1,
+      14,
+      null,
+      null,
+      2,
+      5,
+      null,
+      3,
+      null
+     ]
+    },
+    {
+     "id": "sumatera-barat",
+     "ids": [
+      "sumatera-barat"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "West Sumatra",
+     "share": [
+      null,
+      null,
+      0.63,
+      null,
+      0.04,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.22,
+      0.07
+     ],
+     "votes": [
+      null,
+      null,
+      63,
+      null,
+      4,
+      null,
+      null,
+      null,
+      null,
+      null,
+      22,
+      7
+     ]
+    },
+    {
+     "id": "daerah-istimewa-yogyakarta",
+     "ids": [
+      "daerah-istimewa-yogyakarta"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Yogyakarta",
+     "share": [
+      null,
+      null,
+      0.63,
+      0.1,
+      0.11,
+      null,
+      null,
+      0.06,
+      null,
+      null,
+      0.09,
+      null
+     ],
+     "votes": [
+      null,
+      null,
+      63,
+      10,
+      11,
+      null,
+      null,
+      6,
+      null,
+      null,
+      9,
+      null
+     ]
+    }
+   ],
+   "source": {
+    "accessed": "2026-12-24",
+    "title": "pemilu.asia, election history by province",
+    "url": "http://www.pemilu.asia/?lang=ind&c=54&opt=5&s=143"
+   }
+  },
   "registered": 58179245,
   "rows": [
    {
@@ -626,6 +5246,792 @@
   "id": "leg1977",
   "invalid": null,
   "kind": "legislative",
+  "provinces": {
+   "candidates": [
+    "Golkar",
+    "PDI",
+    "PPP"
+   ],
+   "measure": "percent",
+   "parties": [
+    "Golkar",
+    "PDI",
+    "PPP"
+   ],
+   "rows": [
+    {
+     "id": "aceh",
+     "ids": [
+      "aceh"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Aceh",
+     "share": [
+      0.41,
+      0.02,
+      0.57
+     ],
+     "votes": [
+      41,
+      2,
+      57
+     ]
+    },
+    {
+     "id": "bali",
+     "ids": [
+      "bali"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Bali",
+     "share": [
+      0.85,
+      0.13,
+      0.02
+     ],
+     "votes": [
+      85,
+      13,
+      2
+     ]
+    },
+    {
+     "id": "kepulauan-bangka-belitung",
+     "ids": [
+      "kepulauan-bangka-belitung"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Bangka Belitung",
+     "share": [
+      0.46,
+      0.17,
+      0.37
+     ],
+     "votes": [
+      46,
+      17,
+      37
+     ]
+    },
+    {
+     "id": "banten",
+     "ids": [
+      "banten"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Banten",
+     "share": [
+      0.56,
+      0.03,
+      0.41
+     ],
+     "votes": [
+      56,
+      3,
+      41
+     ]
+    },
+    {
+     "id": "bengkulu",
+     "ids": [
+      "bengkulu"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Bengkulu",
+     "share": [
+      0.76,
+      0.02,
+      0.22
+     ],
+     "votes": [
+      76,
+      2,
+      22
+     ]
+    },
+    {
+     "id": "jawa-tengah",
+     "ids": [
+      "jawa-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Java",
+     "share": [
+      0.53,
+      0.19,
+      0.28
+     ],
+     "votes": [
+      53,
+      19,
+      28
+     ]
+    },
+    {
+     "id": "kalimantan-tengah",
+     "ids": [
+      "kalimantan-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Kalimantan",
+     "share": [
+      0.7,
+      0.04,
+      0.27
+     ],
+     "votes": [
+      70,
+      4,
+      27
+     ]
+    },
+    {
+     "id": "papua-tengah",
+     "ids": [
+      "papua-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Papua",
+     "share": [
+      0.93,
+      0.03,
+      0.04
+     ],
+     "votes": [
+      93,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "sulawesi-tengah",
+     "ids": [
+      "sulawesi-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Sulawesi",
+     "share": [
+      0.79,
+      0.01,
+      0.19
+     ],
+     "votes": [
+      79,
+      1,
+      19
+     ]
+    },
+    {
+     "id": "jawa-timur",
+     "ids": [
+      "jawa-timur"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "East Java",
+     "share": [
+      0.59,
+      0.05,
+      0.36
+     ],
+     "votes": [
+      59,
+      5,
+      36
+     ]
+    },
+    {
+     "id": "kalimantan-timur",
+     "ids": [
+      "kalimantan-timur"
+     ],
+     "includes": "North Kalimantan",
+     "lead": [
+      0
+     ],
+     "name": "East Kalimantan",
+     "share": [
+      0.53,
+      0.08,
+      0.39
+     ],
+     "votes": [
+      53,
+      8,
+      39
+     ]
+    },
+    {
+     "id": "nusa-tenggara-timur",
+     "ids": [
+      "nusa-tenggara-timur"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "East Nusa Tenggara",
+     "share": [
+      0.9,
+      0.08,
+      0.02
+     ],
+     "votes": [
+      90,
+      8,
+      2
+     ]
+    },
+    {
+     "id": "gorontalo",
+     "ids": [
+      "gorontalo"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Gorontalo",
+     "share": [
+      0.5,
+      0.09,
+      0.41
+     ],
+     "votes": [
+      50,
+      9,
+      41
+     ]
+    },
+    {
+     "id": "papua-pegunungan",
+     "ids": [
+      "papua-pegunungan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Highland Papua",
+     "share": [
+      0.95,
+      null,
+      0.05
+     ],
+     "votes": [
+      95,
+      null,
+      5
+     ]
+    },
+    {
+     "id": "dki-jakarta",
+     "ids": [
+      "dki-jakarta"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Jakarta",
+     "share": [
+      0.39,
+      0.17,
+      0.43
+     ],
+     "votes": [
+      39,
+      17,
+      43
+     ]
+    },
+    {
+     "id": "jambi",
+     "ids": [
+      "jambi"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Jambi",
+     "share": [
+      0.83,
+      0.01,
+      0.16
+     ],
+     "votes": [
+      83,
+      1,
+      16
+     ]
+    },
+    {
+     "id": "lampung",
+     "ids": [
+      "lampung"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Lampung",
+     "share": [
+      0.62,
+      0.07,
+      0.31
+     ],
+     "votes": [
+      62,
+      7,
+      31
+     ]
+    },
+    {
+     "id": "maluku",
+     "ids": [
+      "maluku"
+     ],
+     "includes": "North Maluku",
+     "lead": [
+      0
+     ],
+     "name": "Maluku",
+     "share": [
+      0.74,
+      0.1,
+      0.16
+     ],
+     "votes": [
+      74,
+      10,
+      16
+     ]
+    },
+    {
+     "id": "kalimantan-utara",
+     "ids": [
+      "kalimantan-utara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "North Kalimantan",
+     "share": [
+      0.78,
+      0.07,
+      0.15
+     ],
+     "votes": [
+      78,
+      7,
+      15
+     ]
+    },
+    {
+     "id": "maluku-utara",
+     "ids": [
+      "maluku-utara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "North Maluku",
+     "share": [
+      0.68,
+      0.08,
+      0.24
+     ],
+     "votes": [
+      68,
+      8,
+      24
+     ]
+    },
+    {
+     "id": "sulawesi-utara",
+     "ids": [
+      "sulawesi-utara"
+     ],
+     "includes": "Gorontalo",
+     "lead": [
+      0
+     ],
+     "name": "North Sulawesi",
+     "share": [
+      0.81,
+      0.1,
+      0.09
+     ],
+     "votes": [
+      81,
+      10,
+      9
+     ]
+    },
+    {
+     "id": "sumatera-utara",
+     "ids": [
+      "sumatera-utara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "North Sumatra",
+     "share": [
+      0.66,
+      0.11,
+      0.22
+     ],
+     "votes": [
+      66,
+      11,
+      22
+     ]
+    },
+    {
+     "id": "papua",
+     "ids": [
+      "papua"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Papua",
+     "share": [
+      0.76,
+      0.07,
+      0.17
+     ],
+     "votes": [
+      76,
+      7,
+      17
+     ]
+    },
+    {
+     "id": "riau",
+     "ids": [
+      "riau"
+     ],
+     "includes": "Kepulauan Riau",
+     "lead": [
+      0
+     ],
+     "name": "Riau",
+     "share": [
+      0.6194,
+      null,
+      0.3575
+     ],
+     "votes": [
+      61.94,
+      null,
+      35.75
+     ]
+    },
+    {
+     "id": "kepulauan-riau",
+     "ids": [
+      "kepulauan-riau"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Riau Islands",
+     "share": [
+      0.69,
+      0.05,
+      0.26
+     ],
+     "votes": [
+      69,
+      5,
+      26
+     ]
+    },
+    {
+     "id": "kalimantan-selatan",
+     "ids": [
+      "kalimantan-selatan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "South Kalimantan",
+     "share": [
+      0.5,
+      0.01,
+      0.49
+     ],
+     "votes": [
+      50,
+      1,
+      49
+     ]
+    },
+    {
+     "id": "papua-selatan",
+     "ids": [
+      "papua-selatan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "South Papua",
+     "share": [
+      0.95,
+      0.01,
+      0.04
+     ],
+     "votes": [
+      95,
+      1,
+      4
+     ]
+    },
+    {
+     "id": "sulawesi-selatan",
+     "ids": [
+      "sulawesi-selatan"
+     ],
+     "includes": "West Sulawesi",
+     "lead": [
+      0
+     ],
+     "name": "South Sulawesi",
+     "share": [
+      0.85,
+      0.01,
+      0.14
+     ],
+     "votes": [
+      85,
+      1,
+      14
+     ]
+    },
+    {
+     "id": "sumatera-selatan",
+     "ids": [
+      "sumatera-selatan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "South Sumatra",
+     "share": [
+      0.5,
+      0.08,
+      0.43
+     ],
+     "votes": [
+      50,
+      8,
+      43
+     ]
+    },
+    {
+     "id": "sulawesi-tenggara",
+     "ids": [
+      "sulawesi-tenggara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Southeast Sulawesi",
+     "share": [
+      0.96,
+      0.01,
+      0.03
+     ],
+     "votes": [
+      96,
+      1,
+      3
+     ]
+    },
+    {
+     "id": "papua-barat-daya",
+     "ids": [
+      "papua-barat-daya"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Southwest Papua",
+     "share": [
+      0.77,
+      0.1,
+      0.13
+     ],
+     "votes": [
+      77,
+      10,
+      13
+     ]
+    },
+    {
+     "id": "jawa-barat",
+     "ids": [
+      "jawa-barat"
+     ],
+     "includes": "Banten",
+     "lead": [
+      0
+     ],
+     "name": "West Java",
+     "share": [
+      0.68,
+      0.05,
+      0.27
+     ],
+     "votes": [
+      68,
+      5,
+      27
+     ]
+    },
+    {
+     "id": "kalimantan-barat",
+     "ids": [
+      "kalimantan-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Kalimantan",
+     "share": [
+      0.69,
+      0.09,
+      0.22
+     ],
+     "votes": [
+      69,
+      9,
+      22
+     ]
+    },
+    {
+     "id": "nusa-tenggara-barat",
+     "ids": [
+      "nusa-tenggara-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Nusa Tenggara",
+     "share": [
+      0.57,
+      0.06,
+      0.37
+     ],
+     "votes": [
+      57,
+      6,
+      37
+     ]
+    },
+    {
+     "id": "papua-barat",
+     "ids": [
+      "papua-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Papua",
+     "share": [
+      0.86,
+      0.04,
+      0.1
+     ],
+     "votes": [
+      86,
+      4,
+      10
+     ]
+    },
+    {
+     "id": "sulawesi-barat",
+     "ids": [
+      "sulawesi-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Sulawesi",
+     "share": [
+      0.84,
+      0.01,
+      0.15
+     ],
+     "votes": [
+      84,
+      1,
+      15
+     ]
+    },
+    {
+     "id": "sumatera-barat",
+     "ids": [
+      "sumatera-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Sumatra",
+     "share": [
+      0.67,
+      null,
+      0.32
+     ],
+     "votes": [
+      67,
+      null,
+      32
+     ]
+    },
+    {
+     "id": "daerah-istimewa-yogyakarta",
+     "ids": [
+      "daerah-istimewa-yogyakarta"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Yogyakarta",
+     "share": [
+      0.57,
+      0.2,
+      0.23
+     ],
+     "votes": [
+      57,
+      20,
+      23
+     ]
+    }
+   ],
+   "source": {
+    "accessed": "2026-12-24",
+    "title": "pemilu.asia, election history by province",
+    "url": "http://www.pemilu.asia/?lang=ind&c=54&opt=5&s=143"
+   }
+  },
   "registered": 70378750,
   "rows": [
    {
@@ -686,6 +6092,792 @@
   "id": "leg1982",
   "invalid": null,
   "kind": "legislative",
+  "provinces": {
+   "candidates": [
+    "Golkar",
+    "PDI",
+    "PPP"
+   ],
+   "measure": "percent",
+   "parties": [
+    "Golkar",
+    "PDI",
+    "PPP"
+   ],
+   "rows": [
+    {
+     "id": "aceh",
+     "ids": [
+      "aceh"
+     ],
+     "lead": [
+      2
+     ],
+     "name": "Aceh",
+     "share": [
+      0.37,
+      0.04,
+      0.59
+     ],
+     "votes": [
+      37,
+      4,
+      59
+     ]
+    },
+    {
+     "id": "bali",
+     "ids": [
+      "bali"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Bali",
+     "share": [
+      0.88,
+      0.1,
+      0.02
+     ],
+     "votes": [
+      88,
+      10,
+      2
+     ]
+    },
+    {
+     "id": "kepulauan-bangka-belitung",
+     "ids": [
+      "kepulauan-bangka-belitung"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Bangka Belitung",
+     "share": [
+      0.65,
+      0.07,
+      0.28
+     ],
+     "votes": [
+      65,
+      7,
+      28
+     ]
+    },
+    {
+     "id": "banten",
+     "ids": [
+      "banten"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Banten",
+     "share": [
+      0.54,
+      0.07,
+      0.39
+     ],
+     "votes": [
+      54,
+      7,
+      39
+     ]
+    },
+    {
+     "id": "bengkulu",
+     "ids": [
+      "bengkulu"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Bengkulu",
+     "share": [
+      0.71,
+      0.03,
+      0.26
+     ],
+     "votes": [
+      71,
+      3,
+      26
+     ]
+    },
+    {
+     "id": "jawa-tengah",
+     "ids": [
+      "jawa-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Java",
+     "share": [
+      0.61,
+      0.12,
+      0.28
+     ],
+     "votes": [
+      61,
+      12,
+      28
+     ]
+    },
+    {
+     "id": "kalimantan-tengah",
+     "ids": [
+      "kalimantan-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Kalimantan",
+     "share": [
+      0.84,
+      0.01,
+      0.15
+     ],
+     "votes": [
+      84,
+      1,
+      15
+     ]
+    },
+    {
+     "id": "papua-tengah",
+     "ids": [
+      "papua-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Papua",
+     "share": [
+      0.88,
+      0.07,
+      0.05
+     ],
+     "votes": [
+      88,
+      7,
+      5
+     ]
+    },
+    {
+     "id": "sulawesi-tengah",
+     "ids": [
+      "sulawesi-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Sulawesi",
+     "share": [
+      0.81,
+      0.03,
+      0.16
+     ],
+     "votes": [
+      81,
+      3,
+      16
+     ]
+    },
+    {
+     "id": "jawa-timur",
+     "ids": [
+      "jawa-timur"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "East Java",
+     "share": [
+      0.57,
+      0.07,
+      0.37
+     ],
+     "votes": [
+      57,
+      7,
+      37
+     ]
+    },
+    {
+     "id": "kalimantan-timur",
+     "ids": [
+      "kalimantan-timur"
+     ],
+     "includes": "North Kalimantan",
+     "lead": [
+      0
+     ],
+     "name": "East Kalimantan",
+     "share": [
+      0.58,
+      0.07,
+      0.34
+     ],
+     "votes": [
+      58,
+      7,
+      34
+     ]
+    },
+    {
+     "id": "nusa-tenggara-timur",
+     "ids": [
+      "nusa-tenggara-timur"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "East Nusa Tenggara",
+     "share": [
+      0.96,
+      0.02,
+      0.01
+     ],
+     "votes": [
+      96,
+      2,
+      1
+     ]
+    },
+    {
+     "id": "gorontalo",
+     "ids": [
+      "gorontalo"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Gorontalo",
+     "share": [
+      0.9,
+      0.02,
+      0.09
+     ],
+     "votes": [
+      90,
+      2,
+      9
+     ]
+    },
+    {
+     "id": "papua-pegunungan",
+     "ids": [
+      "papua-pegunungan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Highland Papua",
+     "share": [
+      1.0,
+      null,
+      null
+     ],
+     "votes": [
+      100,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "dki-jakarta",
+     "ids": [
+      "dki-jakarta"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Jakarta",
+     "share": [
+      0.45,
+      0.16,
+      0.39
+     ],
+     "votes": [
+      45,
+      16,
+      39
+     ]
+    },
+    {
+     "id": "jambi",
+     "ids": [
+      "jambi"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Jambi",
+     "share": [
+      0.85,
+      0.01,
+      0.14
+     ],
+     "votes": [
+      85,
+      1,
+      14
+     ]
+    },
+    {
+     "id": "lampung",
+     "ids": [
+      "lampung"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Lampung",
+     "share": [
+      0.59,
+      0.11,
+      0.3
+     ],
+     "votes": [
+      59,
+      11,
+      30
+     ]
+    },
+    {
+     "id": "maluku",
+     "ids": [
+      "maluku"
+     ],
+     "includes": "North Maluku",
+     "lead": [
+      0
+     ],
+     "name": "Maluku",
+     "share": [
+      0.75,
+      0.06,
+      0.19
+     ],
+     "votes": [
+      75,
+      6,
+      19
+     ]
+    },
+    {
+     "id": "kalimantan-utara",
+     "ids": [
+      "kalimantan-utara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "North Kalimantan",
+     "share": [
+      0.78,
+      0.05,
+      0.16
+     ],
+     "votes": [
+      78,
+      5,
+      16
+     ]
+    },
+    {
+     "id": "maluku-utara",
+     "ids": [
+      "maluku-utara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "North Maluku",
+     "share": [
+      0.69,
+      0.05,
+      0.26
+     ],
+     "votes": [
+      69,
+      5,
+      26
+     ]
+    },
+    {
+     "id": "sulawesi-utara",
+     "ids": [
+      "sulawesi-utara"
+     ],
+     "includes": "Gorontalo",
+     "lead": [
+      0
+     ],
+     "name": "North Sulawesi",
+     "share": [
+      0.86,
+      0.08,
+      0.06
+     ],
+     "votes": [
+      86,
+      8,
+      6
+     ]
+    },
+    {
+     "id": "sumatera-utara",
+     "ids": [
+      "sumatera-utara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "North Sumatra",
+     "share": [
+      0.73,
+      0.07,
+      0.2
+     ],
+     "votes": [
+      73,
+      7,
+      20
+     ]
+    },
+    {
+     "id": "papua",
+     "ids": [
+      "papua"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Papua",
+     "share": [
+      0.82,
+      0.12,
+      0.07
+     ],
+     "votes": [
+      82,
+      12,
+      7
+     ]
+    },
+    {
+     "id": "riau",
+     "ids": [
+      "riau"
+     ],
+     "includes": "Kepulauan Riau",
+     "lead": [
+      0
+     ],
+     "name": "Riau",
+     "share": [
+      0.7027,
+      null,
+      0.2776
+     ],
+     "votes": [
+      70.27,
+      null,
+      27.76
+     ]
+    },
+    {
+     "id": "kepulauan-riau",
+     "ids": [
+      "kepulauan-riau"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Riau Islands",
+     "share": [
+      0.78,
+      0.05,
+      0.18
+     ],
+     "votes": [
+      78,
+      5,
+      18
+     ]
+    },
+    {
+     "id": "kalimantan-selatan",
+     "ids": [
+      "kalimantan-selatan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "South Kalimantan",
+     "share": [
+      0.59,
+      0.01,
+      0.4
+     ],
+     "votes": [
+      59,
+      1,
+      40
+     ]
+    },
+    {
+     "id": "papua-selatan",
+     "ids": [
+      "papua-selatan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "South Papua",
+     "share": [
+      0.98,
+      0.01,
+      0.01
+     ],
+     "votes": [
+      98,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "sulawesi-selatan",
+     "ids": [
+      "sulawesi-selatan"
+     ],
+     "includes": "West Sulawesi",
+     "lead": [
+      0
+     ],
+     "name": "South Sulawesi",
+     "share": [
+      0.89,
+      0.01,
+      0.11
+     ],
+     "votes": [
+      89,
+      1,
+      11
+     ]
+    },
+    {
+     "id": "sumatera-selatan",
+     "ids": [
+      "sumatera-selatan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "South Sumatra",
+     "share": [
+      0.56,
+      0.06,
+      0.38
+     ],
+     "votes": [
+      56,
+      6,
+      38
+     ]
+    },
+    {
+     "id": "sulawesi-tenggara",
+     "ids": [
+      "sulawesi-tenggara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Southeast Sulawesi",
+     "share": [
+      0.97,
+      null,
+      0.03
+     ],
+     "votes": [
+      97,
+      null,
+      3
+     ]
+    },
+    {
+     "id": "papua-barat-daya",
+     "ids": [
+      "papua-barat-daya"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Southwest Papua",
+     "share": [
+      0.98,
+      0.01,
+      0.01
+     ],
+     "votes": [
+      98,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "jawa-barat",
+     "ids": [
+      "jawa-barat"
+     ],
+     "includes": "Banten",
+     "lead": [
+      0
+     ],
+     "name": "West Java",
+     "share": [
+      0.63,
+      0.09,
+      0.27
+     ],
+     "votes": [
+      63,
+      9,
+      27
+     ]
+    },
+    {
+     "id": "kalimantan-barat",
+     "ids": [
+      "kalimantan-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Kalimantan",
+     "share": [
+      0.71,
+      0.08,
+      0.21
+     ],
+     "votes": [
+      71,
+      8,
+      21
+     ]
+    },
+    {
+     "id": "nusa-tenggara-barat",
+     "ids": [
+      "nusa-tenggara-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Nusa Tenggara",
+     "share": [
+      0.69,
+      0.03,
+      0.28
+     ],
+     "votes": [
+      69,
+      3,
+      28
+     ]
+    },
+    {
+     "id": "papua-barat",
+     "ids": [
+      "papua-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Papua",
+     "share": [
+      0.9,
+      0.06,
+      0.04
+     ],
+     "votes": [
+      90,
+      6,
+      4
+     ]
+    },
+    {
+     "id": "sulawesi-barat",
+     "ids": [
+      "sulawesi-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Sulawesi",
+     "share": [
+      0.95,
+      null,
+      0.05
+     ],
+     "votes": [
+      95,
+      null,
+      5
+     ]
+    },
+    {
+     "id": "sumatera-barat",
+     "ids": [
+      "sumatera-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Sumatra",
+     "share": [
+      0.6,
+      null,
+      0.39
+     ],
+     "votes": [
+      60,
+      null,
+      39
+     ]
+    },
+    {
+     "id": "daerah-istimewa-yogyakarta",
+     "ids": [
+      "daerah-istimewa-yogyakarta"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Yogyakarta",
+     "share": [
+      0.61,
+      0.16,
+      0.23
+     ],
+     "votes": [
+      61,
+      16,
+      23
+     ]
+    }
+   ],
+   "source": {
+    "accessed": "2026-12-24",
+    "title": "pemilu.asia, election history by province",
+    "url": "http://www.pemilu.asia/?lang=ind&c=54&opt=5&s=143"
+   }
+  },
   "registered": 81629250,
   "rows": [
    {
@@ -743,6 +6935,792 @@
   "id": "leg1987",
   "invalid": null,
   "kind": "legislative",
+  "provinces": {
+   "candidates": [
+    "Golkar",
+    "PDI",
+    "PPP"
+   ],
+   "measure": "percent",
+   "parties": [
+    "Golkar",
+    "PDI",
+    "PPP"
+   ],
+   "rows": [
+    {
+     "id": "aceh",
+     "ids": [
+      "aceh"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Aceh",
+     "share": [
+      0.52,
+      0.05,
+      0.43
+     ],
+     "votes": [
+      52,
+      5,
+      43
+     ]
+    },
+    {
+     "id": "bali",
+     "ids": [
+      "bali"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Bali",
+     "share": [
+      0.88,
+      0.11,
+      0.02
+     ],
+     "votes": [
+      88,
+      11,
+      2
+     ]
+    },
+    {
+     "id": "kepulauan-bangka-belitung",
+     "ids": [
+      "kepulauan-bangka-belitung"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Bangka Belitung",
+     "share": [
+      0.67,
+      0.15,
+      0.17
+     ],
+     "votes": [
+      67,
+      15,
+      17
+     ]
+    },
+    {
+     "id": "banten",
+     "ids": [
+      "banten"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Banten",
+     "share": [
+      0.62,
+      0.16,
+      0.21
+     ],
+     "votes": [
+      62,
+      16,
+      21
+     ]
+    },
+    {
+     "id": "bengkulu",
+     "ids": [
+      "bengkulu"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Bengkulu",
+     "share": [
+      0.85,
+      0.05,
+      0.1
+     ],
+     "votes": [
+      85,
+      5,
+      10
+     ]
+    },
+    {
+     "id": "jawa-tengah",
+     "ids": [
+      "jawa-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Java",
+     "share": [
+      0.68,
+      0.14,
+      0.18
+     ],
+     "votes": [
+      68,
+      14,
+      18
+     ]
+    },
+    {
+     "id": "kalimantan-tengah",
+     "ids": [
+      "kalimantan-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Kalimantan",
+     "share": [
+      0.88,
+      0.03,
+      0.09
+     ],
+     "votes": [
+      88,
+      3,
+      9
+     ]
+    },
+    {
+     "id": "papua-tengah",
+     "ids": [
+      "papua-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Papua",
+     "share": [
+      0.95,
+      0.03,
+      0.02
+     ],
+     "votes": [
+      95,
+      3,
+      2
+     ]
+    },
+    {
+     "id": "sulawesi-tengah",
+     "ids": [
+      "sulawesi-tengah"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Central Sulawesi",
+     "share": [
+      0.83,
+      0.05,
+      0.12
+     ],
+     "votes": [
+      83,
+      5,
+      12
+     ]
+    },
+    {
+     "id": "jawa-timur",
+     "ids": [
+      "jawa-timur"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "East Java",
+     "share": [
+      0.71,
+      0.08,
+      0.21
+     ],
+     "votes": [
+      71,
+      8,
+      21
+     ]
+    },
+    {
+     "id": "kalimantan-timur",
+     "ids": [
+      "kalimantan-timur"
+     ],
+     "includes": "North Kalimantan",
+     "lead": [
+      0
+     ],
+     "name": "East Kalimantan",
+     "share": [
+      0.66,
+      0.12,
+      0.23
+     ],
+     "votes": [
+      66,
+      12,
+      23
+     ]
+    },
+    {
+     "id": "nusa-tenggara-timur",
+     "ids": [
+      "nusa-tenggara-timur"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "East Nusa Tenggara",
+     "share": [
+      0.95,
+      0.04,
+      0.01
+     ],
+     "votes": [
+      95,
+      4,
+      1
+     ]
+    },
+    {
+     "id": "gorontalo",
+     "ids": [
+      "gorontalo"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Gorontalo",
+     "share": [
+      0.86,
+      0.06,
+      0.08
+     ],
+     "votes": [
+      86,
+      6,
+      8
+     ]
+    },
+    {
+     "id": "papua-pegunungan",
+     "ids": [
+      "papua-pegunungan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Highland Papua",
+     "share": [
+      1.0,
+      null,
+      null
+     ],
+     "votes": [
+      100,
+      null,
+      null
+     ]
+    },
+    {
+     "id": "dki-jakarta",
+     "ids": [
+      "dki-jakarta"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Jakarta",
+     "share": [
+      0.5,
+      0.28,
+      0.21
+     ],
+     "votes": [
+      50,
+      28,
+      21
+     ]
+    },
+    {
+     "id": "jambi",
+     "ids": [
+      "jambi"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Jambi",
+     "share": [
+      0.89,
+      0.03,
+      0.08
+     ],
+     "votes": [
+      89,
+      3,
+      8
+     ]
+    },
+    {
+     "id": "lampung",
+     "ids": [
+      "lampung"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Lampung",
+     "share": [
+      0.87,
+      0.06,
+      0.07
+     ],
+     "votes": [
+      87,
+      6,
+      7
+     ]
+    },
+    {
+     "id": "maluku",
+     "ids": [
+      "maluku"
+     ],
+     "includes": "North Maluku",
+     "lead": [
+      0
+     ],
+     "name": "Maluku",
+     "share": [
+      0.81,
+      0.06,
+      0.13
+     ],
+     "votes": [
+      81,
+      6,
+      13
+     ]
+    },
+    {
+     "id": "kalimantan-utara",
+     "ids": [
+      "kalimantan-utara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "North Kalimantan",
+     "share": [
+      0.82,
+      0.07,
+      0.11
+     ],
+     "votes": [
+      82,
+      7,
+      11
+     ]
+    },
+    {
+     "id": "maluku-utara",
+     "ids": [
+      "maluku-utara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "North Maluku",
+     "share": [
+      0.82,
+      0.04,
+      0.14
+     ],
+     "votes": [
+      82,
+      4,
+      14
+     ]
+    },
+    {
+     "id": "sulawesi-utara",
+     "ids": [
+      "sulawesi-utara"
+     ],
+     "includes": "Gorontalo",
+     "lead": [
+      0
+     ],
+     "name": "North Sulawesi",
+     "share": [
+      0.87,
+      0.07,
+      0.05
+     ],
+     "votes": [
+      87,
+      7,
+      5
+     ]
+    },
+    {
+     "id": "sumatera-utara",
+     "ids": [
+      "sumatera-utara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "North Sumatra",
+     "share": [
+      0.73,
+      0.14,
+      0.13
+     ],
+     "votes": [
+      73,
+      14,
+      13
+     ]
+    },
+    {
+     "id": "papua",
+     "ids": [
+      "papua"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Papua",
+     "share": [
+      0.87,
+      0.08,
+      0.05
+     ],
+     "votes": [
+      87,
+      8,
+      5
+     ]
+    },
+    {
+     "id": "riau",
+     "ids": [
+      "riau"
+     ],
+     "includes": "Kepulauan Riau",
+     "lead": [
+      0
+     ],
+     "name": "Riau",
+     "share": [
+      0.8046,
+      null,
+      0.1569
+     ],
+     "votes": [
+      80.46,
+      null,
+      15.69
+     ]
+    },
+    {
+     "id": "kepulauan-riau",
+     "ids": [
+      "kepulauan-riau"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Riau Islands",
+     "share": [
+      0.76,
+      0.11,
+      0.12
+     ],
+     "votes": [
+      76,
+      11,
+      12
+     ]
+    },
+    {
+     "id": "kalimantan-selatan",
+     "ids": [
+      "kalimantan-selatan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "South Kalimantan",
+     "share": [
+      0.72,
+      0.03,
+      0.25
+     ],
+     "votes": [
+      72,
+      3,
+      25
+     ]
+    },
+    {
+     "id": "papua-selatan",
+     "ids": [
+      "papua-selatan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "South Papua",
+     "share": [
+      0.98,
+      0.01,
+      0.01
+     ],
+     "votes": [
+      98,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "sulawesi-selatan",
+     "ids": [
+      "sulawesi-selatan"
+     ],
+     "includes": "West Sulawesi",
+     "lead": [
+      0
+     ],
+     "name": "South Sulawesi",
+     "share": [
+      0.9,
+      0.01,
+      0.09
+     ],
+     "votes": [
+      90,
+      1,
+      9
+     ]
+    },
+    {
+     "id": "sumatera-selatan",
+     "ids": [
+      "sumatera-selatan"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "South Sumatra",
+     "share": [
+      0.69,
+      0.12,
+      0.19
+     ],
+     "votes": [
+      69,
+      12,
+      19
+     ]
+    },
+    {
+     "id": "sulawesi-tenggara",
+     "ids": [
+      "sulawesi-tenggara"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Southeast Sulawesi",
+     "share": [
+      0.97,
+      0.01,
+      0.02
+     ],
+     "votes": [
+      97,
+      1,
+      2
+     ]
+    },
+    {
+     "id": "papua-barat-daya",
+     "ids": [
+      "papua-barat-daya"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Southwest Papua",
+     "share": [
+      0.84,
+      0.09,
+      0.07
+     ],
+     "votes": [
+      84,
+      9,
+      7
+     ]
+    },
+    {
+     "id": "jawa-barat",
+     "ids": [
+      "jawa-barat"
+     ],
+     "includes": "Banten",
+     "lead": [
+      0
+     ],
+     "name": "West Java",
+     "share": [
+      0.74,
+      0.14,
+      0.13
+     ],
+     "votes": [
+      74,
+      14,
+      13
+     ]
+    },
+    {
+     "id": "kalimantan-barat",
+     "ids": [
+      "kalimantan-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Kalimantan",
+     "share": [
+      0.69,
+      0.16,
+      0.15
+     ],
+     "votes": [
+      69,
+      16,
+      15
+     ]
+    },
+    {
+     "id": "nusa-tenggara-barat",
+     "ids": [
+      "nusa-tenggara-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Nusa Tenggara",
+     "share": [
+      0.83,
+      0.06,
+      0.12
+     ],
+     "votes": [
+      83,
+      6,
+      12
+     ]
+    },
+    {
+     "id": "papua-barat",
+     "ids": [
+      "papua-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Papua",
+     "share": [
+      0.89,
+      0.07,
+      0.04
+     ],
+     "votes": [
+      89,
+      7,
+      4
+     ]
+    },
+    {
+     "id": "sulawesi-barat",
+     "ids": [
+      "sulawesi-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Sulawesi",
+     "share": [
+      0.93,
+      null,
+      0.07
+     ],
+     "votes": [
+      93,
+      null,
+      7
+     ]
+    },
+    {
+     "id": "sumatera-barat",
+     "ids": [
+      "sumatera-barat"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "West Sumatra",
+     "share": [
+      0.79,
+      0.02,
+      0.2
+     ],
+     "votes": [
+      79,
+      2,
+      20
+     ]
+    },
+    {
+     "id": "daerah-istimewa-yogyakarta",
+     "ids": [
+      "daerah-istimewa-yogyakarta"
+     ],
+     "lead": [
+      0
+     ],
+     "name": "Yogyakarta",
+     "share": [
+      0.7,
+      0.15,
+      0.14
+     ],
+     "votes": [
+      70,
+      15,
+      14
+     ]
+    }
+   ],
+   "source": {
+    "accessed": "2026-12-24",
+    "title": "pemilu.asia, election history by province",
+    "url": "http://www.pemilu.asia/?lang=ind&c=54&opt=5&s=143"
+   }
+  },
   "registered": 93965953,
   "rows": [
    {

@@ -38,3 +38,18 @@ def leaders(values):
     """Positions holding the highest figure. More than one is a tie."""
     best = max((v for v in values if v), default=None)
     return [i for i, v in enumerate(values) if best is not None and v == best]
+
+
+def percentage_areas(charts, election, names):
+    """Rows for one election from printed percentages. A figure not printed stays unknown."""
+    held = {slug: chart["results"][election] for slug, chart in charts.items() if election in chart["results"]}
+    parties = sorted({party for results in held.values() for party in results})
+    rows = []
+    for slug, results in sorted(held.items(), key=lambda item: names[item[0]]):
+        values = [results.get(party) for party in parties]
+        row = {"name": names[slug], "id": slug, "ids": [slug], "votes": values,
+               "share": [None if v is None else round(v / 100, 4) for v in values], "lead": leaders(values)}
+        if "includes" in charts[slug]:
+            row["includes"] = charts[slug]["includes"]
+        rows.append(row)
+    return {"measure": "percent", "candidates": parties, "parties": parties, "rows": rows}

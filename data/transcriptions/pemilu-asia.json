@@ -1,0 +1,1525 @@
+{
+ "provinces": {
+  "aceh": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Aceh.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 3,
+     "Masyumi": 76,
+     "Nahdlatul Ulama (NU)": 2,
+     "Others": 4,
+     "Perti": 13
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 3,
+     "Masyumi": 76,
+     "Nahdlatul Ulama (NU)": 1,
+     "Others": 5,
+     "Perti": 14
+    },
+    "leg1971": {
+     "Golkar": 50,
+     "Nahdlatul Ulama (NU)": 9,
+     "PSII": 8,
+     "Perti": 13
+    },
+    "leg1977": {
+     "Golkar": 41,
+     "PDI": 2,
+     "PPP": 57
+    },
+    "leg1982": {
+     "Golkar": 37,
+     "PDI": 4,
+     "PPP": 59
+    },
+    "leg1987": {
+     "Golkar": 52,
+     "PDI": 5,
+     "PPP": 43
+    }
+   },
+   "sha256": "9ca3bac493f185d6c658f4ac2e1c468d23682b78beb9ddef87c0c7e76b9200a4"
+  },
+  "bali": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Bali.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 9,
+     "Indonesian National Party (PNI)": 56,
+     "Masyumi": 2,
+     "Others": 6,
+     "Socialist Party (PSI)": 25
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 8,
+     "Indonesian National Party (PNI)": 51,
+     "Masyumi": 2,
+     "Others": 7,
+     "Socialist Party (PSI)": 31
+    },
+    "leg1971": {
+     "Golkar": 83,
+     "Indonesian National Party (PNI)": 12,
+     "Nahdlatul Ulama (NU)": 2,
+     "Others": 3,
+     "Parmusi": 1
+    },
+    "leg1977": {
+     "Golkar": 85,
+     "PDI": 13,
+     "PPP": 2
+    },
+    "leg1982": {
+     "Golkar": 88,
+     "PDI": 10,
+     "PPP": 2
+    },
+    "leg1987": {
+     "Golkar": 88,
+     "PDI": 11,
+     "PPP": 2
+    }
+   },
+   "sha256": "582ccd98d260dafcf4e2d30bb09dd82d2f64233d30990bcb95f3c17535571361"
+  },
+  "banten": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Banten.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 2,
+     "Indonesian National Party (PNI)": 16,
+     "Masyumi": 35,
+     "Nahdlatul Ulama (NU)": 14,
+     "Others": 12,
+     "PSII": 21
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 3,
+     "Indonesian National Party (PNI)": 17,
+     "Masyumi": 36,
+     "Nahdlatul Ulama (NU)": 10,
+     "Others": 14,
+     "PSII": 20
+    },
+    "leg1971": {
+     "Golkar": 66,
+     "Indonesian National Party (PNI)": 2,
+     "Nahdlatul Ulama (NU)": 16,
+     "Others": 2,
+     "PSII": 8,
+     "Parmusi": 7
+    },
+    "leg1977": {
+     "Golkar": 56,
+     "PDI": 3,
+     "PPP": 41
+    },
+    "leg1982": {
+     "Golkar": 54,
+     "PDI": 7,
+     "PPP": 39
+    },
+    "leg1987": {
+     "Golkar": 62,
+     "PDI": 16,
+     "PPP": 21
+    }
+   },
+   "sha256": "b4d6f44b7ac5a26307b85d73f0499991190b96c42cdd966d30c85c1a4f2b68ff"
+  },
+  "bengkulu": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Bengkulu.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 11,
+     "Indonesian National Party (PNI)": 5,
+     "Masyumi": 41,
+     "Nahdlatul Ulama (NU)": 4,
+     "Others": 7,
+     "PSII": 11,
+     "Perti": 20
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 11,
+     "Indonesian National Party (PNI)": 4,
+     "Masyumi": 41,
+     "Nahdlatul Ulama (NU)": 4,
+     "Others": 7,
+     "PSII": 12,
+     "Perti": 21
+    },
+    "leg1971": {
+     "Golkar": 83,
+     "Nahdlatul Ulama (NU)": 3,
+     "Others": 1,
+     "PSII": 2,
+     "Parmusi": 9,
+     "Perti": 2
+    },
+    "leg1977": {
+     "Golkar": 76,
+     "PDI": 2,
+     "PPP": 22
+    },
+    "leg1982": {
+     "Golkar": 71,
+     "PDI": 3,
+     "PPP": 26
+    },
+    "leg1987": {
+     "Golkar": 85,
+     "PDI": 5,
+     "PPP": 10
+    }
+   },
+   "sha256": "81b1200f1657b630e063d14e04f11f2a988e8604bc67f0c3e7d898a2cc19c545"
+  },
+  "daerah-istimewa-yogyakarta": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/DI%20Yogyakarta.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 23,
+     "Gerinda": 15,
+     "Indonesian National Party (PNI)": 24,
+     "Masyumi": 13,
+     "Nahdlatul Ulama (NU)": 11,
+     "Others": 14
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 25,
+     "Gerinda": 14,
+     "Indonesian National Party (PNI)": 20,
+     "Masyumi": 14,
+     "Nahdlatul Ulama (NU)": 10,
+     "Others": 16
+    },
+    "leg1971": {
+     "Golkar": 63,
+     "Indonesian National Party (PNI)": 10,
+     "Nahdlatul Ulama (NU)": 11,
+     "Others": 6,
+     "Parmusi": 9
+    },
+    "leg1977": {
+     "Golkar": 57,
+     "PDI": 20,
+     "PPP": 23
+    },
+    "leg1982": {
+     "Golkar": 61,
+     "PDI": 16,
+     "PPP": 23
+    },
+    "leg1987": {
+     "Golkar": 70,
+     "PDI": 15,
+     "PPP": 14
+    }
+   },
+   "sha256": "783e29f792bc772aef97f4eace594eae1138556c70c9bc776a6a9090a2c74fe9"
+  },
+  "dki-jakarta": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5504/DKI.gif",
+   "results": {
+    "leg1955": {
+     "Communist Party (PKI)": 13,
+     "Indonesian National Party (PNI)": 20,
+     "Masyumi": 26,
+     "Nahdlatul Ulama (NU)": 16,
+     "Other Islamic parties": 3,
+     "Other nationalist parties": 21
+    },
+    "leg1971": {
+     "Golkar": 46,
+     "Indonesian National Party (PNI)": 11,
+     "Nahdlatul Ulama (NU)": 23,
+     "Other Islamic parties": 5,
+     "Other nationalist parties": 6,
+     "Parmusi": 8
+    },
+    "leg1977": {
+     "Golkar": 39,
+     "PDI": 17,
+     "PPP": 43
+    },
+    "leg1982": {
+     "Golkar": 45,
+     "PDI": 16,
+     "PPP": 39
+    },
+    "leg1987": {
+     "Golkar": 50,
+     "PDI": 28,
+     "PPP": 21
+    }
+   },
+   "sha256": "4eed4f7ddee341994d62a3190ca7c0737db216d68d34493396d0efab2de32397"
+  },
+  "gorontalo": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Gorontalo.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 13,
+     "Masyumi": 37,
+     "Nahdlatul Ulama (NU)": 12,
+     "Others": 3,
+     "PSII": 34
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 12,
+     "Masyumi": 37,
+     "Nahdlatul Ulama (NU)": 11,
+     "Others": 2,
+     "PSII": 36
+    },
+    "leg1971": {
+     "Golkar": 39,
+     "Indonesian National Party (PNI)": 9,
+     "Nahdlatul Ulama (NU)": 14,
+     "PSII": 24,
+     "Parmusi": 14
+    },
+    "leg1977": {
+     "Golkar": 50,
+     "PDI": 9,
+     "PPP": 41
+    },
+    "leg1982": {
+     "Golkar": 90,
+     "PDI": 2,
+     "PPP": 9
+    },
+    "leg1987": {
+     "Golkar": 86,
+     "PDI": 6,
+     "PPP": 8
+    }
+   },
+   "sha256": "a0e6442fc789ac148c1f8b59eafb74bcd53cd05743219a585e9726f4b3b614b4"
+  },
+  "jambi": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Jambi.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 5,
+     "Indonesian National Party (PNI)": 5,
+     "Masyumi": 55,
+     "Nahdlatul Ulama (NU)": 15,
+     "Others": 10,
+     "Perti": 9
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 5,
+     "Indonesian National Party (PNI)": 4,
+     "Masyumi": 53,
+     "Nahdlatul Ulama (NU)": 12,
+     "Others": 10,
+     "Perti": 16
+    },
+    "leg1971": {
+     "Golkar": 88,
+     "Indonesian National Party (PNI)": 1,
+     "Nahdlatul Ulama (NU)": 5,
+     "Others": 2,
+     "Parmusi": 4
+    },
+    "leg1977": {
+     "Golkar": 83,
+     "PDI": 1,
+     "PPP": 16
+    },
+    "leg1982": {
+     "Golkar": 85,
+     "PDI": 1,
+     "PPP": 14
+    },
+    "leg1987": {
+     "Golkar": 89,
+     "PDI": 3,
+     "PPP": 8
+    }
+   },
+   "sha256": "971f997e131ee6ad940122fd05b82808e8b168dc563e36a7e4fa78be1118abb1"
+  },
+  "jawa-barat": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Jawa%20Barat.gif",
+   "includes": "Banten",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 13,
+     "IPKI": 7,
+     "Indonesian National Party (PNI)": 23,
+     "Masyumi": 24,
+     "Nahdlatul Ulama (NU)": 10,
+     "Others": 19,
+     "PSII": 4
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 11,
+     "IPKI": 7,
+     "Indonesian National Party (PNI)": 22,
+     "Masyumi": 26,
+     "Nahdlatul Ulama (NU)": 10,
+     "Others": 19,
+     "PSII": 6
+    },
+    "leg1971": {
+     "Golkar": 78,
+     "Indonesian National Party (PNI)": 2,
+     "Nahdlatul Ulama (NU)": 13,
+     "Others": 1,
+     "PSII": 2,
+     "Parmusi": 4
+    },
+    "leg1977": {
+     "Golkar": 68,
+     "PDI": 5,
+     "PPP": 27
+    },
+    "leg1982": {
+     "Golkar": 63,
+     "PDI": 9,
+     "PPP": 27
+    },
+    "leg1987": {
+     "Golkar": 74,
+     "PDI": 14,
+     "PPP": 13
+    }
+   },
+   "sha256": "9ce920f417de188c105d5f30cf8754e75fcb98b8dc10dce0f6059c6fd921b798"
+  },
+  "jawa-tengah": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Jawa%20Tengah.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 26,
+     "Indonesian National Party (PNI)": 36,
+     "Masyumi": 9,
+     "Nahdlatul Ulama (NU)": 21,
+     "Others": 8
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 26,
+     "Indonesian National Party (PNI)": 35,
+     "Masyumi": 10,
+     "Nahdlatul Ulama (NU)": 21,
+     "Others": 9
+    },
+    "leg1971": {
+     "Golkar": 50,
+     "Indonesian National Party (PNI)": 19,
+     "Nahdlatul Ulama (NU)": 23,
+     "Others": 2,
+     "Parmusi": 5
+    },
+    "leg1977": {
+     "Golkar": 53,
+     "PDI": 19,
+     "PPP": 28
+    },
+    "leg1982": {
+     "Golkar": 61,
+     "PDI": 12,
+     "PPP": 28
+    },
+    "leg1987": {
+     "Golkar": 68,
+     "PDI": 14,
+     "PPP": 18
+    }
+   },
+   "sha256": "c7e60af08e67733b622ae58076302bd3057a479f952462a97073e2d83f477cf1"
+  },
+  "jawa-timur": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Jawa%20Timur.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 23,
+     "Indonesian National Party (PNI)": 24,
+     "Masyumi": 11,
+     "Nahdlatul Ulama (NU)": 33,
+     "Others": 8
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 23,
+     "Indonesian National Party (PNI)": 23,
+     "Masyumi": 11,
+     "Nahdlatul Ulama (NU)": 34,
+     "Others": 9
+    },
+    "leg1971": {
+     "Golkar": 55,
+     "Indonesian National Party (PNI)": 5,
+     "Nahdlatul Ulama (NU)": 35,
+     "Others": 2,
+     "Parmusi": 3
+    },
+    "leg1977": {
+     "Golkar": 59,
+     "PDI": 5,
+     "PPP": 36
+    },
+    "leg1982": {
+     "Golkar": 57,
+     "PDI": 7,
+     "PPP": 37
+    },
+    "leg1987": {
+     "Golkar": 71,
+     "PDI": 8,
+     "PPP": 21
+    }
+   },
+   "sha256": "677deb0879a49730239bdeb7a5e5561cc433248efac1fa183cdbe470c095954a"
+  },
+  "kalimantan-barat": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Kalimantan%20Barat.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 2,
+     "Dayak Unity Party": 33,
+     "Indonesian National Party (PNI)": 16,
+     "Masyumi": 32,
+     "Nahdlatul Ulama (NU)": 7,
+     "Others": 6,
+     "Socialist Party (PSI)": 3
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 2,
+     "Dayak Unity Party": 31,
+     "Indonesian National Party (PNI)": 14,
+     "Masyumi": 33,
+     "Nahdlatul Ulama (NU)": 8,
+     "Others": 8,
+     "Socialist Party (PSI)": 3
+    },
+    "leg1971": {
+     "Catholic Party": 7,
+     "Golkar": 67,
+     "Indonesian National Party (PNI)": 3,
+     "Nahdlatul Ulama (NU)": 11,
+     "Others": 6,
+     "Parmusi": 7
+    },
+    "leg1977": {
+     "Golkar": 69,
+     "PDI": 9,
+     "PPP": 22
+    },
+    "leg1982": {
+     "Golkar": 71,
+     "PDI": 8,
+     "PPP": 21
+    },
+    "leg1987": {
+     "Golkar": 69,
+     "PDI": 16,
+     "PPP": 15
+    }
+   },
+   "sha256": "dab127b775aeea113a4c6fab03f3da796165e9aae8f17bd189586c8588b4a560"
+  },
+  "kalimantan-selatan": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Kalimantan%20Selatan.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 4,
+     "Indonesian National Party (PNI)": 5,
+     "Masyumi": 29,
+     "Nahdlatul Ulama (NU)": 53,
+     "Others": 9
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 4,
+     "Indonesian National Party (PNI)": 3,
+     "Masyumi": 30,
+     "Nahdlatul Ulama (NU)": 52,
+     "Others": 11
+    },
+    "leg1971": {
+     "Golkar": 65,
+     "Nahdlatul Ulama (NU)": 26,
+     "Others": 2,
+     "Parmusi": 7
+    },
+    "leg1977": {
+     "Golkar": 50,
+     "PDI": 1,
+     "PPP": 49
+    },
+    "leg1982": {
+     "Golkar": 59,
+     "PDI": 1,
+     "PPP": 40
+    },
+    "leg1987": {
+     "Golkar": 72,
+     "PDI": 3,
+     "PPP": 25
+    }
+   },
+   "sha256": "842f071c089291a9bf1c69816fe414b9ddf757eaec720ff3672d3300095b1fd2"
+  },
+  "kalimantan-tengah": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Kalimantan%20Tengah.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 6,
+     "Dayak Unity Party": 6,
+     "IPKI": 7,
+     "Indonesian National Party (PNI)": 20,
+     "Masyumi": 21,
+     "Nahdlatul Ulama (NU)": 24,
+     "Others": 11,
+     "Parkindo": 6
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 4,
+     "IPKI": 10,
+     "Indonesian National Party (PNI)": 16,
+     "Masyumi": 23,
+     "Nahdlatul Ulama (NU)": 22,
+     "Others": 21,
+     "Parkindo": 5
+    },
+    "leg1971": {
+     "Golkar": 81,
+     "Nahdlatul Ulama (NU)": 12,
+     "Others": 3,
+     "Parmusi": 3
+    },
+    "leg1977": {
+     "Golkar": 70,
+     "PDI": 4,
+     "PPP": 27
+    },
+    "leg1982": {
+     "Golkar": 84,
+     "PDI": 1,
+     "PPP": 15
+    },
+    "leg1987": {
+     "Golkar": 88,
+     "PDI": 3,
+     "PPP": 9
+    }
+   },
+   "sha256": "9641adc4330d7ddd4003ecfa928a46461587df5242bbfd3b22031269f627297d"
+  },
+  "kalimantan-timur": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Kalimantan%20Timur.gif",
+   "includes": "North Kalimantan",
+   "results": {
+    "kon1955": {
+     "Catholic Party": 3,
+     "Communist Party (PKI)": 5,
+     "Indonesian National Party (PNI)": 24,
+     "Masyumi": 25,
+     "Nahdlatul Ulama (NU)": 20,
+     "Others": 15,
+     "Parkindo": 1,
+     "Socialist Party (PSI)": 8
+    },
+    "leg1955": {
+     "Catholic Party": 3,
+     "Communist Party (PKI)": 5,
+     "Indonesian National Party (PNI)": 19,
+     "Masyumi": 28,
+     "Nahdlatul Ulama (NU)": 17,
+     "Others": 19,
+     "Parkindo": 1,
+     "Socialist Party (PSI)": 8
+    },
+    "leg1971": {
+     "Catholic Party": 3,
+     "Golkar": 55,
+     "Indonesian National Party (PNI)": 6,
+     "Nahdlatul Ulama (NU)": 23,
+     "Others": 5,
+     "Parkindo": 2,
+     "Parmusi": 6
+    },
+    "leg1977": {
+     "Golkar": 53,
+     "PDI": 8,
+     "PPP": 39
+    },
+    "leg1982": {
+     "Golkar": 58,
+     "PDI": 7,
+     "PPP": 34
+    },
+    "leg1987": {
+     "Golkar": 66,
+     "PDI": 12,
+     "PPP": 23
+    }
+   },
+   "sha256": "4d646b7fdc6b9027884a81c6aa77a8a3a818b5153d87d9e4d00804df574020db"
+  },
+  "kalimantan-utara": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Kalimantan%20Utara.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 2,
+     "Indonesian National Party (PNI)": 53,
+     "Masyumi": 20,
+     "Murba": 3,
+     "Nahdlatul Ulama (NU)": 4,
+     "Others": 7,
+     "Parkindo": 9,
+     "Socialist Party (PSI)": 2
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 2,
+     "Indonesian National Party (PNI)": 46,
+     "Masyumi": 21,
+     "Murba": 2,
+     "Nahdlatul Ulama (NU)": 3,
+     "Others": 20,
+     "Parkindo": 3,
+     "Socialist Party (PSI)": 3
+    },
+    "leg1971": {
+     "Golkar": 56,
+     "Indonesian National Party (PNI)": 2,
+     "Nahdlatul Ulama (NU)": 8,
+     "Others": 7,
+     "Parkindo": 24,
+     "Parmusi": 2
+    },
+    "leg1977": {
+     "Golkar": 78,
+     "PDI": 7,
+     "PPP": 15
+    },
+    "leg1982": {
+     "Golkar": 78,
+     "PDI": 5,
+     "PPP": 16
+    },
+    "leg1987": {
+     "Golkar": 82,
+     "PDI": 7,
+     "PPP": 11
+    }
+   },
+   "sha256": "68d601f76e8f8e51f87ba095d5f3291a2962ad682cdbeda7322b5b88ef993ca1"
+  },
+  "kepulauan-bangka-belitung": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Bangka%20Belitung.gif",
+   "results": {
+    "kon1955": {
+     "Baperki": 5,
+     "Communist Party (PKI)": 8,
+     "Indonesian National Party (PNI)": 42,
+     "Labour Party": 6,
+     "Masyumi": 19,
+     "Nahdlatul Ulama (NU)": 9,
+     "Others": 12
+    },
+    "leg1955": {
+     "Baperki": 6,
+     "Communist Party (PKI)": 6,
+     "Indonesian National Party (PNI)": 41,
+     "Labour Party": 8,
+     "Masyumi": 19,
+     "Nahdlatul Ulama (NU)": 7,
+     "Others": 14
+    },
+    "leg1971": {
+     "Golkar": 66,
+     "Indonesian National Party (PNI)": 11,
+     "Nahdlatul Ulama (NU)": 11,
+     "Others": 8,
+     "Parmusi": 5
+    },
+    "leg1977": {
+     "Golkar": 46,
+     "PDI": 17,
+     "PPP": 37
+    },
+    "leg1982": {
+     "Golkar": 65,
+     "PDI": 7,
+     "PPP": 28
+    },
+    "leg1987": {
+     "Golkar": 67,
+     "PDI": 15,
+     "PPP": 17
+    }
+   },
+   "sha256": "60c1d7f30ae97e165cf7cb3498d2b4532107bd57d880fe918e364067f6433604"
+  },
+  "kepulauan-riau": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Riau%20Kepulauan.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 8,
+     "Indonesian National Party (PNI)": 24,
+     "Masyumi": 48,
+     "Nahdlatul Ulama (NU)": 4,
+     "Others": 14,
+     "Socialist Party (PSI)": 2
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 9,
+     "Indonesian National Party (PNI)": 19,
+     "Masyumi": 53,
+     "Nahdlatul Ulama (NU)": 4,
+     "Others": 13,
+     "Socialist Party (PSI)": 2
+    },
+    "leg1971": {
+     "Golkar": 81,
+     "Indonesian National Party (PNI)": 2,
+     "Nahdlatul Ulama (NU)": 9,
+     "Others": 4,
+     "Parmusi": 4
+    },
+    "leg1977": {
+     "Golkar": 69,
+     "PDI": 5,
+     "PPP": 26
+    },
+    "leg1982": {
+     "Golkar": 78,
+     "PDI": 5,
+     "PPP": 18
+    },
+    "leg1987": {
+     "Golkar": 76,
+     "PDI": 11,
+     "PPP": 12
+    }
+   },
+   "sha256": "56b09099e3e4a4646bb8973798479b943bd44ad43a166b6d2c6988d4e5b0516b"
+  },
+  "lampung": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Lampung.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 14,
+     "Indonesian National Party (PNI)": 21,
+     "Masyumi": 37,
+     "Nahdlatul Ulama (NU)": 9,
+     "Others": 8,
+     "PSII": 10
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 14,
+     "Indonesian National Party (PNI)": 19,
+     "Masyumi": 39,
+     "Nahdlatul Ulama (NU)": 8,
+     "Others": 9,
+     "PSII": 11
+    },
+    "leg1971": {
+     "Golkar": 72,
+     "Indonesian National Party (PNI)": 4,
+     "Nahdlatul Ulama (NU)": 11,
+     "Others": 2,
+     "PSII": 4,
+     "Parmusi": 7
+    },
+    "leg1977": {
+     "Golkar": 62,
+     "PDI": 7,
+     "PPP": 31
+    },
+    "leg1982": {
+     "Golkar": 59,
+     "PDI": 11,
+     "PPP": 30
+    },
+    "leg1987": {
+     "Golkar": 87,
+     "PDI": 6,
+     "PPP": 7
+    }
+   },
+   "sha256": "cbad48b23f1802c547b05172c499af6eda2ac91bba82efc7e1d335fef6c3bad5"
+  },
+  "maluku": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Maluku.gif",
+   "includes": "North Maluku",
+   "results": {
+    "kon1955": {
+     "Christian parties": 47,
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 10,
+     "Masyumi": 32,
+     "Others": 7,
+     "PSII": 4
+    },
+    "leg1955": {
+     "Christian parties": 47,
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 7,
+     "Masyumi": 30,
+     "Others": 10,
+     "PSII": 5
+    },
+    "leg1971": {
+     "Christian parties": 22,
+     "Golkar": 48,
+     "Indonesian National Party (PNI)": 4,
+     "Nahdlatul Ulama (NU)": 7,
+     "Others": 1,
+     "PSII": 3,
+     "Parmusi": 15
+    },
+    "leg1977": {
+     "Golkar": 74,
+     "PDI": 10,
+     "PPP": 16
+    },
+    "leg1982": {
+     "Golkar": 75,
+     "PDI": 6,
+     "PPP": 19
+    },
+    "leg1987": {
+     "Golkar": 81,
+     "PDI": 6,
+     "PPP": 13
+    }
+   },
+   "sha256": "8dd4e202fa1ee5fc8b031727f823881470da8b465729484601b823ec203b1f6a"
+  },
+  "maluku-utara": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Maluku%20Utara.gif",
+   "results": {
+    "kon1955": {
+     "Christian parties": 21,
+     "Communist Party (PKI)": 2,
+     "Indonesian National Party (PNI)": 13,
+     "Masyumi": 44,
+     "Others": 20
+    },
+    "leg1955": {
+     "Christian parties": 22,
+     "Communist Party (PKI)": 2,
+     "Indonesian National Party (PNI)": 13,
+     "Masyumi": 45,
+     "Others": 18
+    },
+    "leg1971": {
+     "Christian parties": 16,
+     "Golkar": 43,
+     "Indonesian National Party (PNI)": 6,
+     "Nahdlatul Ulama (NU)": 8,
+     "Others": 4,
+     "Parmusi": 24
+    },
+    "leg1977": {
+     "Golkar": 68,
+     "PDI": 8,
+     "PPP": 24
+    },
+    "leg1982": {
+     "Golkar": 69,
+     "PDI": 5,
+     "PPP": 26
+    },
+    "leg1987": {
+     "Golkar": 82,
+     "PDI": 4,
+     "PPP": 14
+    }
+   },
+   "sha256": "70e85e5931b02298b7ca58916435de954575db4cc526bd4fd8347a30ac46173b"
+  },
+  "nusa-tenggara-barat": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Nusa%20Tenggara%20Barat.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 17,
+     "Masyumi": 47,
+     "Nahdlatul Ulama (NU)": 16,
+     "Others": 18
+    },
+    "leg1955": {
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 15,
+     "Masyumi": 48,
+     "Nahdlatul Ulama (NU)": 16,
+     "Others": 20
+    },
+    "leg1971": {
+     "Golkar": 70,
+     "Indonesian National Party (PNI)": 5,
+     "Nahdlatul Ulama (NU)": 14,
+     "Others": 6,
+     "Parmusi": 5
+    },
+    "leg1977": {
+     "Golkar": 57,
+     "PDI": 6,
+     "PPP": 37
+    },
+    "leg1982": {
+     "Golkar": 69,
+     "PDI": 3,
+     "PPP": 28
+    },
+    "leg1987": {
+     "Golkar": 83,
+     "PDI": 6,
+     "PPP": 12
+    }
+   },
+   "sha256": "8dfa4e33fc14f11a21a43c493861f8e127d54da01c89f1f72eca5c1abec9e502"
+  },
+  "nusa-tenggara-timur": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Nusa%20Tenggara%20Timur.gif",
+   "results": {
+    "kon1955": {
+     "Catholic Party": 53,
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 3,
+     "Masyumi": 7,
+     "Others": 16,
+     "Parkindo": 20
+    },
+    "leg1955": {
+     "Catholic Party": 49,
+     "Indonesian National Party (PNI)": 4,
+     "Masyumi": 10,
+     "Others": 15,
+     "Parkindo": 22
+    },
+    "leg1971": {
+     "Catholic Party": 19,
+     "Golkar": 60,
+     "Indonesian National Party (PNI)": 3,
+     "Others": 2,
+     "Parkindo": 14
+    },
+    "leg1977": {
+     "Golkar": 90,
+     "PDI": 8,
+     "PPP": 2
+    },
+    "leg1982": {
+     "Golkar": 96,
+     "PDI": 2,
+     "PPP": 1
+    },
+    "leg1987": {
+     "Golkar": 95,
+     "PDI": 4,
+     "PPP": 1
+    }
+   },
+   "sha256": "416e47b252d7c6cd5ffcf8276aa55a2b363834bd66c19b125c2cbbafac907a91"
+  },
+  "papua": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Papua.gif",
+   "results": {
+    "leg1977": {
+     "Golkar": 76,
+     "PDI": 7,
+     "PPP": 17
+    },
+    "leg1982": {
+     "Golkar": 82,
+     "PDI": 12,
+     "PPP": 7
+    },
+    "leg1987": {
+     "Golkar": 87,
+     "PDI": 8,
+     "PPP": 5
+    }
+   },
+   "sha256": "aadb74866897ef88ad03f03589d7e6c115196972f54b21b6b03905b4f9fc2e5b"
+  },
+  "papua-barat": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Papua%20Barat.gif",
+   "results": {
+    "leg1977": {
+     "Golkar": 86,
+     "PDI": 4,
+     "PPP": 10
+    },
+    "leg1982": {
+     "Golkar": 90,
+     "PDI": 6,
+     "PPP": 4
+    },
+    "leg1987": {
+     "Golkar": 89,
+     "PDI": 7,
+     "PPP": 4
+    }
+   },
+   "sha256": "159cf3c9b73d14ff189b365880b6593b2748ff09d57218ecc37c5e0df7c26b2a"
+  },
+  "papua-barat-daya": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Papua%20Barat%20Daya.gif",
+   "results": {
+    "leg1977": {
+     "Golkar": 77,
+     "PDI": 10,
+     "PPP": 13
+    },
+    "leg1982": {
+     "Golkar": 98,
+     "PDI": 1,
+     "PPP": 1
+    },
+    "leg1987": {
+     "Golkar": 84,
+     "PDI": 9,
+     "PPP": 7
+    }
+   },
+   "sha256": "703ed1ce025c23a328eca5b204a296d51a0009fa1da25761652fc29fbc531115"
+  },
+  "papua-pegunungan": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Papua%20Pegunungan.gif",
+   "results": {
+    "leg1977": {
+     "Golkar": 95,
+     "PPP": 5
+    },
+    "leg1982": {
+     "Golkar": 100
+    },
+    "leg1987": {
+     "Golkar": 100
+    }
+   },
+   "sha256": "d7c909f45f8e9aee77b2bdda3adda87a2c5b6ede33faae72c9c6b7dae3a75adb"
+  },
+  "papua-selatan": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Papua%20Selatan.gif",
+   "results": {
+    "leg1977": {
+     "Golkar": 95,
+     "PDI": 1,
+     "PPP": 4
+    },
+    "leg1982": {
+     "Golkar": 98,
+     "PDI": 1,
+     "PPP": 1
+    },
+    "leg1987": {
+     "Golkar": 98,
+     "PDI": 1,
+     "PPP": 1
+    }
+   },
+   "sha256": "ee5fc2cb4cf7056ecf470fe3ea9e9fe76e0c6a7510698e29fb2e053fc9347e89"
+  },
+  "papua-tengah": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Papua%20Tengah.gif",
+   "results": {
+    "leg1977": {
+     "Golkar": 93,
+     "PDI": 3,
+     "PPP": 4
+    },
+    "leg1982": {
+     "Golkar": 88,
+     "PDI": 7,
+     "PPP": 5
+    },
+    "leg1987": {
+     "Golkar": 95,
+     "PDI": 3,
+     "PPP": 2
+    }
+   },
+   "sha256": "2b4422b1c8b8f162190ec9175f0ee34b0eeb2b042d4450cc92458d6229710e05"
+  },
+  "riau": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Riau.gif",
+   "includes": "Kepulauan Riau",
+   "results": {
+    "kon1955": {
+     "Masyumi": 51.71,
+     "Others": 11.35,
+     "Perti": 19.77
+    },
+    "leg1955": {
+     "Masyumi": 52.76,
+     "Others": 11.41,
+     "Perti": 20.26
+    },
+    "leg1971": {
+     "Golkar": 75.68
+    },
+    "leg1977": {
+     "Golkar": 61.94,
+     "PPP": 35.75
+    },
+    "leg1982": {
+     "Golkar": 70.27,
+     "PPP": 27.76
+    },
+    "leg1987": {
+     "Golkar": 80.46,
+     "PPP": 15.69
+    }
+   },
+   "sha256": "cede97abd83e88a301fcdeac0b802546c0c410c41a9f5380c65a89274a2f31a7"
+  },
+  "sulawesi-barat": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Sulawesi%20Barat.gif",
+   "results": {
+    "kon1955": {
+     "Christian parties": 15,
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 5,
+     "Masyumi": 55,
+     "Nahdlatul Ulama (NU)": 14,
+     "Others": 6,
+     "PSII": 4
+    },
+    "leg1955": {
+     "Christian parties": 16,
+     "Communist Party (PKI)": 2,
+     "Indonesian National Party (PNI)": 3,
+     "Masyumi": 51,
+     "Nahdlatul Ulama (NU)": 15,
+     "Others": 9,
+     "PSII": 4
+    },
+    "leg1971": {
+     "Christian parties": 1,
+     "Golkar": 75,
+     "Indonesian National Party (PNI)": 1,
+     "Nahdlatul Ulama (NU)": 14,
+     "Others": 2,
+     "PSII": 5,
+     "Parmusi": 3
+    },
+    "leg1977": {
+     "Golkar": 84,
+     "PDI": 1,
+     "PPP": 15
+    },
+    "leg1982": {
+     "Golkar": 95,
+     "PPP": 5
+    },
+    "leg1987": {
+     "Golkar": 93,
+     "PPP": 7
+    }
+   },
+   "sha256": "b881db8c41ab515361b01b6e0f029e75d6fdbe24e4b77a1dfbfc813b201bcc0a"
+  },
+  "sulawesi-selatan": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Sulawesi%20Selatan.gif",
+   "includes": "West Sulawesi",
+   "results": {
+    "kon1955": {
+     "Christian parties": 12,
+     "Communist Party (PKI)": 2,
+     "Indonesian National Party (PNI)": 4,
+     "Masyumi": 39,
+     "Nahdlatul Ulama (NU)": 17,
+     "Others": 15,
+     "PSII": 11
+    },
+    "leg1955": {
+     "Christian parties": 13,
+     "Communist Party (PKI)": 2,
+     "Indonesian National Party (PNI)": 3,
+     "Masyumi": 38,
+     "Nahdlatul Ulama (NU)": 17,
+     "Others": 12,
+     "PSII": 13
+    },
+    "leg1971": {
+     "Christian parties": 2,
+     "Golkar": 79,
+     "Nahdlatul Ulama (NU)": 9,
+     "Others": 1,
+     "PSII": 4,
+     "Parmusi": 5
+    },
+    "leg1977": {
+     "Golkar": 85,
+     "PDI": 1,
+     "PPP": 14
+    },
+    "leg1982": {
+     "Golkar": 89,
+     "PDI": 1,
+     "PPP": 11
+    },
+    "leg1987": {
+     "Golkar": 90,
+     "PDI": 1,
+     "PPP": 9
+    }
+   },
+   "sha256": "6dc6b6f42cbf469b5aee828168ccc8e206a3e532051cf4d3590da3880c811338"
+  },
+  "sulawesi-tengah": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Sulawesi%20Tengah.gif",
+   "results": {
+    "kon1955": {
+     "Christian parties": 22,
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 8,
+     "Masyumi": 37,
+     "Nahdlatul Ulama (NU)": 2,
+     "Others": 2,
+     "PSII": 28
+    },
+    "leg1955": {
+     "Christian parties": 15,
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 8,
+     "Masyumi": 39,
+     "Nahdlatul Ulama (NU)": 2,
+     "Others": 2,
+     "PSII": 32
+    },
+    "leg1971": {
+     "Christian parties": 3,
+     "Golkar": 77,
+     "Indonesian National Party (PNI)": 1,
+     "Nahdlatul Ulama (NU)": 4,
+     "PSII": 11,
+     "Parmusi": 3
+    },
+    "leg1977": {
+     "Golkar": 79,
+     "PDI": 1,
+     "PPP": 19
+    },
+    "leg1982": {
+     "Golkar": 81,
+     "PDI": 3,
+     "PPP": 16
+    },
+    "leg1987": {
+     "Golkar": 83,
+     "PDI": 5,
+     "PPP": 12
+    }
+   },
+   "sha256": "86e9ec30fd71b8f656e672a5b7465630c19c3f7d2004a43ccfd162b3563774bb"
+  },
+  "sulawesi-tenggara": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Sulawesi%20Tenggara.gif",
+   "results": {
+    "kon1955": {
+     "Communist Party (PKI)": 1,
+     "Indonesian National Party (PNI)": 20,
+     "List of La Ode Ida Effendi": 16,
+     "Masyumi": 46,
+     "Others": 16
+    },
+    "leg1955": {
+     "Indonesian National Party (PNI)": 8,
+     "List of La Ode Ida Effendi": 23,
+     "List of Laode Hadi": 17,
+     "Masyumi": 41,
+     "Others": 10
+    },
+    "leg1971": {
+     "Golkar": 93,
+     "Nahdlatul Ulama (NU)": 2,
+     "Others": 3,
+     "Parmusi": 2
+    },
+    "leg1977": {
+     "Golkar": 96,
+     "PDI": 1,
+     "PPP": 3
+    },
+    "leg1982": {
+     "Golkar": 97,
+     "PPP": 3
+    },
+    "leg1987": {
+     "Golkar": 97,
+     "PDI": 1,
+     "PPP": 2
+    }
+   },
+   "sha256": "60c83494689c9f50e16a14264cd609702480003721b3b539b59c9d06eecdf5c6"
+  },
+  "sulawesi-utara": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Sulawesi%20Utara.gif",
+   "includes": "Gorontalo",
+   "results": {
+    "kon1955": {
+     "Christian parties": 28,
+     "Communist Party (PKI)": 11,
+     "Indonesian National Party (PNI)": 26,
+     "Masyumi": 10,
+     "Others": 14,
+     "PSII": 11
+    },
+    "leg1955": {
+     "Christian parties": 38,
+     "Communist Party (PKI)": 10,
+     "Indonesian National Party (PNI)": 21,
+     "Masyumi": 3,
+     "Others": 22,
+     "PSII": 6
+    },
+    "leg1971": {
+     "Christian parties": 12,
+     "Golkar": 69,
+     "Indonesian National Party (PNI)": 5,
+     "Nahdlatul Ulama (NU)": 2,
+     "Others": 2,
+     "PSII": 8,
+     "Parmusi": 2
+    },
+    "leg1977": {
+     "Golkar": 81,
+     "PDI": 10,
+     "PPP": 9
+    },
+    "leg1982": {
+     "Golkar": 86,
+     "PDI": 8,
+     "PPP": 6
+    },
+    "leg1987": {
+     "Golkar": 87,
+     "PDI": 7,
+     "PPP": 5
+    }
+   },
+   "sha256": "65f1e8f39254c7772ecc9321201abd0c93763e46c7122e104e00d27e4d70ba56"
+  },
+  "sumatera-barat": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5504/sumbar.gif",
+   "results": {
+    "leg1955": {
+     "Communist Party (PKI)": 7,
+     "Masyumi": 49,
+     "Other Islamic parties": 2,
+     "Other nationalist parties": 9,
+     "Perti": 28
+    },
+    "leg1971": {
+     "Golkar": 63,
+     "Nahdlatul Ulama (NU)": 4,
+     "Parmusi": 22,
+     "Perti": 7
+    },
+    "leg1977": {
+     "Golkar": 67,
+     "PPP": 32
+    },
+    "leg1982": {
+     "Golkar": 60,
+     "PPP": 39
+    },
+    "leg1987": {
+     "Golkar": 79,
+     "PDI": 2,
+     "PPP": 20
+    }
+   },
+   "sha256": "a63194c3aba40c89afcfdd0c3df08e577c7c8d65cbc36d3b8907e95d678cfa73"
+  },
+  "sumatera-selatan": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5504/sumsel.gif",
+   "results": {
+    "leg1955": {
+     "Communist Party (PKI)": 12,
+     "Indonesian National Party (PNI)": 11,
+     "Masyumi": 49,
+     "Nahdlatul Ulama (NU)": 9,
+     "Other nationalist parties": 6,
+     "PSII": 10
+    },
+    "leg1971": {
+     "Golkar": 62,
+     "Indonesian National Party (PNI)": 4,
+     "Nahdlatul Ulama (NU)": 11,
+     "PSII": 7,
+     "Parmusi": 13
+    },
+    "leg1977": {
+     "Golkar": 50,
+     "PDI": 8,
+     "PPP": 43
+    },
+    "leg1982": {
+     "Golkar": 56,
+     "PDI": 6,
+     "PPP": 38
+    },
+    "leg1987": {
+     "Golkar": 69,
+     "PDI": 12,
+     "PPP": 19
+    }
+   },
+   "sha256": "2240c053260a01327b4249409b0c9d72118339595e5f2c7c2ebfa1de1adbb61a"
+  },
+  "sumatera-utara": {
+   "chart": "http://www.pemilu.asia/images/sejarah/5524/Sumatera%20Utara.gif",
+   "results": {
+    "kon1955": {
+     "Christian parties": 20,
+     "Communist Party (PKI)": 18,
+     "Indonesian National Party (PNI)": 20,
+     "Masyumi": 23,
+     "Nahdlatul Ulama (NU)": 6,
+     "Others": 13
+    },
+    "leg1955": {
+     "Christian parties": 18,
+     "Communist Party (PKI)": 16,
+     "Indonesian National Party (PNI)": 20,
+     "Masyumi": 24,
+     "Nahdlatul Ulama (NU)": 5,
+     "Others": 17
+    },
+    "leg1971": {
+     "Christian parties": 6,
+     "Golkar": 70,
+     "Indonesian National Party (PNI)": 7,
+     "Nahdlatul Ulama (NU)": 5,
+     "Others": 5,
+     "Parmusi": 7
+    },
+    "leg1977": {
+     "Golkar": 66,
+     "PDI": 11,
+     "PPP": 22
+    },
+    "leg1982": {
+     "Golkar": 73,
+     "PDI": 7,
+     "PPP": 20
+    },
+    "leg1987": {
+     "Golkar": 73,
+     "PDI": 14,
+     "PPP": 13
+    }
+   },
+   "sha256": "6859f763afbe14bd20916fbe730e4e85abf8876e2ba7135ebf6cc3c5bdb4f20a"
+  }
+ },
+ "source": {
+  "accessed": "2026-12-24",
+  "title": "pemilu.asia, election history by province",
+  "url": "http://www.pemilu.asia/?lang=ind&c=54&opt=5&s=143"
+ }
+}

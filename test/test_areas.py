@@ -1,7 +1,7 @@
 """Province figures for the history maps, on synthetic input."""
 import unittest
 
-from scripts.history_view import areas_to_current, leaders
+from scripts.history_view import areas_to_current, leaders, percentage_areas
 from scripts.sources.wiki_results import province_seats
 
 
@@ -34,6 +34,18 @@ class AreasTest(unittest.TestCase):
         self.assertEqual(leaders([3, 5, 5]), [1, 2])
         self.assertEqual(leaders([None, 4]), [1])
         self.assertEqual(leaders([0, None]), [])
+
+    def test_printed_percentages_become_rows_without_filling_gaps(self):
+        charts = {"north": {"includes": "East", "results": {"e1": {"A": 60, "B": 40}}},
+                  "south": {"results": {"e1": {"B": 51.5}, "e2": {"A": 1}}},
+                  "west": {"results": {"e2": {"A": 1}}}}
+        found = percentage_areas(charts, "e1", {"north": "North", "south": "South"})
+        self.assertEqual(found["candidates"], ["A", "B"])
+        self.assertEqual(found["rows"], [
+            {"name": "North", "id": "north", "ids": ["north"], "votes": [60, 40], "share": [0.6, 0.4],
+             "lead": [0], "includes": "East"},
+            {"name": "South", "id": "south", "ids": ["south"], "votes": [None, 51.5], "share": [None, 0.515],
+             "lead": [1]}])
 
 
 if __name__ == "__main__":

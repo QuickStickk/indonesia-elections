@@ -102,7 +102,9 @@ export function president(elections, selections) {
 function provinceCard(record, row, elections, close) {
   const { parties, candidates, measure } = record.provinces;
   const names = record.kind === "presidential" ? parties : candidates;
-  const value = (i) => (measure === "seats" ? count(row.votes[i]) : `${count(row.votes[i])} · ${percent(row.share[i])}`);
+  const printed = measure === "percent";
+  const value = (i) => (printed ? `${row.votes[i]}%`
+    : measure === "seats" ? count(row.votes[i]) : `${count(row.votes[i])} · ${percent(row.share[i])}`);
   const order = names.map((name, i) => i).filter((i) => row.votes[i]).sort((a, b) => row.votes[b] - row.votes[a]);
   const best = Math.max(...order.map((i) => row.votes[i]));
   const total = row.votes.reduce((sum, v) => sum + (v ?? 0), 0);
@@ -111,7 +113,7 @@ function provinceCard(record, row, elections, close) {
     el("small", null, tied ? "Tied" : measure === "seats" ? "Most seats" : "Most votes"),
     el("strong", null, row.lead.map((i) => names[i]).join(" and ")),
     el("small", null, measure === "seats" ? `${count(best)} of ${count(total)} seats each`.replace(tied ? "" : " each", "")
-      : `${percent(row.share[row.lead[0]])} of votes`));
+      : `${printed ? value(row.lead[0]) : percent(row.share[row.lead[0]])} of votes`));
   banner.style.borderColor = tied ? "var(--muted)" : historyColour(parties[row.lead[0]]);
   const bars = el("ul", { class: "contenders" }, order.map((i) => {
     const bar = el("span", { class: "bar" });
@@ -135,10 +137,14 @@ function provinceCard(record, row, elections, close) {
     el("p", { class: "muted" }, title(record)),
     el("h2", { tabindex: "-1" }, row.name),
     banner,
-    el("p", { class: "muted" }, measure === "seats" ? `${count(total)} DPR seats` : `${count(total)} votes for those listed`),
+    el("p", { class: "muted" }, printed ? "Vote shares as printed by the source, mostly rounded. Figures it shows illegibly or not at all are left out."
+      : measure === "seats" ? `${count(total)} DPR seats` : `${count(total)} votes for those listed`),
+    row.includes && el("p", { class: "muted" }, `The source says these figures still include ${row.includes}.`),
     bars,
     others.length > 0 && [el("h3", null, "This province in other elections"), el("ul", { class: "others" }, others)],
-    el("p", { class: "muted" }, "From Wikipedia's figures by province; not compared with official returns."),
+    el("p", { class: "muted" }, "From ", printed
+      ? el("a", { href: record.provinces.source.url }, record.provinces.source.title)
+      : "Wikipedia's figures by province", "; not compared with official returns."),
   ];
 }
 
@@ -188,7 +194,8 @@ function provinceMap(record, shapes, elections) {
   const describe = (row) => {
     const order = row.votes.map((v, i) => i).filter((i) => row.votes[i]).sort((a, b) => row.votes[b] - row.votes[a]);
     const shown = order.slice(0, Math.max(3, row.lead.length))
-      .map((i) => `${names[i]} ${measure === "seats" ? count(row.votes[i]) : percent(row.share[i])}`);
+      .map((i) => `${names[i]} ${measure === "seats" ? count(row.votes[i])
+        : measure === "percent" ? `${row.votes[i]}%` : percent(row.share[i])}`);
     return `${row.name}: ${row.lead.length > 1 ? "tied, " : ""}${shown.join(", ")}`;
   };
   const items = [];
@@ -243,14 +250,19 @@ function provinceMap(record, shapes, elections) {
     select && el("div", { class: "controls" }, el("label", { for: "shade" }, "Colour by"), select),
     drawing, readout, legend,
     missing.length > 0 && el("p", { class: "muted" }, `Not drawn: ${missing.join(", ")}. The figures are in the table below.`),
+    measure === "percent" && el("p", { class: "muted" }, "Vote shares typed from ",
+      el("a", { href: record.provinces.source.url }, record.provinces.source.title),
+      ", recalculated by that site onto today's provinces and not checked against official returns. ",
+      "A blank province has no figure there."),
     el("p", { class: "muted" },
-      "Outlines are today's provinces (geoBoundaries, CC BY 3.0 IGO), joined where one has since been split. ",
+      "Outlines are today's provinces (geoBoundaries, CC BY 3.0 IGO)",
+      measure === "percent" ? ". " : ", joined where one has since been split. ",
       "They are not the official boundaries of the time. Colours are chosen for this atlas."),
     card);
 }
 
 const noMap = (record) => el("p", { class: "panel" },
-  "No map: the Wikipedia articles used here give no figures by province for this election.");
+  "No map: no figures by province are recorded for this election.");
 
 export function election(record, shapes, elections) {
   const presidential = record.kind === "presidential";
@@ -289,10 +301,12 @@ export function election(record, shapes, elections) {
       el("strong", null, "Figures in the source that do not agree (shown as published):"),
       el("ul", null, record.findings.map((f) => el("li", null, f)))),
     provinces && [
-      el("h2", null, provinces.measure === "seats" ? "Seat figures" : "Vote figures"),
+      el("h2", null, provinces.measure === "seats" ? "Seat figures"
+        : provinces.measure === "percent" ? "Vote shares (%)" : "Vote figures"),
       el("p", { class: "muted" }, "Provinces as they were at the time of the election."),
       table("provinces", ["Province", ...(presidential ? provinces.parties : provinces.candidates)],
-        provinces.rows.map((r) => cells([r.name, ...r.votes.map(count)]))),
+        provinces.rows.map((r) => cells([r.name,
+          ...r.votes.map((v) => (provinces.measure === "percent" ? v ?? "" : count(v)))]))),
     ],
     record.councilSeats && el("details", null,
       el("summary", null, "Provincial council (DPRD Provinsi) seats by party"),
