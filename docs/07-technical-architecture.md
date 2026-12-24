@@ -1,6 +1,6 @@
 # Technical architecture
 
-Status: recommendation. Only the DPR 2024 data scripts are implemented.
+Status: the DPR 2024 data scripts and a first website are implemented; the rest is recommendation. The site as built is flat: `js/main.js`, `views.js`, `hemicycle.js`, `parties.js` and `dom.js`, without the `core/` and `id/` split proposed below. There are no JavaScript unit tests because Node is not in use; calculations are done and tested in Python, and `test/smoke.py` checks the pages.
 
 ## Reference: Malaysia Election Atlas
 

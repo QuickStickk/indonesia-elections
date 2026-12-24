@@ -2,7 +2,7 @@
 
 An independent, politically neutral, open-source atlas of Indonesia's electoral history, to be published as a static website.
 
-**Status: DPR 2024 data work in progress. There is no website or published dataset yet.** The repository holds documentation and a partial data pipeline.
+**Status: DPR 2024 works locally. Nothing is deployed and no results are published.** The repository holds documentation, the data pipeline and the website code.
 
 The atlas is not affiliated with the General Elections Commission (KPU) or any government body, party or candidate.
 
@@ -10,15 +10,20 @@ The atlas is not affiliated with the General Elections Commission (KPU) or any g
 
 DPR, presidential, DPD, regional head and regional council elections, from 1955 onwards, with results traced to their sources, the electoral rules of each election, and district maps labelled by how they were built. The first release covers DPR 2024. Details are in the [project scope](docs/00-project-scope.md) and [roadmap](docs/08-development-roadmap.md).
 
-## Running the DPR 2024 build
+## Running it locally
 
 Needs Python 3.12. Use a virtual environment.
 
 ```
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 python -m unittest discover -s test
+python test/smoke.py
 python -m scripts.build_dpr_2024
+python -m scripts.assemble_site
+python -m http.server -d _site
 ```
+
+Then open http://localhost:8000/. The browser test uses synthetic data and an installed Edge (set `SMOKE_CHANNEL=chrome` for Chrome). The site shows national results, the seat chart, all 84 districts with the allocation steps and candidates, and a candidate search.
 
 The build downloads three KPU files, checks them against recorded hashes and writes results and a validation report to `research-cache/`, which Git ignores. Two scanned pages hold five party blocks with no text layer; they are typed into a local file that is also ignored, so a fresh clone reports those blocks as missing. Results are not committed because permission to reuse KPU figures is unconfirmed ([draft request](docs/11-kpu-reuse-request.md)).
 
