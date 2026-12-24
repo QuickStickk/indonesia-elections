@@ -83,3 +83,17 @@ summary { cursor: pointer; }
 .bar.accent { background: var(--accent); }
 .warning { border-left: 4px solid var(--series-2); }
 @media (max-width: 30rem) { .hide-narrow { display: none; } }
+.card { position: fixed; top: 0; right: 0; bottom: 0; width: min(24rem, 100%); overflow-y: auto; z-index: 10;
+  background: var(--surface); border-left: 1px solid var(--line); box-shadow: -8px 0 24px rgb(0 0 0 / 0.18); padding: 1rem; }
+.card[hidden] { display: none; }
+.card h2 { margin: 0.25rem 0 0.75rem; }
+.card-close { float: right; }
+.winner { border-left: 6px solid; background: var(--page); border-radius: 6px; padding: 0.6rem 0.8rem; }
+.winner small, .winner strong { display: block; }
+.contenders, .others { list-style: none; padding: 0; }
+.contenders li { margin-bottom: 0.6rem; }
+.contenders .line { display: flex; justify-content: space-between; gap: 0.75rem; }
+.others li { margin-bottom: 0.3rem; }
+@media (max-width: 600px) {
+  .card { top: auto; width: 100%; max-height: 75vh; border-left: 0; border-top: 1px solid var(--line); }
+}

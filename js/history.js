@@ -98,10 +98,68 @@ export function president(elections, selections) {
   ];
 }
 
-function provinceMap(record, shapes) {
+// Everything recorded for one province in one election, and who led it in the others.
+function provinceCard(record, row, elections, close) {
+  const { parties, candidates, measure } = record.provinces;
+  const names = record.kind === "presidential" ? parties : candidates;
+  const value = (i) => (measure === "seats" ? count(row.votes[i]) : `${count(row.votes[i])} · ${percent(row.share[i])}`);
+  const order = names.map((name, i) => i).filter((i) => row.votes[i]).sort((a, b) => row.votes[b] - row.votes[a]);
+  const best = Math.max(...order.map((i) => row.votes[i]));
+  const total = row.votes.reduce((sum, v) => sum + (v ?? 0), 0);
+  const tied = row.lead.length > 1;
+  const banner = el("div", { class: "winner" },
+    el("small", null, tied ? "Tied" : measure === "seats" ? "Most seats" : "Most votes"),
+    el("strong", null, row.lead.map((i) => names[i]).join(" and ")),
+    el("small", null, measure === "seats" ? `${count(best)} of ${count(total)} seats each`.replace(tied ? "" : " each", "")
+      : `${percent(row.share[row.lead[0]])} of votes`));
+  banner.style.borderColor = tied ? "var(--muted)" : historyColour(parties[row.lead[0]]);
+  const bars = el("ul", { class: "contenders" }, order.map((i) => {
+    const bar = el("span", { class: "bar" });
+    bar.style.width = `${(100 * row.votes[i]) / best}%`;
+    bar.style.background = historyColour(parties[i]);
+    return el("li", null, el("div", { class: "line" }, el("span", null, names[i]), el("span", null, value(i))),
+      el("div", { class: "track", "aria-hidden": "true" }, bar));
+  }));
+  const others = elections.filter((e) => e.id !== record.id && e.provinces).map((e) => {
+    const match = e.provinces.rows.find((r) => r.ids.includes(row.id));
+    if (!match || !match.lead.length) return null;
+    const shown = e.kind === "presidential" ? e.provinces.parties : e.provinces.candidates;
+    const who = match.lead.map((i) => shown[i]).join(" and ");
+    return el("li", null, link(e), `: ${match.lead.length > 1 ? "Tied: " : ""}${who}`,
+      match.id !== row.id && el("span", { class: "muted" }, ` (as part of ${match.name})`));
+  }).filter(Boolean);
+  const button = el("button", { type: "button", class: "card-close" }, "Close");
+  button.addEventListener("click", close);
+  return [
+    button,
+    el("p", { class: "muted" }, title(record)),
+    el("h2", { tabindex: "-1" }, row.name),
+    banner,
+    el("p", { class: "muted" }, measure === "seats" ? `${count(total)} DPR seats` : `${count(total)} votes for those listed`),
+    bars,
+    others.length > 0 && [el("h3", null, "This province in other elections"), el("ul", { class: "others" }, others)],
+    el("p", { class: "muted" }, "From Wikipedia's figures by province; not compared with official returns."),
+  ];
+}
+
+function provinceMap(record, shapes, elections) {
   const { rows, parties, candidates, measure } = record.provinces;
   const names = record.kind === "presidential" ? parties : candidates;
-  const prompt = "Point at or focus a province.";
+  const prompt = "Click a province for its figures.";
+  const card = el("aside", { class: "card", role: "dialog", "aria-label": "Province figures", hidden: "" });
+  let opener = null;
+  const close = () => {
+    card.hidden = true;
+    opener?.focus();
+  };
+  const open = (row, link) => {
+    opener = link;
+    card.replaceChildren(...provinceCard(record, row, elections, close).flat(2).filter(Boolean));
+    card.hidden = false;
+    card.scrollTop = 0;
+    card.querySelector("h2").focus();
+  };
+  card.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
   const readout = el("p", { class: "readout", role: "status" }, prompt);
   const drawing = svg("svg", { class: "map areas", viewBox: shapes.viewBox.join(" "), role: "group",
     "aria-label": "Map of provinces by leading " + (record.kind === "presidential" ? "candidate" : "party") });
@@ -144,7 +202,7 @@ function provinceMap(record, shapes) {
     const link = svg("a", { href: `#/election/${record.id}` }, title, layer("edge"), fills);
     const show = () => { readout.textContent = link.getAttribute("aria-label"); };
     for (const event of ["pointerenter", "focus"]) link.addEventListener(event, show);
-    link.addEventListener("click", (e) => { e.preventDefault(); show(); });
+    link.addEventListener("click", (e) => { e.preventDefault(); show(); open(row, link); });
     drawing.append(link);
     items.push({ row, fills, link, title });
   }
@@ -187,13 +245,14 @@ function provinceMap(record, shapes) {
     missing.length > 0 && el("p", { class: "muted" }, `Not drawn: ${missing.join(", ")}. The figures are in the table below.`),
     el("p", { class: "muted" },
       "Outlines are today's provinces (geoBoundaries, CC BY 3.0 IGO), joined where one has since been split. ",
-      "They are not the official boundaries of the time. Colours are chosen for this atlas."));
+      "They are not the official boundaries of the time. Colours are chosen for this atlas."),
+    card);
 }
 
 const noMap = (record) => el("p", { class: "panel" },
   "No map: the Wikipedia articles used here give no figures by province for this election.");
 
-export function election(record, shapes) {
+export function election(record, shapes, elections) {
   const presidential = record.kind === "presidential";
   const rows = [...record.rows].sort((a, b) => (b.votes ?? 0) - (a.votes ?? 0));
   const largest = Math.max(...rows.map((r) => r.share ?? 0));
@@ -220,7 +279,7 @@ export function election(record, shapes) {
       stat("registered voters", count(record.registered)),
       stat("invalid ballots", count(record.invalid)),
       stat("turnout", percent(record.turnout))),
-    provinces ? shapes && provinceMap(record, shapes) : noMap(record),
+    provinces ? shapes && provinceMap(record, shapes, elections) : noMap(record),
     table("result", headings, rows.map((r) => (presidential
       ? el("tr", null, el("td", null, pair(r)), el("td", null, r.party), el("td", null, count(r.votes)),
         el("td", null, percent(r.share)), el("td", { class: "hide-narrow" }, bar(r)))

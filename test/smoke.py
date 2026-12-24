@@ -38,13 +38,13 @@ def history(folder):
          "appointed": 1, "elected": 2,
          "rows": [{"name": "Partai Lama", "votes": 10, "share": 1.0, "seats": 2, "appointed": 1}],
          "provinces": {"measure": "seats", "candidates": ["PL", "PB"], "parties": ["Golkar", "United Development Party"],
-                       "rows": [{"name": "Contoh", "ids": ["contoh"], "votes": [1, 1], "share": [0.5, 0.5], "lead": [0, 1]},
+                       "rows": [{"name": "Contoh", "id": "contoh", "ids": ["contoh"], "votes": [1, 1], "share": [0.5, 0.5], "lead": [0, 1]},
                                 {"name": "Jauh", "ids": [], "votes": [2, 0], "share": [1.0, 0.0], "lead": [0]}]}},
         {**base, "id": "pres2024", "year": 2024, "kind": "presidential", "label": "2024",
          "check": {"status": "not checked", "matched": 0, "differs": [], "unchecked": ["Valid votes"]},
          "rows": [{"name": "Ani", "runningMate": "Budi", "party": "X", "votes": 10, "share": 1.0}],
          "provinces": {"measure": "votes", "candidates": ["Ani"], "parties": ["Ani"], "rows": [
-             {"name": "Contoh", "ids": ["contoh"], "votes": [10], "share": [1.0], "lead": [0]}]}},
+             {"name": "Contoh", "id": "contoh", "ids": ["contoh"], "votes": [10], "share": [1.0], "lead": [0]}]}},
     ])
     write(folder / "selections.json", [{**base, "id": "sel", "office": "President", "rows": [
         {"name": "Citra", "runningMate": "", "party": "Y", "votes": 3}]}])
@@ -95,6 +95,16 @@ def check(page, base):
     expect(page.locator("#view")).to_contain_text("not popular votes")
     page.get_by_role("link", name="President 2024").click()
     expect(page.locator("#view")).to_contain_text("Ani and Budi")
+    card = page.locator("aside.card")
+    expect(card).to_be_hidden()
+    page.locator("svg.map a").press("Enter")
+    expect(card.locator("h2")).to_have_text("Contoh")
+    expect(card).to_contain_text("Most votes")
+    expect(card).to_contain_text("100.00%")
+    expect(card).to_contain_text("DPR 1971")
+    expect(card).to_contain_text("Tied: PL and PB")
+    page.keyboard.press("Escape")
+    expect(card).to_be_hidden()
     expect(page.locator("#view")).to_contain_text("Not checked against an official document")
     expect(page.locator("svg.map a")).to_have_count(1)
     expect(page.locator("svg.map a")).to_have_attribute("aria-label", "Contoh: Ani 100.00%")
