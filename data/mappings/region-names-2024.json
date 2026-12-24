@@ -1,0 +1,43 @@
+{
+ "source": "Reviewed by hand. Regulation name (S140) to geoBoundaries gbOpen ADM2 shapeName (S143). Spelling differences, and older names for Kepulauan Tanimbar, Pasangkayu and Toba.",
+ "names": {
+  "Banyuasin": "Banyu Asin",
+  "Batanghari": "Batang Hari",
+  "Fak Fak": "Fakfak",
+  "Gunungkidul": "Gunung Kidul",
+  "Jakarta Barat": "Kota Jakarta Barat",
+  "Jakarta Pusat": "Kota Jakarta Pusat",
+  "Jakarta Selatan": "Kota Jakarta Selatan",
+  "Jakarta Timur": "Kota Jakarta Timur",
+  "Jakarta Utara": "Kota Jakarta Utara",
+  "Karangasem": "Karang Asem",
+  "Kepulauan Siau Tagulandang Biaro": "Siau Tagulandang Biaro",
+  "Kepulauan Tanimbar": "Maluku Tenggara Barat",
+  "Kota Banjarbaru": "Kota Banjar Baru",
+  "Kota Bau Bau": "Kota Baubau",
+  "Kota Lubuk Linggau": "Kota Lubuklinggau",
+  "Kota Padang Sidempuan": "Kota Padangsidimpuan",
+  "Kota Palangkaraya": "Kota Palangka Raya",
+  "Kota Pematangsiantar": "Kota Pematang Siantar",
+  "Kota Sawahlunto": "Kota Sawah Lunto",
+  "Kotabaru": "Kota Baru",
+  "Labuhanbatu": "Labuhan Batu",
+  "Labuhanbatu Selatan": "Labuhan Batu Selatan",
+  "Labuhanbatu Utara": "Labuhan Batu Utara",
+  "Mahakam Ulu": "Mahakam Hulu",
+  "Muko Muko": "Mukomuko",
+  "Pangkajene dan Kepulauan": "Pangkajene Dan Kepulauan",
+  "Pasangkayu": "Mamuju Utara",
+  "Toba": "Toba Samosir",
+  "Tojo Una Una": "Tojo Una-Una",
+  "Toli Toli": "Toli-Toli",
+  "Tulang Bawang": "Tulangbawang"
+ },
+ "notRegions": [
+  "Danau",
+  "Danau Toba",
+  "Hutan",
+  "Waduk Cirata",
+  "Wadung Kedungombo"
+ ]
+}
