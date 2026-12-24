@@ -6,7 +6,7 @@ Canonical instructions for coding agents. `AGENTS.md` points here.
 
 An independent, politically neutral, static atlas of Indonesia's electoral history. MIT code; data licensed source by source. Intended host: GitHub Pages under `/indonesia-elections/`.
 
-Current stage: research and design. **No application or pipeline code exists yet.** Do not describe anything as working until it is, and do not list commands here before they exist.
+Current stage: Phase 2, DPR 2024 data. A partial pipeline exists; **there is no application or published dataset**. Do not describe anything as working until it is, and do not list commands here before they exist.
 
 ## Before working
 
@@ -74,7 +74,12 @@ British English; keep official Indonesian terms with a short gloss at first use.
 
 ## Testing
 
-No tests exist yet. When code is added, add tests with it (planned: `unittest`, `node --test`, a Playwright smoke test) and document the exact commands here. Do not claim a check passed unless it was run. Do not add empty suites, placeholder workflows or badges.
+```
+python -m unittest discover -s test     # unit tests, synthetic inputs, no network
+python -m scripts.build_dpr_2024        # downloads locked KPU files, builds into research-cache/
+```
+
+The build needs `pdftotext` from **Xpdf** (tested with 4.06) on PATH; Poppler's version lacks the `-table` and `-simple` modes. Keep extracted KPU figures and candidate names out of Git until G040 is closed. Add tests with new code (planned later: `node --test`, a Playwright smoke test). Do not claim a check passed unless it was run. Do not add empty suites, placeholder workflows or badges.
 
 ## Git
 

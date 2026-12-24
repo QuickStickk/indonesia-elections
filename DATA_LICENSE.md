@@ -4,7 +4,7 @@ The [MIT licence](LICENSE) covers the code and original documentation in this re
 
 Position at 24 December 2026. This is a working assessment, not legal advice. Source IDs refer to [docs/SOURCES.md](docs/SOURCES.md).
 
-**No third-party data file is currently committed.**
+**No third-party data file is currently committed.** `data/` holds a party register, national totals already quoted in the documentation, and file addresses with hashes. Extracted KPU votes and candidate names are kept in an ignored folder until reuse is confirmed.
 
 ## Rule for adding data
 

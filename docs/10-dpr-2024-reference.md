@@ -88,6 +88,16 @@ Limits: the text layer on pages 1 to 6 is itself derived from scans, so matching
 
 6. Annex III (S116) has a text layer showing, for each party in a district, the party-only votes, each candidate's votes and the total. In a trial with a deliberately simple parser, party-only plus candidate votes equalled the printed total in 335 party blocks. The parser detected only 540 of 1,512 expected blocks and 205 of those did not add, apparently because it missed lines. This supports the composition rule but does not verify the annex.
 
+## Pipeline results
+
+`python -m scripts.build_dpr_2024`, run on 24 December 2026, reading Annex III (S116) three ways and Decision 1206/2024 (S103):
+
+- 1,501 of the 1,512 party-and-district blocks reconcile: party-only plus candidate votes equals the printed total, and no two readings disagree.
+- 8 blocks do not reconcile and 3 were not found. All 8 are PPP; the 3 are Perindo, PPP and Ummat in Papua Barat Daya.
+- 15 of 18 parties' district totals add exactly to the national figures of the first determination. Perindo, PPP and Ummat fall short by the missing blocks.
+- The determination yields 84 districts, 580 seats and 580 members. Allocation matched in all 75 districts where every party block was available; the other 9 were not checked by the pipeline.
+- 21 elected members' votes differ between the determination and the annex, all in Banten II, Jawa Timur IV and Kalimantan Timur. The determination therefore carries figures from after the court-ordered recapitulation, while the annex holds the first determination.
+
 ## Source files examined
 
 Downloaded from `https://jdih.kpu.go.id/data/data_kepkpu/<file>` on 24 December 2026.

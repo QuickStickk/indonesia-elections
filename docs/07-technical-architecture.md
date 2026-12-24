@@ -1,6 +1,6 @@
 # Technical architecture
 
-Status: recommendation. Nothing here is implemented.
+Status: recommendation. Only the DPR 2024 data scripts are implemented.
 
 ## Reference: Malaysia Election Atlas
 
@@ -105,7 +105,7 @@ Dissolve and topology-preserving simplification are needed. The standard library
 |---|---|
 | Browser | none |
 | Data build | Python 3.12 standard library |
-| PDF text | `pdftotext` (Poppler) or one pinned Python library; record the version |
+| PDF text | `pdftotext` from Xpdf 4.06. Its `-table` and `-simple` modes read annex pages that `-layout` misses or clips, and Poppler does not provide them |
 | OCR | only if needed, with mandatory reconciliation |
 | Geometry | one of the two options above, build-time only |
 | Tests | `unittest`, `node --test`, Playwright |

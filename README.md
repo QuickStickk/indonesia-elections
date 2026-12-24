@@ -2,13 +2,24 @@
 
 An independent, politically neutral, open-source atlas of Indonesia's electoral history, to be published as a static website.
 
-**Status: research and design. There is no application, data pipeline or published site yet.** The repository currently holds documentation only.
+**Status: DPR 2024 data work in progress. There is no website or published dataset yet.** The repository holds documentation and a partial data pipeline.
 
 The atlas is not affiliated with the General Elections Commission (KPU) or any government body, party or candidate.
 
 ## What is planned
 
 DPR, presidential, DPD, regional head and regional council elections, from 1955 onwards, with results traced to their sources, the electoral rules of each election, and district maps labelled by how they were built. The first release covers DPR 2024. Details are in the [project scope](docs/00-project-scope.md) and [roadmap](docs/08-development-roadmap.md).
+
+## Running the DPR 2024 build
+
+Needs Python 3.12 and `pdftotext` from Xpdf (not Poppler).
+
+```
+python -m unittest discover -s test
+python -m scripts.build_dpr_2024
+```
+
+The build downloads two KPU files, checks them against recorded hashes and writes results and a validation report to `research-cache/`, which Git ignores. Results are not committed because permission to reuse KPU figures is unconfirmed ([draft request](docs/11-kpu-reuse-request.md)).
 
 ## Documentation
 
@@ -25,6 +36,7 @@ DPR, presidential, DPD, regional head and regional council elections, from 1955 
 | [Development roadmap](docs/08-development-roadmap.md) | Phases and first release |
 | [Research gaps](docs/09-research-gaps.md) | What is not yet known |
 | [DPR 2024 reference](docs/10-dpr-2024-reference.md) | Verified figures for the first election |
+| [KPU reuse request](docs/11-kpu-reuse-request.md) | Draft permission request, not sent |
 | [Source register](docs/SOURCES.md) | Every cited source |
 
 Much of the history before 2024 still rests on secondary sources. Check the status column and the gap register before relying on a figure.
