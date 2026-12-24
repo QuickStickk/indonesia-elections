@@ -1,6 +1,14 @@
 # Historical electoral boundaries
 
-Research cut-off: 24 December 2026. No geometry is committed to this repository and no digitisation has been done.
+Research cut-off: 24 December 2026. The availability tables below record the position before anything was built.
+
+## Built: DPR 2024, class C
+
+`python -m scripts.build_map` dissolves the simplified geoBoundaries ADM2 layer (S143, 2020, CC BY 3.0 IGO) into the 84 districts and writes `data/dpr-2024/map.json`.
+
+- Composition: `data/mappings/districts-2024.json`, checked against S140 (G020).
+- Names: `data/mappings/region-names-2024.json`, reviewed by hand. Three rows use older names for renamed regions (Kepulauan Tanimbar, Pasangkayu, Toba). Five non-administrative features are excluded (G022).
+- Simplification is per district, with a small overlap to hide gaps, and drops islets under about 2 square kilometres. Outlines are not suitable for measurement or for deciding where a boundary lies.
 
 ## Finding
 

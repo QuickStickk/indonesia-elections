@@ -19,17 +19,18 @@ pip install -r requirements-dev.txt
 python -m unittest discover -s test
 python test/smoke.py
 python -m scripts.build_dpr_2024
+python -m scripts.build_map
 python -m scripts.assemble_site
 python -m http.server -d _site
 ```
 
-Then open http://localhost:8000/. The browser test uses synthetic data and an installed Edge (set `SMOKE_CHANNEL=chrome` for Chrome). The site shows national results, the seat chart, all 84 districts with the allocation steps and candidates, and a candidate search.
+Then open http://localhost:8000/. The browser test uses synthetic data and an installed Edge (set `SMOKE_CHANNEL=chrome` for Chrome). The site shows national results, the seat chart, a map of the 84 districts, all 84 districts with the allocation steps and candidates, and a candidate search.
 
 The build downloads three KPU files into `research-cache/`, which Git ignores, checks them against recorded hashes and writes results and a validation report to `data/dpr-2024/`. Five party blocks on two scanned pages have no text layer and are typed into `data/transcriptions/kpu-2024.json`.
 
 ## Data source and reuse
 
-Figures and candidate names are taken from General Elections Commission (KPU) decisions and rearranged by this atlas. The KPU has not approved this use, and the MIT licence does not cover them. See [DATA_LICENSE.md](DATA_LICENSE.md).
+Figures and candidate names are taken from General Elections Commission (KPU) decisions and rearranged by this atlas. The KPU has not approved this use, and the MIT licence does not cover them. The map outlines are derived from geoBoundaries (CC BY 3.0 IGO) and are not official. See [DATA_LICENSE.md](DATA_LICENSE.md).
 
 ## Documentation
 
