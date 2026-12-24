@@ -85,7 +85,7 @@ python -m scripts.assemble_site         # stages site and committed data into _s
 python -m http.server -d _site          # preview at http://localhost:8000/
 ```
 
-Scanned pages are typed into `data/transcriptions/kpu-2024.json`. The owner decided on 24 December 2026 to publish DPR 2024 figures and candidate names without written KPU permission (G040, [DATA_LICENSE.md](DATA_LICENSE.md)); that decision covers no other source or dataset. KPU files themselves are not committed. Add tests with new code. There are no JavaScript unit tests: keep calculations in Python and the browser code to presentation. `_site/` is build output; do not commit it. Do not claim a check passed unless it was run. Do not add empty suites, placeholder workflows or badges.
+Scanned pages are typed into `data/transcriptions/kpu-2024.json`. The owner decided on 24 December 2026 to publish DPR 2024 figures and candidate names without written KPU permission (G040, [DATA_LICENSE.md](DATA_LICENSE.md)); that decision covers no other source or dataset. The comparison figures in `data/official/` were published later by a choice the owner delegated (see DATA_LICENSE.md). KPU files themselves are not committed. Add tests with new code. There are no JavaScript unit tests: keep calculations in Python and the browser code to presentation. `_site/` is build output; do not commit it. Do not claim a check passed unless it was run. Do not add empty suites, placeholder workflows or badges.
 
 ## Git
 

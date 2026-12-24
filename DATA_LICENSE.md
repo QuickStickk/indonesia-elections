@@ -58,7 +58,7 @@ On 24 December 2026 the repository owner decided to publish the DPR 2024 figures
 
 ## Figures read from KPU documents for comparison
 
-`data/official/figures.json` holds vote, seat and ballot figures typed or parsed from S172-S176, with page references and file hashes. The documents themselves are not committed, and no reuse licence for them has been found. The owner's decision under G040 names DPR 2024 only; whether it extends to these figures is for the owner to decide before they are published.
+`data/official/figures.json` holds vote, seat and ballot figures typed or parsed from S172-S176, with page references and file hashes. The documents themselves are not committed, and no reuse licence for them has been found. The G040 decision of 24 December 2026 named DPR 2024 only. Later the same day the owner left the decision on these figures to the coding agent, which chose to publish the figures, with citations, but not the documents. KPU has not approved this.
 
 ## Historical data from Wikipedia
 
