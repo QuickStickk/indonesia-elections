@@ -1,2 +1,38 @@
-# indonesia-elections
-Independent, open-source atlas of Indonesia's electoral history
+# Indonesia Election Atlas
+
+An independent, politically neutral, open-source atlas of Indonesia's electoral history, to be published as a static website.
+
+**Status: research and design. There is no application, data pipeline or published site yet.** The repository currently holds documentation only.
+
+The atlas is not affiliated with the General Elections Commission (KPU) or any government body, party or candidate.
+
+## What is planned
+
+DPR, presidential, DPD, regional head and regional council elections, from 1955 onwards, with results traced to their sources, the electoral rules of each election, and district maps labelled by how they were built. The first release covers DPR 2024. Details are in the [project scope](docs/00-project-scope.md) and [roadmap](docs/08-development-roadmap.md).
+
+## Documentation
+
+| Document | Content |
+|---|---|
+| [Project scope](docs/00-project-scope.md) | Aims, coverage and principles |
+| [Electoral history](docs/01-electoral-history.md) | Election inventory and timeline |
+| [Electoral system](docs/02-electoral-system.md) | Rules by election and what they mean for the data |
+| [Data sources](docs/03-data-sources.md) | Source assessment and coverage |
+| [Electoral boundaries](docs/04-electoral-boundaries.md) | District definitions and map availability |
+| [Data schema](docs/05-data-schema.md) | Proposed data model with synthetic examples |
+| [Data validation](docs/06-data-validation.md) | Proposed checks |
+| [Technical architecture](docs/07-technical-architecture.md) | Recommended design and comparison with the Malaysian atlas |
+| [Development roadmap](docs/08-development-roadmap.md) | Phases and first release |
+| [Research gaps](docs/09-research-gaps.md) | What is not yet known |
+| [DPR 2024 reference](docs/10-dpr-2024-reference.md) | Verified figures for the first election |
+| [Source register](docs/SOURCES.md) | Every cited source |
+
+Much of the history before 2024 still rests on secondary sources. Check the status column and the gap register before relying on a figure.
+
+## Related project
+
+The design draws on [Malaysia Election Atlas](https://github.com/QuickStickk/malaysia-elections). The two are independent; this project has no runtime dependency on it, and Indonesia's multi-member proportional elections need a different data model.
+
+## Licence
+
+Code and original documentation are under the [MIT licence](LICENSE). Third-party data, documents and maps keep their own terms; see [DATA_LICENSE.md](DATA_LICENSE.md).
