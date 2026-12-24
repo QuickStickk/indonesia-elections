@@ -12,7 +12,7 @@ No official election-specific digital district geometry was found for any electi
 |---|---|---|
 | 2024 DPR | KPU Regulation 6/2023, Lampiran I (S140); Law 7/2023, Lampiran III, for the six Papua provinces (S141) | Read. 84 districts, 580 seats, 514 distinct regencies and cities |
 | 2024 DPRD | Annexes of the same instruments | Partly inspected |
-| 2019 DPR | Law 7/2017, Lampiran III | Annex not obtained. 80 districts reported (S150, secondary) |
+| 2019 DPR | Law 7/2017, Lampiran III | Annex not obtained. 80 districts reported (S151, secondary) |
 | 2014 DPR | Law 8/2012 annex (S142) | Body read; annex pages are images, not read. 77 districts reported, secondary |
 | 2009 DPR | Law 10/2008 annex | Not obtained |
 | 2004 DPR | Law 12/2003 annex and KPU maps | Not obtained |
