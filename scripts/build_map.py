@@ -10,6 +10,7 @@ from pathlib import Path
 from shapely.geometry import shape
 from shapely.ops import unary_union
 
+from scripts.history_view import province_of
 from scripts.map_geometry import assign, svg_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,8 +55,16 @@ def main():
     features = {f["properties"]["shapeName"]: f for f in fetch()["features"]}
     districts = assign(_load("mappings/districts-2024.json")["districts"],
                        _load("mappings/region-names-2024.json"), features)
+    _write("map.json", features, districts)
+    provinces = {}
+    for district, regions in districts.items():
+        provinces.setdefault(province_of(district), []).extend(regions)
+    _write("provinces.json", features, provinces)
+
+
+def _write(name, features, groups):
     shapes, extent = {}, []
-    for district, regions in sorted(districts.items()):
+    for district, regions in sorted(groups.items()):
         rings = outline([shape(features[r]["geometry"]).buffer(0) for r in regions])
         lons = [lon for ring in rings for lon, _ in ring]
         lats = [lat for ring in rings for _, lat in ring]
@@ -65,10 +74,10 @@ def main():
     whole = [min(b[0] for b in extent), min(b[1] for b in extent),
              max(b[2] for b in extent), max(b[3] for b in extent)]
     value = {"derivation": "C", "viewBox": _view(whole), "districts": shapes}
-    out = ROOT / "data" / "dpr-2024" / "map.json"
+    out = ROOT / "data" / "dpr-2024" / name
     out.write_text(json.dumps(value, separators=(",", ":"), sort_keys=True) + "\n",
                    encoding="utf-8", newline="\n")
-    print(f"districts {len(shapes)}, {out.stat().st_size} bytes")
+    print(f"{name}: {len(shapes)} shapes, {out.stat().st_size} bytes")
 
 
 def _view(box):
