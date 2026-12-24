@@ -1,0 +1,16 @@
+{
+ "baseUrl": "https://jdih.kpu.go.id/data/data_kepkpu/",
+ "accessed": "2026-12-24",
+ "files": [
+  {
+   "name": "2024kpt360_L3.pdf",
+   "bytes": 17297428,
+   "sha256": "1c2d9680395ec378ee314441769ef91b526e5cad5d254e09f96da52750f84a8c"
+  },
+  {
+   "name": "2024kpt1206.pdf",
+   "bytes": 7657336,
+   "sha256": "abc26e5aa63f68484162f8e04b99b92d82051b390c41bdd2344b259b7b1a22ff"
+  }
+ ]
+}

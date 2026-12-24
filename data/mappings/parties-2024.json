@@ -1,0 +1,110 @@
+[
+ {
+  "number": 1,
+  "id": "pkb",
+  "name": "Partai Kebangkitan Bangsa",
+  "shortName": "PKB"
+ },
+ {
+  "number": 2,
+  "id": "gerindra",
+  "name": "Partai Gerakan Indonesia Raya",
+  "shortName": "Gerindra"
+ },
+ {
+  "number": 3,
+  "id": "pdip",
+  "name": "Partai Demokrasi Indonesia Perjuangan",
+  "shortName": "PDI Perjuangan"
+ },
+ {
+  "number": 4,
+  "id": "golkar",
+  "name": "Partai Golongan Karya",
+  "shortName": "Golkar"
+ },
+ {
+  "number": 5,
+  "id": "nasdem",
+  "name": "Partai NasDem",
+  "shortName": "NasDem"
+ },
+ {
+  "number": 6,
+  "id": "buruh",
+  "name": "Partai Buruh",
+  "shortName": "Buruh"
+ },
+ {
+  "number": 7,
+  "id": "gelora",
+  "name": "Partai Gelombang Rakyat Indonesia",
+  "shortName": "Gelora"
+ },
+ {
+  "number": 8,
+  "id": "pks",
+  "name": "Partai Keadilan Sejahtera",
+  "shortName": "PKS"
+ },
+ {
+  "number": 9,
+  "id": "pkn",
+  "name": "Partai Kebangkitan Nusantara",
+  "shortName": "PKN"
+ },
+ {
+  "number": 10,
+  "id": "hanura",
+  "name": "Partai Hati Nurani Rakyat",
+  "shortName": "Hanura"
+ },
+ {
+  "number": 11,
+  "id": "garuda",
+  "name": "Partai Garda Republik Indonesia",
+  "shortName": "Garuda"
+ },
+ {
+  "number": 12,
+  "id": "pan",
+  "name": "Partai Amanat Nasional",
+  "shortName": "PAN"
+ },
+ {
+  "number": 13,
+  "id": "pbb",
+  "name": "Partai Bulan Bintang",
+  "shortName": "PBB"
+ },
+ {
+  "number": 14,
+  "id": "demokrat",
+  "name": "Partai Demokrat",
+  "shortName": "Demokrat"
+ },
+ {
+  "number": 15,
+  "id": "psi",
+  "name": "Partai Solidaritas Indonesia",
+  "shortName": "PSI"
+ },
+ {
+  "number": 16,
+  "id": "perindo",
+  "name": "Partai Perindo",
+  "shortName": "Perindo"
+ },
+ {
+  "number": 17,
+  "id": "ppp",
+  "name": "Partai Persatuan Pembangunan",
+  "shortName": "PPP"
+ },
+ {
+  "number": 24,
+  "id": "ummat",
+  "name": "Partai Ummat",
+  "shortName": "Ummat"
+ }
+]

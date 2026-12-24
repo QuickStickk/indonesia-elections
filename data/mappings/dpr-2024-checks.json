@@ -1,0 +1,26 @@
+{
+ "source": "National party votes as first determined, Decision 360/2024 Annex II (S102); see docs/10-dpr-2024-reference.md",
+ "districts": 84,
+ "seats": 580,
+ "thresholdBasisPoints": 400,
+ "nationalVotes": {
+  "pkb": 16115655,
+  "gerindra": 20071708,
+  "pdip": 25387279,
+  "golkar": 23208654,
+  "nasdem": 14660516,
+  "buruh": 972910,
+  "gelora": 1281991,
+  "pks": 12781353,
+  "pkn": 326800,
+  "hanura": 1094588,
+  "garuda": 406883,
+  "pan": 10984003,
+  "pbb": 484486,
+  "demokrat": 11283160,
+  "psi": 4260169,
+  "perindo": 1955154,
+  "ppp": 5878777,
+  "ummat": 642545
+ }
+}
